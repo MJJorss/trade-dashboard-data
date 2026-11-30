@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "run_started_at": "2026-11-29T19:29:34",
+ "updated_at": "2026-11-30T04:58:03",
+ "mode": "manual",
+ "stage": "done",
+ "result": "published",
+ "reason": null,
+ "stopped_reading": "cap 150 reached",
+ "docs_read": 150,
+ "docs_waiting": 533,
+ "companies_scored": 384,
+ "status_counts": {
+  "scored": 384,
+  "pending": 308,
+  "no_disclosure": 93,
+  "stale": 24
+ },
+ "published_at": "2026-11-30T04:57:57",
+ "scores_as_of": "2026-11-30",
+ "month": "2026-11",
+ "reading_nights": [
+  "2026-11-29"
+ ],
+ "max_reading_nights": 4,
+ "log": "run_20261129_1929.log",
+ "note": "written on 30 Nov 2026 from run_20261129_1929.log; that run predates the status file"
+}
