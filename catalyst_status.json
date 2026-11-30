@@ -1,13 +1,13 @@
 {
  "version": 1,
- "run_started_at": "2026-11-29T19:29:34",
- "updated_at": "2026-11-30T04:58:03",
+ "run_started_at": "2026-11-30T08:34:21",
+ "updated_at": "2026-11-30T08:34:22",
  "mode": "manual",
- "stage": "done",
- "result": "published",
- "reason": null,
- "stopped_reading": "cap 150 reached",
- "docs_read": 150,
+ "stage": "pre-flight",
+ "result": "failed",
+ "reason": "Claude Code not found: C:\\missing\\claude.exe (set by CLAUDE_EXE)",
+ "stopped_reading": null,
+ "docs_read": 0,
  "docs_waiting": 533,
  "companies_scored": 384,
  "status_counts": {
@@ -23,6 +23,5 @@
   "2026-11-29"
  ],
  "max_reading_nights": 4,
- "log": "run_20261129_1929.log",
- "note": "written on 30 Nov 2026 from run_20261129_1929.log; that run predates the status file"
+ "log": "run_20261130_0834.log"
 }
