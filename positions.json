@@ -26,8 +26,9 @@
       "equity_curve_mult": 0.5,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 352.3,
-      "unrealised_pct": 3.12
+      "current_price": 351.2,
+      "unrealised_pct": 2.8,
+      "ca_through": "2026-11-30"
     },
     {
       "symbol": "THELEELA",
@@ -37,7 +38,7 @@
       "entry_date": "2026-11-06",
       "stop_price": 643.56,
       "stop_unlocked": false,
-      "high_since_entry": 705.2,
+      "high_since_entry": 706.0,
       "conviction": "\ud83d\udcca STANDARD",
       "rs_tier": "HIGH",
       "rs_composite": 23.2,
@@ -55,8 +56,9 @@
       "equity_curve_mult": 0.75,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 689.9,
-      "unrealised_pct": -0.3
+      "current_price": 699.6,
+      "unrealised_pct": 1.1,
+      "ca_through": "2026-11-30"
     },
     {
       "symbol": "CUPID",
@@ -65,8 +67,8 @@
       "entry_time": "11:25",
       "entry_date": "2026-11-17",
       "stop_price": 342.15,
-      "stop_unlocked": false,
-      "high_since_entry": 391.9,
+      "stop_unlocked": true,
+      "high_since_entry": 412.0,
       "conviction": "\ud83d\ude80\ud83d\ude80\ud83d\ude80 HIGH",
       "rs_tier": "HIGH",
       "rs_composite": 11.55,
@@ -84,8 +86,9 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 388.75,
-      "unrealised_pct": 5.67
+      "current_price": 410.45,
+      "unrealised_pct": 11.57,
+      "ca_through": "2026-11-30"
     },
     {
       "symbol": "NELCAST",
@@ -113,8 +116,9 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 147.71,
-      "unrealised_pct": 2.28
+      "current_price": 148.59,
+      "unrealised_pct": 2.89,
+      "ca_through": "2026-11-30"
     },
     {
       "symbol": "GCSL",
@@ -142,8 +146,9 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 853.45,
-      "unrealised_pct": 0.96
+      "current_price": 856.1,
+      "unrealised_pct": 1.28,
+      "ca_through": "2026-11-30"
     },
     {
       "symbol": "SBC",
@@ -171,8 +176,9 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 68.17,
-      "unrealised_pct": -0.7
+      "current_price": 68.86,
+      "unrealised_pct": 0.31,
+      "ca_through": "2026-11-30"
     },
     {
       "symbol": "ATHERENERG",
@@ -200,12 +206,13 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 1891.7,
-      "unrealised_pct": -3.1
+      "current_price": 1933.6,
+      "unrealised_pct": -0.96,
+      "ca_through": "2026-11-30"
     }
   ],
-  "last_updated": "2026-11-27 15:02 IST",
+  "last_updated": "2026-11-30 09:27 IST",
   "closed_today_map": {
-    "2026-11-27": []
+    "2026-11-30": []
   }
 }
