@@ -1574,5 +1574,694 @@
     "symbol": "WOCKPHARMA"
    }
   ]
+ },
+ "2026-11-30": {
+  "buys": [],
+  "gate_liquidates": false,
+  "live_open_before": [
+   "ATHERENERG",
+   "CUPID",
+   "GCSL",
+   "NELCAST",
+   "NYKAA",
+   "SBC",
+   "THELEELA"
+  ],
+  "mode": "dry_locked_v3",
+  "pending": false,
+  "scale": 0.9605742926453612,
+  "sells": [],
+  "skips": [
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "AARTIDRUGS"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "AARTIPHARM"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ABCAPITAL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ABDL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ACMESOLAR"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ACUTAAS"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ADANIPORTS"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "AEGISVOPAK"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "AGARWALEYE"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "AJANTPHARM"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "AKUMS"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ALEMBICLTD"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ANANDRATHI"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ANTHEM"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "APLLTD"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "APOLLO"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ARTEMISMED"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ARVIND"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ASAHIINDIA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ASKAUTOLTD"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ASTRAMICRO"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ATHERENERG"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "AUROPHARMA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "AXISCADES"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "BAJAJHLDNG"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "BBOX"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "BELRISE"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "BHEL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "BOSCHLTD"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "CCAVENUE"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "CDSL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "CRAFTSMAN"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "DIACABS"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "DIVISLAB"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "EMCURE"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ENGINERSIN"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ETERNAL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "FEDERALBNK"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "FINEORG"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "FLUOROCHEM"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "GCSL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "GLAND"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "GLAXO"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "GRAPHITE"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "GROWW"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "GUFICBIO"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "HAL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "HINDOILEXP"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "HONASA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ICICIBANK"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ICIL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "IGIL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "INDGN"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "INOXINDIA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "JYOTICNC"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "KAJARIACER"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "KALYANKJIL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "KDDL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "KOTAKBANK"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "KOVAI"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "KPRMILL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "LALPATHLAB"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "LAURUSLABS"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "LENSKART"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "LICHSGFIN"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "LMW"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "LODHA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "LTTS"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "LUMAXTECH"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "MAHABANK"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "MANKIND"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "MARICO"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "MAXESTATES"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "MEDANTA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "METROPOLIS"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "MINDACORP"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "MOTHERSON"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "MOTILALOFS"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "MSTCLTD"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "NAVINFLUOR"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "NEOGEN"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "NEULANDLAB"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "NITINSPIN"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "NPST"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "NYKAA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "PAYTM"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "PETRONET"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "PGIL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "PHOENIXLTD"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "PNBHOUSING"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "POONAWALLA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "PPLPHARMA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "PRESTIGE"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "PROTEAN"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "PTCIL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "QPOWER"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "RADICO"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "RAYMOND"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "RAYMONDREL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "RBLBANK"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "RKFORGE"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ROLEXRINGS"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "ROSSTECH"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "RPEL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "RPGLIFE"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "SAILIFE"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "SAMBHV"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "SANGAMIND"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "SANSERA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "SBC"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "SHARDAMOTR"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "SHYAMMETL"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "SIGMAADV"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "SMSPHARMA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "SONACOMS"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "STEELCAS"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "SYNCOMF"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "TFCILTD"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "THELEELA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "TI"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "TITAN"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "TRENT"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "TVSSRICHAK"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "UNIMECH"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "UNOMINDA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "VADILALIND"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "VARROC"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "VIJAYA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "WELENT"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "WELSPUNLIV"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "WEWORK"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "WHEELS"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "WOCKPHARMA"
+   },
+   {
+    "reason": "Market gate off",
+    "source": "shadow",
+    "symbol": "YATHARTH"
+   }
+  ]
  }
 }
