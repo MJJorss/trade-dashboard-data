@@ -2263,5 +2263,489 @@
     "symbol": "YATHARTH"
    }
   ]
+ },
+ "2026-12-01": {
+  "buys": [],
+  "gate_liquidates": false,
+  "live_open_before": [
+   "ATHERENERG",
+   "CUPID",
+   "GCSL",
+   "NELCAST",
+   "NYKAA",
+   "SBC",
+   "THELEELA"
+  ],
+  "mode": "dry_locked_v3",
+  "pending": false,
+  "scale": 0.9602915833245956,
+  "sells": [],
+  "skips": [
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "ADOR"
+   },
+   {
+    "reason": "Moved more than 7% in 3 days",
+    "source": "shadow",
+    "symbol": "AEGISVOPAK"
+   },
+   {
+    "reason": "Moved more than 7% in 3 days",
+    "source": "shadow",
+    "symbol": "AETHER"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "AJAXENGG"
+   },
+   {
+    "reason": "Moved more than 7% in 3 days",
+    "source": "shadow",
+    "symbol": "AKUMS"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "AURUM"
+   },
+   {
+    "reason": "Moved more than 7% in 3 days",
+    "source": "shadow",
+    "symbol": "BBOX"
+   },
+   {
+    "reason": "Moved more than 7% in 3 days",
+    "source": "shadow",
+    "symbol": "BOSCHLTD"
+   },
+   {
+    "reason": "Sector limit reached (2 already held)",
+    "source": "shadow",
+    "symbol": "FILATEX"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "FOSECOIND"
+   },
+   {
+    "reason": "Already held",
+    "source": "shadow",
+    "symbol": "GCSL"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "GUFICBIO"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "GULFOILLUB"
+   },
+   {
+    "reason": "Moved more than 7% in 3 days",
+    "source": "shadow",
+    "symbol": "HAL"
+   },
+   {
+    "reason": "Moved more than 7% in 3 days",
+    "source": "shadow",
+    "symbol": "HAPPYFORGE"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "HATSUN"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "HNDFDS"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "NILKAMAL"
+   },
+   {
+    "reason": "Moved more than 7% in 3 days",
+    "source": "shadow",
+    "symbol": "NITINSPIN"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "NPST"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "ORIENTHOT"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "RACLGEAR"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "SANATHAN"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "SANGAMIND"
+   },
+   {
+    "reason": "Already held",
+    "source": "shadow",
+    "symbol": "SBC"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "SHOPERSTOP"
+   },
+   {
+    "reason": "Moved more than 7% in 3 days",
+    "source": "shadow",
+    "symbol": "SHYAMMETL"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "SIMPLEXINF"
+   },
+   {
+    "reason": "Moved more than 7% in 3 days",
+    "source": "shadow",
+    "symbol": "TALBROAUTO"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "TASTYBITE"
+   },
+   {
+    "reason": "Already held",
+    "source": "shadow",
+    "symbol": "TFCILTD"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "TIIL"
+   },
+   {
+    "reason": "Not liquid enough",
+    "source": "shadow",
+    "symbol": "WEWORK"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "ACUTAAS"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "GLENMARK"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "RKFORGE"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "INDHOTEL"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "KOTAKBANK"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "GLAND"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "SAILIFE"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "LICHSGFIN"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "GROWW"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "INDGN"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "THELEELA"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "GRAPHITE"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "BOROLTD"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "ENGINERSIN"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "ANTHEM"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "MARICO"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "ALEMBICLTD"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "ORCHPHARMA"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "TRENT"
+   },
+   {
+    "reason": "Middle-ranked relative strength (skipped by rule)",
+    "source": "shadow",
+    "symbol": "SONACOMS"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "PARAGMILK"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "PROTEAN"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "ABDL"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "SHREEJISPG"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "APLLTD"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "ROSSTECH"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "KRISHANA"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "SMSPHARMA"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "EMCURE"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "NAVINFLUOR"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "AARTIPHARM"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "ASAHIINDIA"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "SANSERA"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "MAHABANK"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "MBAPL"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "YATHARTH"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "MOTILALOFS"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "TANLA"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "AARTIDRUGS"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "INOXINDIA"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "VRLLOG"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "METROPOLIS"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "MANKIND"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "FINEORG"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "MINDACORP"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "PTCIL"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "PPLPHARMA"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "POONAWALLA"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "GAIL"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "BHEL"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "ITDC"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "LGEINDIA"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "PNBHOUSING"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "RBLBANK"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "GLAXO"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "ETHOSLTD"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "NUVAMA"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "ZYDUSLIFE"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "GRANULES"
+   },
+   {
+    "reason": "Position too small to size",
+    "source": "shadow",
+    "symbol": "TITAN"
+   }
+  ]
  }
 }
