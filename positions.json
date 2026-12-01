@@ -26,8 +26,8 @@
       "equity_curve_mult": 0.5,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 360.4,
-      "unrealised_pct": 5.49,
+      "current_price": 358.4,
+      "unrealised_pct": 4.9,
       "ca_through": "2026-12-01"
     },
     {
@@ -56,8 +56,8 @@
       "equity_curve_mult": 0.75,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 713.85,
-      "unrealised_pct": 3.16,
+      "current_price": 708.95,
+      "unrealised_pct": 2.45,
       "ca_through": "2026-12-01"
     },
     {
@@ -86,8 +86,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 425.1,
-      "unrealised_pct": 15.55,
+      "current_price": 427.85,
+      "unrealised_pct": 16.3,
       "ca_through": "2026-12-01"
     },
     {
@@ -116,8 +116,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 147.31,
-      "unrealised_pct": 2.0,
+      "current_price": 145.76,
+      "unrealised_pct": 0.93,
       "ca_through": "2026-12-01"
     },
     {
@@ -146,8 +146,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 855.8,
-      "unrealised_pct": 1.24,
+      "current_price": 860.75,
+      "unrealised_pct": 1.83,
       "ca_through": "2026-12-01"
     },
     {
@@ -176,8 +176,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 70.64,
-      "unrealised_pct": 2.9,
+      "current_price": 70.29,
+      "unrealised_pct": 2.39,
       "ca_through": "2026-12-01"
     },
     {
@@ -206,12 +206,12 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 1958.8,
-      "unrealised_pct": 0.33,
+      "current_price": 1965.0,
+      "unrealised_pct": 0.65,
       "ca_through": "2026-12-01"
     }
   ],
-  "last_updated": "2026-12-01 09:27 IST",
+  "last_updated": "2026-12-01 11:25 IST",
   "closed_today_map": {
     "2026-12-01": []
   }
