@@ -1,13 +1,13 @@
 {
  "version": 1,
- "run_started_at": "2026-11-29T19:29:34",
- "updated_at": "2026-11-30T04:58:03",
- "mode": "manual",
- "stage": "done",
- "result": "published",
+ "run_started_at": "2026-12-02T21:35:31",
+ "updated_at": "2026-12-02T21:36:02",
+ "mode": "scheduled",
+ "stage": "screener pages",
+ "result": "running",
  "reason": null,
- "stopped_reading": "cap 150 reached",
- "docs_read": 150,
+ "stopped_reading": null,
+ "docs_read": 0,
  "docs_waiting": 533,
  "companies_scored": 384,
  "status_counts": {
@@ -18,11 +18,8 @@
  },
  "published_at": "2026-11-30T04:57:57",
  "scores_as_of": "2026-11-30",
- "month": "2026-11",
- "reading_nights": [
-  "2026-11-29"
- ],
+ "month": "2026-12",
+ "reading_nights": [],
  "max_reading_nights": 4,
- "log": "run_20261129_1929.log",
- "note": "written on 30 Nov 2026 from run_20261129_1929.log; restored after the 08:34 failure test (CLAUDE_EXE pointing at a missing file), so reminders cite real runs only"
+ "log": "run_20261202_2135.log"
 }
