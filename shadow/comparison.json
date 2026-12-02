@@ -2068,15 +2068,15 @@
   },
   "trueup": {
     "latest": {
-      "date": "2026-11-30",
-      "trued_up_at_ist": "2026-12-01 15:47",
+      "date": "2026-12-01",
+      "trued_up_at_ist": "2026-12-02 10:41",
       "decided_at_ist": "14:43",
       "rows": [],
       "average_gap_pct": null,
       "average_absolute_gap_pct": null,
       "note": "Records only \u2014 the official close changes no decision."
     },
-    "days": 30,
+    "days": 31,
     "average_gap_pct_all": 0.087,
     "average_absolute_gap_pct_all": 0.615
   },
@@ -3060,82 +3060,82 @@
     "swing_cash": 22844.43
   },
   "morning": {
-    "marked_at_ist": "2026-12-01 15:47",
+    "marked_at_ist": "2026-12-02 10:41",
     "decisions_from": "2026-12-01",
-    "swing": 1400269.8,
-    "swing_return_pct": 3.72,
-    "blend": 1415509.88,
-    "blend_return_pct": 4.85,
-    "book_c": 1421605.92,
-    "book_c_return_pct": 5.3,
-    "book_d": 1430749.97,
-    "book_d_return_pct": 5.98,
-    "buy_hold": 1389508.78,
-    "buy_hold_return_pct": 2.93,
-    "live_return_pct": -4.17,
+    "swing": 1403600.22,
+    "swing_return_pct": 3.97,
+    "blend": 1409674.83,
+    "blend_return_pct": 4.42,
+    "book_c": 1412104.68,
+    "book_c_return_pct": 4.6,
+    "book_d": 1415749.45,
+    "book_d_return_pct": 4.87,
+    "buy_hold": 1374940.65,
+    "buy_hold_return_pct": 1.85,
+    "live_return_pct": -2.14,
     "positions": [
       {
         "symbol": "GCSL",
         "shares": 458,
         "entry_price": 828.03,
-        "price_now": 857.95,
+        "price_now": 865.9,
         "price_is_today": true,
-        "unrealised_pct": 3.61
+        "unrealised_pct": 4.57
       },
       {
         "symbol": "HINDOILEXP",
         "shares": 559,
         "entry_price": 218.8,
-        "price_now": 227.05,
+        "price_now": 226.1,
         "price_is_today": true,
-        "unrealised_pct": 3.77
+        "unrealised_pct": 3.34
       },
       {
         "symbol": "ICIL",
         "shares": 223,
         "entry_price": 584.48,
-        "price_now": 668.5,
+        "price_now": 677.2,
         "price_is_today": true,
-        "unrealised_pct": 14.38
+        "unrealised_pct": 15.86
       },
       {
         "symbol": "NEOGEN",
         "shares": 30,
         "entry_price": 2935.63,
-        "price_now": 2895.0,
+        "price_now": 2883.4,
         "price_is_today": true,
-        "unrealised_pct": -1.38
+        "unrealised_pct": -1.78
       },
       {
         "symbol": "SBC",
         "shares": 4450,
         "entry_price": 67.29,
-        "price_now": 72.49,
+        "price_now": 72.03,
         "price_is_today": true,
-        "unrealised_pct": 7.73
+        "unrealised_pct": 7.04
       },
       {
         "symbol": "TFCILTD",
         "shares": 1582,
         "entry_price": 160.48,
-        "price_now": 174.6,
+        "price_now": 175.0,
         "price_is_today": true,
-        "unrealised_pct": 8.8
+        "unrealised_pct": 9.05
       }
     ],
     "gate_confirmation": null,
     "note": "Marked at the morning price; no decision is made at this run."
   },
   "signal_drift": {
-    "days": 30,
+    "days": 31,
     "first_day": "2026-10-15",
-    "last_day": "2026-11-30",
-    "decide_signals": 1939,
-    "kept": 1704,
-    "dropped_by_close": 235,
-    "added_by_close": 302,
-    "dropped_pct_of_decide": 12.1,
-    "added_pct_of_close": 15.1,
+    "last_day": "2026-12-01",
+    "decide_signals": 2032,
+    "kept": 1791,
+    "dropped_by_close": 241,
+    "added_by_close": 308,
+    "dropped_pct_of_decide": 11.9,
+    "added_pct_of_close": 14.7,
     "bought": 9,
     "bought_but_dropped_by_close": {
       "buys": 0,
@@ -3148,7 +3148,7 @@
       "buys": 9,
       "completed_20d": 0,
       "average_20d_return_pct": null,
-      "average_return_to_date_pct": 2.78,
+      "average_return_to_date_pct": 2.01,
       "symbols": [
         "SBC (2026-11-03)",
         "SMSPHARMA (2026-11-03)",
@@ -3162,16 +3162,6 @@
       ]
     },
     "per_day": [
-      {
-        "date": "2026-10-15",
-        "decide": 29,
-        "close": 28,
-        "kept": 22,
-        "dropped": 7,
-        "added": 6,
-        "bought": 0,
-        "bought_dropped": 0
-      },
       {
         "date": "2026-10-16",
         "decide": 78,
@@ -3459,6 +3449,16 @@
         "kept": 108,
         "dropped": 26,
         "added": 20,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-12-01",
+        "decide": 93,
+        "close": 93,
+        "kept": 87,
+        "dropped": 6,
+        "added": 6,
         "bought": 0,
         "bought_dropped": 0
       }
