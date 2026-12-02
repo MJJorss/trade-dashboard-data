@@ -26,8 +26,8 @@
       "equity_curve_mult": 0.5,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 360.55,
-      "unrealised_pct": 5.53,
+      "current_price": 358.65,
+      "unrealised_pct": 4.98,
       "ca_through": "2026-12-02"
     },
     {
@@ -38,7 +38,7 @@
       "entry_date": "2026-11-06",
       "stop_price": 643.56,
       "stop_unlocked": false,
-      "high_since_entry": 729.4,
+      "high_since_entry": 744.2,
       "conviction": "\ud83d\udcca STANDARD",
       "rs_tier": "HIGH",
       "rs_composite": 23.2,
@@ -56,8 +56,8 @@
       "equity_curve_mult": 0.75,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 727.2,
-      "unrealised_pct": 5.09,
+      "current_price": 729.2,
+      "unrealised_pct": 5.38,
       "ca_through": "2026-12-02"
     },
     {
@@ -86,8 +86,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 436.85,
-      "unrealised_pct": 18.74,
+      "current_price": 428.9,
+      "unrealised_pct": 16.58,
       "ca_through": "2026-12-02"
     },
     {
@@ -116,8 +116,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 158.05,
-      "unrealised_pct": 9.44,
+      "current_price": 157.58,
+      "unrealised_pct": 9.11,
       "ca_through": "2026-12-02"
     },
     {
@@ -146,8 +146,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 862.8,
-      "unrealised_pct": 2.07,
+      "current_price": 865.6,
+      "unrealised_pct": 2.4,
       "ca_through": "2026-12-02"
     },
     {
@@ -176,8 +176,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 72.13,
-      "unrealised_pct": 5.07,
+      "current_price": 71.89,
+      "unrealised_pct": 4.72,
       "ca_through": "2026-12-02"
     },
     {
@@ -206,12 +206,12 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 1958.6,
-      "unrealised_pct": 0.32,
+      "current_price": 1924.9,
+      "unrealised_pct": -1.4,
       "ca_through": "2026-12-02"
     }
   ],
-  "last_updated": "2026-12-02 09:27 IST",
+  "last_updated": "2026-12-02 11:25 IST",
   "closed_today_map": {
     "2026-12-02": []
   }
