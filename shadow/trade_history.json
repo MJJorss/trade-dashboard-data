@@ -247,6 +247,25 @@
       "r_multiple": null,
       "exit_reason": "Below 200-DMA",
       "month": "2026-11"
+    },
+    {
+      "symbol": "MON100",
+      "scanner": "Defensive Sleeve",
+      "book": "sleeve",
+      "rs_tier": null,
+      "sector": null,
+      "entry_price": 301.8,
+      "exit_price": 298.9,
+      "entry_date": "2026-11-26",
+      "exit_date": "2026-12-03",
+      "hold_days": 7,
+      "shares": 37.8428,
+      "pnl_pct": -1.14,
+      "pnl_inr": -130.41,
+      "costs_inr": 18.51,
+      "r_multiple": null,
+      "exit_reason": "Below 200-DMA",
+      "month": "2026-12"
     }
   ]
 }
