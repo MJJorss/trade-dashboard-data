@@ -26,8 +26,8 @@
       "equity_curve_mult": 0.5,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 366.25,
-      "unrealised_pct": 7.2,
+      "current_price": 365.3,
+      "unrealised_pct": 6.92,
       "ca_through": "2026-12-03"
     },
     {
@@ -56,8 +56,8 @@
       "equity_curve_mult": 0.75,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 688.25,
-      "unrealised_pct": -0.54,
+      "current_price": 686.65,
+      "unrealised_pct": -0.77,
       "ca_through": "2026-12-03"
     },
     {
@@ -86,8 +86,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 161.11,
-      "unrealised_pct": 11.56,
+      "current_price": 160.49,
+      "unrealised_pct": 11.13,
       "ca_through": "2026-12-03"
     },
     {
@@ -116,8 +116,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 866.15,
-      "unrealised_pct": 2.47,
+      "current_price": 867.7,
+      "unrealised_pct": 2.65,
       "ca_through": "2026-12-03"
     },
     {
@@ -146,8 +146,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 71.37,
-      "unrealised_pct": 3.96,
+      "current_price": 71.45,
+      "unrealised_pct": 4.08,
       "ca_through": "2026-12-03"
     },
     {
@@ -176,12 +176,12 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 1968.2,
-      "unrealised_pct": 0.81,
+      "current_price": 1971.4,
+      "unrealised_pct": 0.98,
       "ca_through": "2026-12-03"
     }
   ],
-  "last_updated": "2026-12-03 14:44 IST",
+  "last_updated": "2026-12-03 15:02 IST",
   "closed_today_map": {
     "2026-12-03": [
       "CUPID"
