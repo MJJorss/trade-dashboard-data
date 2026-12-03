@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T13:56:13.438706",
+  "generated_at": "2026-12-03T18:34:18.593352",
   "scan_window_days": 365,
-  "universe_source": "NSE",
+  "universe_source": "CSV fallback",
   "note": "Screen only: these rules failed the 2021-26 backtest (526 trades, 20-session median 2.7% behind Nifty 500). Telegram alerts are off.",
   "signals": []
 }
