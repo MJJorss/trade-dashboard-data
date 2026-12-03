@@ -26,8 +26,8 @@
       "equity_curve_mult": 0.5,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 356.95,
-      "unrealised_pct": 4.48,
+      "current_price": 362.6,
+      "unrealised_pct": 6.13,
       "ca_through": "2026-12-03"
     },
     {
@@ -56,8 +56,8 @@
       "equity_curve_mult": 0.75,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 708.15,
-      "unrealised_pct": 2.33,
+      "current_price": 694.05,
+      "unrealised_pct": 0.3,
       "ca_through": "2026-12-03"
     },
     {
@@ -86,8 +86,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 153.95,
-      "unrealised_pct": 6.6,
+      "current_price": 156.9,
+      "unrealised_pct": 8.64,
       "ca_through": "2026-12-03"
     },
     {
@@ -116,8 +116,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 859.8,
-      "unrealised_pct": 1.72,
+      "current_price": 860.35,
+      "unrealised_pct": 1.78,
       "ca_through": "2026-12-03"
     },
     {
@@ -146,8 +146,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 72.1,
-      "unrealised_pct": 5.03,
+      "current_price": 71.9,
+      "unrealised_pct": 4.73,
       "ca_through": "2026-12-03"
     },
     {
@@ -176,50 +176,12 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 1963.7,
-      "unrealised_pct": 0.58,
+      "current_price": 1980.0,
+      "unrealised_pct": 1.42,
       "ca_through": "2026-12-03"
-    },
-    {
-      "symbol": "CUPID",
-      "scanner": "VCP Breakout",
-      "entry_price": 367.9,
-      "entry_time": "11:25",
-      "entry_date": "2026-11-17",
-      "stop_price": 342.15,
-      "stop_unlocked": true,
-      "high_since_entry": 439.0,
-      "conviction": "\ud83d\ude80\ud83d\ude80\ud83d\ude80 HIGH",
-      "rs_tier": "HIGH",
-      "rs_composite": 11.55,
-      "rs_benchmark": "Nifty 50",
-      "rs_stale": false,
-      "rs_stale_days": 0,
-      "universe_rs_tier": "HIGH",
-      "status": "closed",
-      "capital_allocated": 184200,
-      "qty": 500,
-      "risk_inr": 12894,
-      "risk_pct_applied": 1.0,
-      "stop_pct": 7.0,
-      "capital_base_at_entry": 1289388,
-      "equity_curve_mult": 1.0,
-      "drawdown_mult": 1.0,
-      "price_source": "live",
-      "current_price": 431.85,
-      "unrealised_pct": 17.38,
-      "ca_through": "2026-12-03",
-      "exit_price": 427.5,
-      "exit_reason": "SI Crossover \ud83d\udd35",
-      "exit_time": "09:27",
-      "exit_date": "2026-12-03",
-      "pnl_pct": 16.2,
-      "pnl_inr": 29840,
-      "hold_days": 16,
-      "capital_per_slot": 184200
     }
   ],
-  "last_updated": "2026-12-03 09:27 IST",
+  "last_updated": "2026-12-03 11:25 IST",
   "closed_today_map": {
     "2026-12-03": [
       "CUPID"
