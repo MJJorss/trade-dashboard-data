@@ -1,13 +1,13 @@
 {
  "version": 1,
- "run_started_at": "2026-12-06T12:53:29",
- "updated_at": "2026-12-06T17:06:31",
+ "run_started_at": "2026-12-07T00:29:56",
+ "updated_at": "2026-12-07T00:30:06",
  "mode": "manual",
- "stage": "done",
- "result": "published",
+ "stage": "screener pages",
+ "result": "running",
  "reason": null,
- "stopped_reading": "cap 150 reached",
- "docs_read": 150,
+ "stopped_reading": null,
+ "docs_read": 0,
  "docs_waiting": 174,
  "companies_scored": 572,
  "status_counts": {
@@ -20,8 +20,9 @@
  "scores_as_of": "2026-12-06",
  "month": "2026-12",
  "reading_nights": [
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-06"
  ],
  "max_reading_nights": 4,
- "log": "run_20261206_1253.log"
+ "log": "run_20261207_0029.log"
 }
