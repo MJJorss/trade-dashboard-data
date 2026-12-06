@@ -1,8 +1,8 @@
 {
  "version": 1,
- "run_started_at": "2026-12-05T21:00:03",
- "updated_at": "2026-12-05T21:00:09",
- "mode": "scheduled",
+ "run_started_at": "2026-12-06T12:53:29",
+ "updated_at": "2026-12-06T12:53:36",
+ "mode": "manual",
  "stage": "screener pages",
  "result": "running",
  "reason": null,
@@ -23,5 +23,5 @@
   "2026-12-02"
  ],
  "max_reading_nights": 4,
- "log": "run_20261205_2100.log"
+ "log": "run_20261206_1253.log"
 }
