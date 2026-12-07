@@ -8321,6 +8321,28 @@
       "fast_trigger_breached": false,
       "fast_trigger_5day_pct": 3.04,
       "effective_risk_pct": 1.0
+    },
+    {
+      "timestamp": "2026-12-07T13:16:03.245578+05:30",
+      "capital_base": 1320397,
+      "realized_pnl": 320397,
+      "unrealized_pnl": 55559,
+      "total_equity": 1375956,
+      "open_positions": 6,
+      "actual_heat_inr": 67425,
+      "actual_heat_pct": 5.11,
+      "recommended_heat_inr": 79224,
+      "recommended_heat_pct": 6.0,
+      "heat_cap_pct": 7.0,
+      "equity_curve_ma20": 1294406,
+      "equity_curve_multiplier": 1.0,
+      "equity_curve_tier": 0,
+      "high_water_mark": 1372283,
+      "drawdown_pct_from_peak": 3.78,
+      "drawdown_multiplier": 1.0,
+      "fast_trigger_breached": false,
+      "fast_trigger_5day_pct": 3.58,
+      "effective_risk_pct": 1.0
     }
   ],
   "risk_state": {
