@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-07",
-  "last_updated": "2026-12-07 15:30 IST",
+  "last_updated": "2026-12-07 15:46 IST (morning mark \u2014 decisions from 2026-12-07)",
   "capital_base": 1318828.57,
   "total_equity": 1421473.41,
   "starting_capital": 1350000,
@@ -43,11 +43,11 @@
       "high_since_entry": 884.9,
       "risk_inr": 18961.82,
       "risk_pct_of_nav": 1.438,
-      "current_ltp": 883.9,
-      "unrealized_pnl": 25589.74,
-      "unrealized_pnl_pct": 6.75,
+      "current_ltp": 882.5,
+      "unrealized_pnl": 24947.26,
+      "unrealized_pnl_pct": 6.58,
       "days_held": 20,
-      "price_source": "kite",
+      "price_source": "kite (morning mark)",
       "status": "OPEN"
     },
     {
@@ -68,11 +68,11 @@
       "high_since_entry": 234.0,
       "risk_inr": 14028.94,
       "risk_pct_of_nav": 1.064,
-      "current_ltp": 218.86,
-      "unrealized_pnl": 34.33,
-      "unrealized_pnl_pct": 0.03,
+      "current_ltp": 219.48,
+      "unrealized_pnl": 380.12,
+      "unrealized_pnl_pct": 0.31,
       "days_held": 17,
-      "price_source": "kite",
+      "price_source": "kite (morning mark)",
       "status": "OPEN"
     },
     {
@@ -93,11 +93,11 @@
       "high_since_entry": 699.0,
       "risk_inr": 13986.52,
       "risk_pct_of_nav": 1.061,
-      "current_ltp": 685.5,
-      "unrealized_pnl": 22526.59,
-      "unrealized_pnl_pct": 17.28,
+      "current_ltp": 688.0,
+      "unrealized_pnl": 23084.96,
+      "unrealized_pnl_pct": 17.71,
       "days_held": 17,
-      "price_source": "kite",
+      "price_source": "kite (morning mark)",
       "status": "OPEN"
     },
     {
@@ -118,11 +118,11 @@
       "high_since_entry": 3067.7,
       "risk_inr": 8529.38,
       "risk_pct_of_nav": 0.647,
-      "current_ltp": 3034.8,
-      "unrealized_pnl": 2975.02,
-      "unrealized_pnl_pct": 3.38,
+      "current_ltp": 3011.9,
+      "unrealized_pnl": 2288.1,
+      "unrealized_pnl_pct": 2.6,
       "days_held": 17,
-      "price_source": "kite",
+      "price_source": "kite (morning mark)",
       "status": "OPEN"
     },
     {
@@ -143,11 +143,11 @@
       "high_since_entry": 74.33,
       "risk_inr": 18899.59,
       "risk_pct_of_nav": 1.433,
-      "current_ltp": 73.39,
-      "unrealized_pnl": 27157.37,
-      "unrealized_pnl_pct": 9.07,
+      "current_ltp": 73.9,
+      "unrealized_pnl": 29414.5,
+      "unrealized_pnl_pct": 9.82,
       "days_held": 34,
-      "price_source": "kite",
+      "price_source": "kite (morning mark)",
       "status": "OPEN"
     },
     {
@@ -168,11 +168,11 @@
       "high_since_entry": 176.69,
       "risk_inr": 18894.4,
       "risk_pct_of_nav": 1.433,
-      "current_ltp": 175.87,
-      "unrealized_pnl": 24346.47,
-      "unrealized_pnl_pct": 9.59,
+      "current_ltp": 176.2,
+      "unrealized_pnl": 24869.04,
+      "unrealized_pnl_pct": 9.8,
       "days_held": 34,
-      "price_source": "kite",
+      "price_source": "kite (morning mark)",
       "status": "OPEN"
     }
   ]
