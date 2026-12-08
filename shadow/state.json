@@ -3,12 +3,12 @@
   "config_cell": "SLEEVED",
   "config_hash": "b5f18574be9045ab",
   "run_start_date": "2026-09-15",
-  "last_run_ist": "2026-12-07 14:40",
-  "as_of": "2026-12-07",
+  "last_run_ist": "2026-12-08 14:41",
+  "as_of": "2026-12-08",
   "test_run": false,
-  "frames_fetched": 412,
+  "frames_fetched": 415,
   "frames_failed": {},
-  "signals_unlabelled": 595,
+  "signals_unlabelled": 611,
   "decay": {
     "n_closed": 3,
     "window": 60,
@@ -30,16 +30,16 @@
     "shadow_ma": "ABOVE",
     "live_si": "BEARISH",
     "live_ma": null,
-    "live_run_at": "2026-12-07T07:45:38Z",
+    "live_run_at": "2026-12-08T07:45:34Z",
     "error": null,
     "compared": "SI",
     "match": true,
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
-  "runtime_s": 179.9,
+  "runtime_s": 192.2,
   "research_config_hash": "5dd2cfcc8b0459b1",
-  "mode": "update",
-  "decided_at_ist": "14:43",
+  "mode": "decide",
+  "decided_at_ist": "14:44",
   "late_run": false,
   "config_changes": [
     {

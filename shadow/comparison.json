@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-07 14:40",
-  "as_of": "2026-12-07",
+  "generated_at_ist": "2026-12-08 14:41",
+  "as_of": "2026-12-08",
   "start_date": "2026-09-15",
   "late_run": false,
   "labels": {
@@ -14,11 +14,11 @@
     }
   },
   "status": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "gate_entries_allowed": false,
     "gate_above_21_day_average": true,
     "gate_super_indicator_bullish": false,
-    "gate_distance_pct": 0.59,
+    "gate_distance_pct": 1.37,
     "size_level_tier": 1,
     "size_level": "three-quarter size (the book's equity is up to 3% below its 20-day average)",
     "five_day_breaker_active": false,
@@ -26,8 +26,8 @@
     "gate_mode_today": "close",
     "gate_last_decision": null,
     "gate_settled_last_run": [],
-    "run_started_ist": "2026-12-07 14:40",
-    "decided_at_ist": "14:43",
+    "run_started_ist": "2026-12-08 14:41",
+    "decided_at_ist": "14:44",
     "late_run": false,
     "signal_snapshot": "saved"
   },
@@ -1331,53 +1331,76 @@
       "book_c_etf_part": 990394.59,
       "book_d": 1414849.41,
       "buy_hold": 1374066.56,
-      "live_pct": -1.58,
+      "live_pct": -1.53,
       "gate_above_21_day_average": true,
       "gate_super_indicator_bullish": false,
       "gate_entries_allowed": false,
       "late_run": false,
-      "ss_mix_50_50": 1366852.97,
-      "ss_mix_70_30": 1373713.93,
-      "ss_basket": 1349700.58,
+      "ss_mix_50_50": 1368381.35,
+      "ss_mix_70_30": 1374630.96,
+      "ss_basket": 1352757.34,
       "ss_swing": 1384005.37,
       "t10_book": 1318228.78,
       "t10_swing": 1398419.21
+    },
+    {
+      "date": "2026-12-08",
+      "book_a": 1421025.28,
+      "book_b": 1424327.57,
+      "book_b_v3_half": 710512.64,
+      "book_b_etf_half": 713814.93,
+      "book_c": 1425648.49,
+      "book_c_v3_part": 426307.58,
+      "book_c_etf_part": 999340.9,
+      "book_d": 1427629.86,
+      "buy_hold": 1386478.61,
+      "live_pct": -0.61,
+      "gate_above_21_day_average": true,
+      "gate_super_indicator_bullish": false,
+      "gate_entries_allowed": false,
+      "late_run": false,
+      "ss_mix_50_50": 1364454.23,
+      "ss_mix_70_30": 1372100.16,
+      "ss_basket": 1345339.41,
+      "ss_swing": 1383569.05,
+      "t10_book": 1326823.37,
+      "t10_swing": 1397978.34
     }
   ],
   "summary": {
     "book_a": {
-      "return_pct": 5.29,
+      "return_pct": 5.26,
       "max_drawdown_pct": -2.7,
-      "current_drawdown_pct": 0.0,
+      "current_drawdown_pct": -0.03,
       "invested_pct": 97.6
     },
     "book_b": {
-      "return_pct": 5.05,
+      "return_pct": 5.51,
       "max_drawdown_pct": -2.01,
       "current_drawdown_pct": 0.0,
       "invested_pct": 98.8
     },
     "live": {
-      "return_pct": -1.58,
+      "return_pct": -0.61,
       "max_drawdown_pct": -10.36,
-      "current_drawdown_pct": -1.58
+      "current_drawdown_pct": -0.61
     },
     "book_c": {
-      "return_pct": 4.95,
+      "return_pct": 5.6,
       "max_drawdown_pct": -1.8,
-      "current_drawdown_pct": -0.06,
+      "current_drawdown_pct": 0.0,
       "invested_pct": 99.3
     },
     "book_d": {
-      "return_pct": 4.8,
+      "return_pct": 5.75,
       "max_drawdown_pct": -1.49,
-      "current_drawdown_pct": -1.03,
+      "current_drawdown_pct": -0.13,
       "invested_pct": 100.0
     },
     "buy_hold": {
-      "return_pct": 1.78,
+      "return_pct": 2.7,
       "max_drawdown_pct": -9.53,
-      "current_drawdown_pct": -1.03,
+      "current_drawdown_pct": -0.13,
       "invested_pct": 100.0
     }
   },
@@ -1400,7 +1423,7 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 2.69,
+        "return_pct": 2.66,
         "partial": true
       }
     ],
@@ -1422,7 +1445,7 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 1.07,
+        "return_pct": 1.51,
         "partial": true
       }
     ],
@@ -1444,7 +1467,7 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 0.44,
+        "return_pct": 1.06,
         "partial": true
       }
     ],
@@ -1466,7 +1489,7 @@
       },
       {
         "month": "2026-12",
-        "return_pct": -0.5,
+        "return_pct": 0.4,
         "partial": true
       }
     ],
@@ -1488,7 +1511,7 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 3.54,
+        "return_pct": 4.57,
         "partial": true
       }
     ],
@@ -1510,7 +1533,7 @@
       },
       {
         "month": "2026-12",
-        "return_pct": -0.5,
+        "return_pct": 0.4,
         "partial": true
       }
     ],
@@ -1522,7 +1545,7 @@
       },
       {
         "month": "2026-12",
-        "return_pct": -0.61,
+        "return_pct": 0.04,
         "partial": true
       }
     ],
@@ -1534,7 +1557,7 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 1.98,
+        "return_pct": 1.8,
         "partial": true
       }
     ],
@@ -1546,7 +1569,7 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 2.26,
+        "return_pct": 2.14,
         "partial": true
       }
     ],
@@ -1558,7 +1581,7 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 1.25,
+        "return_pct": 0.93,
         "partial": true
       }
     ]
@@ -1589,22 +1612,22 @@
     }
   },
   "book_b_breakdown": {
-    "v3_half": 710736.71,
+    "v3_half": 710512.64,
     "v3_scale_of_book_a": 0.5,
-    "etf_half": 707424.71,
+    "etf_half": 713814.93,
     "etf_half_holding": "MID150BEES",
     "etf_half_holdings_at_6_75_lakh_scale": {
       "ETF": {
         "units": 2999.1706,
-        "value": 707204.43
+        "value": 713592.66
       }
     },
     "rebalance_rule": "both halves back to 50/50 on the first trading day of each January"
   },
   "book_cd_breakdown": {
     "book_c": {
-      "v3_part": 426442.02,
-      "etf_part": 990394.59,
+      "v3_part": 426307.58,
+      "etf_part": 999340.9,
       "v3_scale_of_book_a": 0.3,
       "target_weights": {
         "swing": 0.3,
@@ -1613,7 +1636,7 @@
       "rebalance_rule": "back to 30% Swing and 70% fund on the first trading day of each January"
     },
     "book_d": {
-      "etf_part": 1414849.41,
+      "etf_part": 1427629.86,
       "target_weights": {
         "swing": 0.0,
         "fund": 1.0
@@ -1624,8 +1647,8 @@
     "source": "computed from Swing and the fund half, the same series as Blend \u2014 no extra engine run"
   },
   "decisions": {
-    "date": "2026-12-07",
-    "signals": 103,
+    "date": "2026-12-08",
+    "signals": 94,
     "buys": [],
     "sells": [],
     "sleeve": [],
@@ -1636,19 +1659,7 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "AARTIPHARM",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "ACE",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "ACUTAAS",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "AEGISVOPAK",
+        "symbol": "ABDL",
         "reason": "Market gate off"
       },
       {
@@ -1656,19 +1667,23 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "AIIL",
-        "reason": "Market gate off"
-      },
-      {
         "symbol": "AJAXENGG",
         "reason": "Market gate off"
       },
       {
-        "symbol": "ANTHEM",
+        "symbol": "ALEMBICLTD",
         "reason": "Market gate off"
       },
       {
-        "symbol": "APLLTD",
+        "symbol": "ANANDRATHI",
+        "reason": "Market gate off"
+      },
+      {
+        "symbol": "ANGELONE",
+        "reason": "Market gate off"
+      },
+      {
+        "symbol": "APARINDS",
         "reason": "Market gate off"
       },
       {
@@ -1676,11 +1691,23 @@
         "reason": "Market gate off"
       },
       {
+        "symbol": "ARVSMART",
+        "reason": "Market gate off"
+      },
+      {
         "symbol": "ASAHIINDIA",
         "reason": "Market gate off"
       },
       {
-        "symbol": "AURUM",
+        "symbol": "ASKAUTOLTD",
+        "reason": "Market gate off"
+      },
+      {
+        "symbol": "ASTRAMICRO",
+        "reason": "Market gate off"
+      },
+      {
+        "symbol": "ATHERENERG",
         "reason": "Market gate off"
       },
       {
@@ -1688,7 +1715,19 @@
         "reason": "Market gate off"
       },
       {
+        "symbol": "BHEL",
+        "reason": "Market gate off"
+      },
+      {
+        "symbol": "BOROLTD",
+        "reason": "Market gate off"
+      },
+      {
         "symbol": "BOSCHLTD",
+        "reason": "Market gate off"
+      },
+      {
+        "symbol": "BRIGADE",
         "reason": "Market gate off"
       },
       {
@@ -1704,10 +1743,6 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "CUPID",
-        "reason": "Market gate off"
-      },
-      {
         "symbol": "CYIENTDLM",
         "reason": "Market gate off"
       },
@@ -1716,15 +1751,19 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "ETERNAL",
+        "symbol": "DLF",
         "reason": "Market gate off"
       },
       {
-        "symbol": "FILATEX",
+        "symbol": "ENGINERSIN",
         "reason": "Market gate off"
       },
       {
-        "symbol": "FINEORG",
+        "symbol": "ENTERO",
+        "reason": "Market gate off"
+      },
+      {
+        "symbol": "GABRIEL",
         "reason": "Market gate off"
       },
       {
@@ -1736,23 +1775,11 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "GCSL",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "GLAND",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "GLAXO",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "GMMPFAUDLR",
-        "reason": "Market gate off"
-      },
-      {
         "symbol": "GRANULES",
+        "reason": "Market gate off"
+      },
+      {
+        "symbol": "GRAPHITE",
         "reason": "Market gate off"
       },
       {
@@ -1764,7 +1791,7 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "HATSUN",
+        "symbol": "HEGAM",
         "reason": "Market gate off"
       },
       {
@@ -1772,15 +1799,7 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "ICIL",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "INDGN",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "INDNIPPON",
+        "symbol": "ICICIBANK",
         "reason": "Market gate off"
       },
       {
@@ -1788,7 +1807,15 @@
         "reason": "Market gate off"
       },
       {
+        "symbol": "ITCHOTELS",
+        "reason": "Market gate off"
+      },
+      {
         "symbol": "JYOTICNC",
+        "reason": "Market gate off"
+      },
+      {
+        "symbol": "KABRAEXTRU",
         "reason": "Market gate off"
       },
       {
@@ -1796,11 +1823,15 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "KOLTEPATIL",
+        "symbol": "KOVAI",
         "reason": "Market gate off"
       },
       {
-        "symbol": "KOVAI",
+        "symbol": "KPRMILL",
+        "reason": "Market gate off"
+      },
+      {
+        "symbol": "KRISHANA",
         "reason": "Market gate off"
       },
       {
@@ -1808,11 +1839,11 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "LAURUSLABS",
+        "symbol": "LGEINDIA",
         "reason": "Market gate off"
       },
       {
-        "symbol": "LICHSGFIN",
+        "symbol": "LMW",
         "reason": "Market gate off"
       },
       {
@@ -1820,11 +1851,11 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "MANKIND",
+        "symbol": "MAHABANK",
         "reason": "Market gate off"
       },
       {
-        "symbol": "MARICO",
+        "symbol": "MANKIND",
         "reason": "Market gate off"
       },
       {
@@ -1836,31 +1867,11 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "MEDANTA",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "METROPOLIS",
+        "symbol": "MCX",
         "reason": "Market gate off"
       },
       {
         "symbol": "NAVINFLUOR",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "NEOGEN",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "NEULANDLAB",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "NITINSPIN",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "NRBBEARING",
         "reason": "Market gate off"
       },
       {
@@ -1872,43 +1883,27 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "OPTIEMUS",
+        "symbol": "ORIENTHOT",
         "reason": "Market gate off"
       },
       {
-        "symbol": "PDSL",
+        "symbol": "PARAS",
         "reason": "Market gate off"
       },
       {
-        "symbol": "PERSISTENT",
+        "symbol": "PETRONET",
         "reason": "Market gate off"
       },
       {
-        "symbol": "PGIL",
+        "symbol": "PHOENIXLTD",
         "reason": "Market gate off"
       },
       {
-        "symbol": "PNB",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "POONAWALLA",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "PPLPHARMA",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "PRIVISCL",
+        "symbol": "PRESTIGE",
         "reason": "Market gate off"
       },
       {
         "symbol": "QPOWER",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "QUESS",
         "reason": "Market gate off"
       },
       {
@@ -1920,19 +1915,15 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "RBLBANK",
+        "symbol": "RAYMONDREL",
         "reason": "Market gate off"
       },
       {
-        "symbol": "RKFORGE",
+        "symbol": "ROLEXRINGS",
         "reason": "Market gate off"
       },
       {
         "symbol": "ROSSTECH",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "RPEL",
         "reason": "Market gate off"
       },
       {
@@ -1948,27 +1939,23 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "SANATHAN",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "SANGAMIND",
-        "reason": "Market gate off"
-      },
-      {
         "symbol": "SANSERA",
         "reason": "Market gate off"
       },
       {
-        "symbol": "SBC",
+        "symbol": "SATIN",
         "reason": "Market gate off"
       },
       {
-        "symbol": "SHOPERSTOP",
+        "symbol": "SHAILY",
         "reason": "Market gate off"
       },
       {
-        "symbol": "SHREEJISPG",
+        "symbol": "SHARDAMOTR",
+        "reason": "Market gate off"
+      },
+      {
+        "symbol": "SHRINGARMS",
         "reason": "Market gate off"
       },
       {
@@ -1976,15 +1963,19 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "SKYGOLD",
+        "symbol": "SIGMAADV",
         "reason": "Market gate off"
       },
       {
-        "symbol": "SONACOMS",
+        "symbol": "SMSPHARMA",
         "reason": "Market gate off"
       },
       {
-        "symbol": "STYLAMIND",
+        "symbol": "SOLARINDS",
+        "reason": "Market gate off"
+      },
+      {
+        "symbol": "SUDARSCHEM",
         "reason": "Market gate off"
       },
       {
@@ -1992,7 +1983,7 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "TANLA",
+        "symbol": "TALBROAUTO",
         "reason": "Market gate off"
       },
       {
@@ -2000,11 +1991,11 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "TFCILTD",
+        "symbol": "TCPLPACK",
         "reason": "Market gate off"
       },
       {
-        "symbol": "THELEELA",
+        "symbol": "TFCILTD",
         "reason": "Market gate off"
       },
       {
@@ -2012,7 +2003,7 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "UNIMECH",
+        "symbol": "TITAN",
         "reason": "Market gate off"
       },
       {
@@ -2024,19 +2015,15 @@
         "reason": "Market gate off"
       },
       {
-        "symbol": "VSSL",
+        "symbol": "VARROC",
         "reason": "Market gate off"
       },
       {
-        "symbol": "WELSPUNLIV",
+        "symbol": "VIJAYA",
         "reason": "Market gate off"
       },
       {
-        "symbol": "WEWORK",
-        "reason": "Market gate off"
-      },
-      {
-        "symbol": "WOCKPHARMA",
+        "symbol": "WHEELS",
         "reason": "Market gate off"
       },
       {
@@ -2117,12 +2104,12 @@
     "t10": {
       "name": "Swing, sector strength first (test)",
       "go_live": "2026-11-11",
-      "as_of": "2026-12-07",
-      "value": 1318228.78,
-      "return_pct": -2.35,
+      "as_of": "2026-12-08",
+      "value": 1326823.37,
+      "return_pct": -1.72,
       "worst_fall_pct": -6.34,
-      "swing_rebased_value": 1398419.21,
-      "swing_return_pct": 3.59,
+      "swing_rebased_value": 1397978.34,
+      "swing_return_pct": 3.55,
       "swing_worst_fall_pct": -2.7,
       "open_positions": 6,
       "closed_trades": 5,
@@ -2133,60 +2120,60 @@
           "sector": "Textiles",
           "entry_date": "2026-12-01",
           "entry_price": 115.14,
-          "price_now": 114.9,
-          "gain_pct": -0.21,
-          "value": 74455.2,
-          "days_held": 6
+          "price_now": 115.35,
+          "gain_pct": 0.18,
+          "value": 74746.8,
+          "days_held": 7
         },
         {
           "symbol": "KOTAKBANK",
           "sector": "Banking",
           "entry_date": "2026-11-20",
           "entry_price": 513.21,
-          "price_now": 519.5,
-          "gain_pct": 1.23,
-          "value": 187020.0,
-          "days_held": 17
+          "price_now": 519.8,
+          "gain_pct": 1.28,
+          "value": 187128.0,
+          "days_held": 18
         },
         {
           "symbol": "MAHABANK",
           "sector": "Banking",
           "entry_date": "2026-12-01",
           "entry_price": 100.81,
-          "price_now": 97.56,
-          "gain_pct": -3.22,
-          "value": 142535.16,
-          "days_held": 6
+          "price_now": 101.16,
+          "gain_pct": 0.35,
+          "value": 147794.76,
+          "days_held": 7
         },
         {
           "symbol": "MCX",
           "sector": "Market Infra",
           "entry_date": "2026-11-11",
           "entry_price": 3624.62,
-          "price_now": 4067.1,
-          "gain_pct": 12.21,
-          "value": 284697.0,
-          "days_held": 26
+          "price_now": 4112.4,
+          "gain_pct": 13.46,
+          "value": 287868.0,
+          "days_held": 27
         },
         {
           "symbol": "MOTILALOFS",
           "sector": "Market Infra",
           "entry_date": "2026-11-11",
           "entry_price": 1168.27,
-          "price_now": 1216.8,
-          "gain_pct": 4.15,
-          "value": 227541.6,
-          "days_held": 26
+          "price_now": 1223.3,
+          "gain_pct": 4.71,
+          "value": 228757.1,
+          "days_held": 27
         },
         {
           "symbol": "THELEELA",
           "sector": "Hospitality",
           "entry_date": "2026-11-20",
           "entry_price": 700.35,
-          "price_now": 705.0,
-          "gain_pct": 0.66,
-          "value": 135360.0,
-          "days_held": 17
+          "price_now": 697.05,
+          "gain_pct": -0.47,
+          "value": 133833.6,
+          "days_held": 18
         }
       ],
       "differences": [
@@ -2300,53 +2287,53 @@
     "small_strong": {
       "name": "Swing + Small-strong",
       "go_live": "2026-11-12",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "research_note": "On past data this mix made about 20-25% a year with a worst fall of about 10-15% (Dec 2020 to Sep 2026). Past data, already seen; not a promise. The basket alone can fall much further.",
       "note": "Paper book, no real orders. Reported before tax, like the other shadow books. No verdict before the first judging point (24 months, or 3 month-end gate-off spells, whichever is later).",
       "basket": {
-        "value": 674850.29,
-        "return_pct": -0.02,
+        "value": 672669.7,
+        "return_pct": -0.35,
         "worst_fall_pct": -4.66,
-        "fall_from_peak_pct": -0.02,
-        "month_pct": 1.25,
+        "fall_from_peak_pct": -0.55,
+        "month_pct": 0.93,
         "pct_invested": 100.0,
         "names": 25,
-        "cash": 159.97
+        "cash": 159.99
       },
       "mix_50_50": {
-        "value": 1366852.97,
-        "return_pct": 1.25,
+        "value": 1364454.23,
+        "return_pct": 1.07,
         "worst_fall_pct": -3.5,
-        "fall_from_peak_pct": 0.0,
-        "month_pct": 1.98,
-        "basket_half_share_pct": 49.4,
+        "fall_from_peak_pct": -0.29,
+        "month_pct": 1.8,
+        "basket_half_share_pct": 49.3,
         "basket_half_invested_pct": 100.0,
-        "day_change_inr": 16800.81,
-        "basket_half_inr": 674850.29,
-        "swing_half_inr": 692002.69,
-        "swing_half_scale": 0.4868207067,
-        "scale_date": "2026-12-07"
+        "day_change_inr": -3927.12,
+        "basket_half_inr": 672669.7,
+        "swing_half_inr": 691784.53,
+        "swing_half_scale": 0.486820706,
+        "scale_date": "2026-12-08"
       },
       "mix_70_30": {
-        "value": 1373713.93,
-        "return_pct": 1.76,
+        "value": 1372100.16,
+        "return_pct": 1.64,
         "worst_fall_pct": -3.13,
-        "fall_from_peak_pct": 0.0,
-        "month_pct": 2.26,
-        "basket_half_share_pct": 29.5,
+        "fall_from_peak_pct": -0.18,
+        "month_pct": 2.14,
+        "basket_half_share_pct": 29.4,
         "basket_half_invested_pct": 100.0,
-        "day_change_inr": 17839.25,
-        "basket_half_inr": 404910.17,
-        "swing_half_inr": 968803.76,
-        "swing_half_scale": 0.6815489851,
-        "scale_date": "2026-12-07"
+        "day_change_inr": -2530.8,
+        "basket_half_inr": 403601.82,
+        "swing_half_inr": 968498.34,
+        "swing_half_scale": 0.6815489869,
+        "scale_date": "2026-12-08"
       },
       "swing_rebased": {
-        "value": 1384005.37,
-        "return_pct": 2.52,
+        "value": 1383569.05,
+        "return_pct": 2.49,
         "worst_fall_pct": -2.7,
-        "fall_from_peak_pct": 0.0,
-        "month_pct": 2.69
+        "fall_from_peak_pct": -0.03,
+        "month_pct": 2.66
       },
       "mcap_source": "AMFI average market cap, list for the window ending 2026-06-30",
       "holdings": [
@@ -2355,412 +2342,412 @@
           "sector": "Pharma",
           "entry_date": "2026-11-13",
           "entry_price": 509.2,
-          "price_now": 512.85,
-          "gain_pct": 0.72,
-          "value": 27134.15,
-          "pct_of_half": 4.02,
-          "days_held": 24,
+          "price_now": 539.7,
+          "gain_pct": 5.99,
+          "value": 28554.74,
+          "pct_of_half": 4.24,
+          "days_held": 25,
           "shares": 52.9085,
           "cost_inr": 27000.0,
-          "pnl_inr": 193.12,
+          "pnl_inr": 1613.71,
           "mcap_cr": 3391.3,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "ALGOQUANT",
           "sector": "Market Infra",
           "entry_date": "2026-11-13",
           "entry_price": 84.0,
-          "price_now": 74.13,
-          "gain_pct": -11.75,
-          "value": 23751.73,
-          "pct_of_half": 3.52,
-          "days_held": 24,
+          "price_now": 73.37,
+          "gain_pct": -12.65,
+          "value": 23508.22,
+          "pct_of_half": 3.49,
+          "days_held": 25,
           "shares": 320.4065,
           "cost_inr": 27000.0,
-          "pnl_inr": -3162.41,
+          "pnl_inr": -3405.92,
           "mcap_cr": 1634.8,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "DELTACORP",
           "sector": "Hospitality",
           "entry_date": "2026-11-13",
           "entry_price": 83.7,
-          "price_now": 86.26,
-          "gain_pct": 3.06,
-          "value": 27765.03,
-          "pct_of_half": 4.11,
-          "days_held": 24,
+          "price_now": 84.12,
+          "gain_pct": 0.5,
+          "value": 27076.22,
+          "pct_of_half": 4.03,
+          "days_held": 25,
           "shares": 321.8761,
           "cost_inr": 27000.0,
-          "pnl_inr": 824.0,
+          "pnl_inr": 135.19,
           "mcap_cr": 1743.4,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "FILATEX",
           "sector": "Textiles",
           "entry_date": "2026-11-13",
           "entry_price": 101.35,
-          "price_now": 115.05,
-          "gain_pct": 13.52,
-          "value": 30552.27,
-          "pct_of_half": 4.53,
-          "days_held": 24,
+          "price_now": 115.35,
+          "gain_pct": 13.81,
+          "value": 30631.93,
+          "pct_of_half": 4.55,
+          "days_held": 25,
           "shares": 265.5564,
           "cost_inr": 27000.0,
-          "pnl_inr": 3638.12,
+          "pnl_inr": 3717.79,
           "mcap_cr": 2023.4,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "GUFICBIO",
           "sector": "Pharma",
           "entry_date": "2026-11-13",
           "entry_price": 487.0,
-          "price_now": 420.15,
-          "gain_pct": -13.73,
-          "value": 23219.67,
-          "pct_of_half": 3.44,
-          "days_held": 24,
+          "price_now": 417.95,
+          "gain_pct": -14.18,
+          "value": 23098.08,
+          "pct_of_half": 3.43,
+          "days_held": 25,
           "shares": 55.2652,
           "cost_inr": 27000.0,
-          "pnl_inr": -3694.48,
+          "pnl_inr": -3816.06,
           "mcap_cr": 3116.9,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "HINDOILEXP",
           "sector": "Oil & Gas",
           "entry_date": "2026-12-01",
           "entry_price": 232.01,
-          "price_now": 218.76,
-          "gain_pct": -5.71,
-          "value": 25101.17,
-          "pct_of_half": 3.72,
-          "days_held": 6,
+          "price_now": 220.7,
+          "gain_pct": -4.87,
+          "value": 25323.77,
+          "pct_of_half": 3.76,
+          "days_held": 7,
           "shares": 114.7429,
           "cost_inr": 26679.78,
-          "pnl_inr": -1520.34,
+          "pnl_inr": -1297.74,
           "mcap_cr": 2009.0,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "IOLCP",
           "sector": "Pharma",
           "entry_date": "2026-11-13",
           "entry_price": 206.31,
-          "price_now": 172.26,
-          "gain_pct": -16.5,
-          "value": 22494.61,
-          "pct_of_half": 3.33,
-          "days_held": 24,
+          "price_now": 179.14,
+          "gain_pct": -13.17,
+          "value": 23393.03,
+          "pct_of_half": 3.48,
+          "days_held": 25,
           "shares": 130.5852,
           "cost_inr": 27000.0,
-          "pnl_inr": -4446.43,
+          "pnl_inr": -3548.0,
           "mcap_cr": 2709.8,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "KMEW",
           "sector": "Logistics",
           "entry_date": "2026-11-13",
           "entry_price": 714.9,
-          "price_now": 713.4,
-          "gain_pct": -0.21,
-          "value": 26884.5,
-          "pct_of_half": 3.98,
-          "days_held": 24,
+          "price_now": 729.1,
+          "gain_pct": 1.99,
+          "value": 27476.16,
+          "pct_of_half": 4.08,
+          "days_held": 25,
           "shares": 37.685,
           "cost_inr": 27000.0,
-          "pnl_inr": -56.53,
+          "pnl_inr": 535.13,
           "mcap_cr": 4419.1,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "KPL",
           "sector": "Pharma",
           "entry_date": "2026-11-13",
           "entry_price": 3960.0,
-          "price_now": 4229.0,
-          "gain_pct": 6.79,
-          "value": 28742.4,
-          "pct_of_half": 4.26,
-          "days_held": 24,
+          "price_now": 4178.0,
+          "gain_pct": 5.51,
+          "value": 28395.78,
+          "pct_of_half": 4.22,
+          "days_held": 25,
           "shares": 6.7965,
           "cost_inr": 27000.0,
-          "pnl_inr": 1828.26,
+          "pnl_inr": 1481.64,
           "mcap_cr": 1697.8,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "MAHLOG",
           "sector": "Logistics",
           "entry_date": "2026-12-01",
           "entry_price": 363.4,
-          "price_now": 358.0,
-          "gain_pct": -1.49,
-          "value": 26199.75,
-          "pct_of_half": 3.88,
-          "days_held": 6,
+          "price_now": 353.15,
+          "gain_pct": -2.82,
+          "value": 25844.81,
+          "pct_of_half": 3.84,
+          "days_held": 7,
           "shares": 73.1837,
           "cost_inr": 26679.78,
-          "pnl_inr": -395.19,
+          "pnl_inr": -750.13,
           "mcap_cr": 3643.3,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "MONARCH",
           "sector": "Market Infra",
           "entry_date": "2026-11-13",
           "entry_price": 349.9,
-          "price_now": 331.4,
-          "gain_pct": -5.29,
-          "value": 25453.03,
-          "pct_of_half": 3.77,
-          "days_held": 24,
+          "price_now": 319.5,
+          "gain_pct": -8.69,
+          "value": 24539.05,
+          "pct_of_half": 3.65,
+          "days_held": 25,
           "shares": 76.8046,
           "cost_inr": 27000.0,
-          "pnl_inr": -1420.88,
+          "pnl_inr": -2334.86,
           "mcap_cr": 2369.4,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "NITINSPIN",
           "sector": "Textiles",
           "entry_date": "2026-11-13",
           "entry_price": 676.0,
-          "price_now": 743.3,
-          "gain_pct": 9.96,
-          "value": 29593.61,
-          "pct_of_half": 4.39,
-          "days_held": 24,
+          "price_now": 739.5,
+          "gain_pct": 9.39,
+          "value": 29442.32,
+          "pct_of_half": 4.38,
+          "days_held": 25,
           "shares": 39.8138,
           "cost_inr": 27000.0,
-          "pnl_inr": 2679.47,
+          "pnl_inr": 2528.18,
           "mcap_cr": 2333.3,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "ORIENTHOT",
           "sector": "Hospitality",
           "entry_date": "2026-11-13",
           "entry_price": 173.9,
-          "price_now": 178.8,
-          "gain_pct": 2.82,
-          "value": 27672.51,
-          "pct_of_half": 4.1,
-          "days_held": 24,
+          "price_now": 179.47,
+          "gain_pct": 3.2,
+          "value": 27776.2,
+          "pct_of_half": 4.13,
+          "days_held": 25,
           "shares": 154.7679,
           "cost_inr": 27000.0,
-          "pnl_inr": 758.36,
+          "pnl_inr": 862.06,
           "mcap_cr": 1835.0,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "PARAGMILK",
           "sector": "FMCG",
           "entry_date": "2026-11-13",
           "entry_price": 326.4,
-          "price_now": 376.0,
-          "gain_pct": 15.2,
-          "value": 31035.01,
-          "pct_of_half": 4.6,
-          "days_held": 24,
+          "price_now": 367.85,
+          "gain_pct": 12.7,
+          "value": 30362.31,
+          "pct_of_half": 4.51,
+          "days_held": 25,
           "shares": 82.5399,
           "cost_inr": 27000.0,
-          "pnl_inr": 4093.98,
+          "pnl_inr": 3421.28,
           "mcap_cr": 2839.0,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "PDSL",
           "sector": "Textiles",
           "entry_date": "2026-11-13",
           "entry_price": 416.9,
-          "price_now": 486.0,
-          "gain_pct": 16.57,
-          "value": 31406.43,
-          "pct_of_half": 4.65,
-          "days_held": 24,
+          "price_now": 473.3,
+          "gain_pct": 13.53,
+          "value": 30585.73,
+          "pct_of_half": 4.55,
+          "days_held": 25,
           "shares": 64.6223,
           "cost_inr": 27000.0,
-          "pnl_inr": 4465.4,
+          "pnl_inr": 3644.7,
           "mcap_cr": 4384.6,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "SAMHI",
           "sector": "Hospitality",
           "entry_date": "2026-12-01",
           "entry_price": 160.0,
-          "price_now": 152.77,
-          "gain_pct": -4.52,
-          "value": 25393.18,
-          "pct_of_half": 3.76,
-          "days_held": 6,
+          "price_now": 153.22,
+          "gain_pct": -4.24,
+          "value": 25467.98,
+          "pct_of_half": 3.79,
+          "days_held": 7,
           "shares": 166.2184,
           "cost_inr": 26679.78,
-          "pnl_inr": -1201.76,
+          "pnl_inr": -1126.96,
           "mcap_cr": 3616.7,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "SANGAMIND",
           "sector": "Textiles",
           "entry_date": "2026-11-13",
           "entry_price": 640.3,
-          "price_now": 732.4,
-          "gain_pct": 14.38,
-          "value": 30739.43,
-          "pct_of_half": 4.55,
-          "days_held": 24,
+          "price_now": 722.05,
+          "gain_pct": 12.77,
+          "value": 30305.03,
+          "pct_of_half": 4.51,
+          "days_held": 25,
           "shares": 41.9708,
           "cost_inr": 27000.0,
-          "pnl_inr": 3865.51,
+          "pnl_inr": 3431.11,
           "mcap_cr": 2411.1,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "SBC",
           "sector": "Textiles",
           "entry_date": "2026-11-13",
           "entry_price": 69.66,
-          "price_now": 73.42,
-          "gain_pct": 5.4,
-          "value": 28395.21,
-          "pct_of_half": 4.21,
-          "days_held": 24,
+          "price_now": 73.59,
+          "gain_pct": 5.64,
+          "value": 28460.96,
+          "pct_of_half": 4.23,
+          "days_held": 25,
           "shares": 386.7504,
           "cost_inr": 27000.0,
-          "pnl_inr": 1454.18,
+          "pnl_inr": 1519.93,
           "mcap_cr": 1576.3,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "SMSPHARMA",
           "sector": "Pharma",
           "entry_date": "2026-11-13",
           "entry_price": 525.05,
-          "price_now": 500.25,
-          "gain_pct": -4.72,
-          "value": 25668.51,
-          "pct_of_half": 3.8,
-          "days_held": 24,
+          "price_now": 503.9,
+          "gain_pct": -4.03,
+          "value": 25855.8,
+          "pct_of_half": 3.84,
+          "days_held": 25,
           "shares": 51.3114,
           "cost_inr": 27000.0,
-          "pnl_inr": -1272.52,
+          "pnl_inr": -1085.24,
           "mcap_cr": 3488.1,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "SOLARA",
           "sector": "Pharma",
           "entry_date": "2026-11-13",
           "entry_price": 676.2,
-          "price_now": 628.2,
-          "gain_pct": -7.1,
-          "value": 25028.62,
-          "pct_of_half": 3.71,
-          "days_held": 24,
+          "price_now": 621.4,
+          "gain_pct": -8.1,
+          "value": 24757.7,
+          "pct_of_half": 3.68,
+          "days_held": 25,
           "shares": 39.8418,
           "cost_inr": 27000.0,
-          "pnl_inr": -1912.41,
+          "pnl_inr": -2183.33,
           "mcap_cr": 1972.5,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "SPORTKING",
           "sector": "Textiles",
           "entry_date": "2026-11-13",
           "entry_price": 208.95,
-          "price_now": 251.4,
-          "gain_pct": 20.32,
-          "value": 32381.98,
-          "pct_of_half": 4.8,
-          "days_held": 24,
+          "price_now": 244.45,
+          "gain_pct": 16.99,
+          "value": 31486.78,
+          "pct_of_half": 4.68,
+          "days_held": 25,
           "shares": 128.8066,
           "cost_inr": 27000.0,
-          "pnl_inr": 5467.84,
+          "pnl_inr": 4572.64,
           "mcap_cr": 1731.3,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "TASTYBITE",
           "sector": "FMCG",
           "entry_date": "2026-11-13",
           "entry_price": 10801.0,
-          "price_now": 10123.0,
-          "gain_pct": -6.28,
-          "value": 25224.69,
+          "price_now": 10083.0,
+          "gain_pct": -6.65,
+          "value": 25125.02,
           "pct_of_half": 3.74,
-          "days_held": 24,
+          "days_held": 25,
           "shares": 2.4918,
           "cost_inr": 27000.0,
-          "pnl_inr": -1689.45,
+          "pnl_inr": -1789.13,
           "mcap_cr": 1908.0,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "VENKEYS",
           "sector": "FMCG",
           "entry_date": "2026-11-13",
           "entry_price": 1605.0,
-          "price_now": 1375.1,
-          "gain_pct": -14.32,
-          "value": 23058.97,
-          "pct_of_half": 3.42,
-          "days_held": 24,
+          "price_now": 1379.6,
+          "gain_pct": -14.04,
+          "value": 23134.43,
+          "pct_of_half": 3.44,
+          "days_held": 25,
           "shares": 16.7689,
           "cost_inr": 27000.0,
-          "pnl_inr": -3855.18,
+          "pnl_inr": -3779.72,
           "mcap_cr": 2048.0,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "VINCOFE",
           "sector": "FMCG",
           "entry_date": "2026-11-13",
           "entry_price": 163.5,
-          "price_now": 149.0,
-          "gain_pct": -8.87,
-          "value": 24527.26,
-          "pct_of_half": 3.63,
-          "days_held": 24,
+          "price_now": 155.6,
+          "gain_pct": -4.83,
+          "value": 25613.7,
+          "pct_of_half": 3.81,
+          "days_held": 25,
           "shares": 164.6125,
           "cost_inr": 27000.0,
-          "pnl_inr": -2386.88,
+          "pnl_inr": -1300.44,
           "mcap_cr": 2081.2,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         },
         {
           "symbol": "VRLLOG",
           "sector": "Logistics",
           "entry_date": "2026-11-13",
           "entry_price": 331.0,
-          "price_now": 335.0,
-          "gain_pct": 1.21,
-          "value": 27266.6,
-          "pct_of_half": 4.04,
-          "days_held": 24,
+          "price_now": 323.05,
+          "gain_pct": -2.4,
+          "value": 26293.96,
+          "pct_of_half": 3.91,
+          "days_held": 25,
           "shares": 81.3928,
           "cost_inr": 27000.0,
-          "pnl_inr": 325.57,
+          "pnl_inr": -647.07,
           "mcap_cr": 4531.6,
-          "price_time_ist": "2026-12-07 14:43"
+          "price_time_ist": "2026-12-08 14:44"
         }
       ],
       "basket_totals": {
         "invested_at_cost_inr": 674039.34,
         "invested_at_entry_price_inr": 672110.64,
-        "value_inr": 674690.32,
-        "unrealised_inr": 650.98,
-        "unrealised_pct": 0.1,
-        "price_gain_inr": 2579.35,
+        "value_inr": 672509.71,
+        "unrealised_inr": -1529.63,
+        "unrealised_pct": -0.23,
+        "price_gain_inr": 398.76,
         "realised_inr": -800.83,
         "charges_paid_inr": 1033.2,
-        "cash_inr": 159.97
+        "cash_inr": 159.99
       },
       "rebuilds": [
         {
@@ -2852,7 +2839,7 @@
             }
           ],
           "trimmed": [],
-          "basket_return_pct": 1.25,
+          "basket_return_pct": 0.93,
           "return_to": "latest run"
         }
       ],
@@ -2894,7 +2881,7 @@
           "reason": "no longer qualifies"
         }
       ],
-      "marked_at_ist": "2026-12-07 14:43",
+      "marked_at_ist": "2026-12-08 14:44",
       "marking_note": "The basket is priced at the 2:40 pm run only (Kite quotes). The 3:46 pm run re-marks Swing's positions but not the basket: that would need 25 more Kite calls (inbox 034). The 2:40 pm values are the book's daily marks.",
       "last_month_end": {
         "date": "2026-11-30",
@@ -2957,11 +2944,11 @@
       "watch_lines": [],
       "watch_lines_detail": [],
       "swing_half": {
-        "date": "2026-12-07",
-        "priced_at_ist": "2026-12-07 14:43",
-        "scale": 0.4868207067,
-        "swing_value_inr": 1421473.41,
-        "half_value_inr": 692002.69,
+        "date": "2026-12-08",
+        "priced_at_ist": "2026-12-08 14:44",
+        "scale": 0.486820706,
+        "swing_value_inr": 1421025.28,
+        "half_value_inr": 691784.53,
         "holdings": [
           {
             "symbol": "GCSL",
@@ -2970,11 +2957,11 @@
             "shares_in_half": 222.9639,
             "entry_date": "2026-11-17",
             "entry_price": 828.03,
-            "price_now": 883.9,
-            "pnl_inr": 12456.99,
-            "gain_pct": 6.75,
-            "value_inr": 197077.78,
-            "pct_of_mix": 14.42,
+            "price_now": 880.25,
+            "pnl_inr": 11643.17,
+            "gain_pct": 6.31,
+            "value_inr": 196263.96,
+            "pct_of_mix": 14.38,
             "phase": 1,
             "exit_rule": "stop Rs 786.63 (5.0% below entry)"
           },
@@ -2985,11 +2972,11 @@
             "shares_in_half": 272.1328,
             "entry_date": "2026-11-20",
             "entry_price": 218.8,
-            "price_now": 218.86,
-            "pnl_inr": 16.33,
-            "gain_pct": 0.03,
-            "value_inr": 59558.98,
-            "pct_of_mix": 4.36,
+            "price_now": 220.63,
+            "pnl_inr": 498.0,
+            "gain_pct": 0.84,
+            "value_inr": 60040.65,
+            "pct_of_mix": 4.4,
             "phase": 1,
             "exit_rule": "stop Rs 193.70 (11.5% below entry)"
           },
@@ -3000,11 +2987,11 @@
             "shares_in_half": 108.561,
             "entry_date": "2026-11-20",
             "entry_price": 584.48,
-            "price_now": 685.5,
-            "pnl_inr": 10966.83,
-            "gain_pct": 17.28,
-            "value_inr": 74418.58,
-            "pct_of_mix": 5.44,
+            "price_now": 677.9,
+            "pnl_inr": 10141.77,
+            "gain_pct": 15.98,
+            "value_inr": 73593.51,
+            "pct_of_mix": 5.39,
             "phase": 2,
             "exit_rule": "sell on a close below its 13-day average (phase 2)"
           },
@@ -3015,10 +3002,10 @@
             "shares_in_half": 14.6046,
             "entry_date": "2026-11-20",
             "entry_price": 2935.63,
-            "price_now": 3034.8,
-            "pnl_inr": 1448.34,
-            "gain_pct": 3.38,
-            "value_inr": 44322.1,
+            "price_now": 3025.0,
+            "pnl_inr": 1305.21,
+            "gain_pct": 3.04,
+            "value_inr": 44178.98,
             "pct_of_mix": 3.24,
             "phase": 1,
             "exit_rule": "stop Rs 2,651.32 (9.7% below entry)"
@@ -3030,11 +3017,11 @@
             "shares_in_half": 2166.3521,
             "entry_date": "2026-11-03",
             "entry_price": 67.29,
-            "price_now": 73.39,
-            "pnl_inr": 13214.75,
-            "gain_pct": 9.07,
-            "value_inr": 158988.58,
-            "pct_of_mix": 11.63,
+            "price_now": 73.59,
+            "pnl_inr": 13648.02,
+            "gain_pct": 9.36,
+            "value_inr": 159421.85,
+            "pct_of_mix": 11.68,
             "phase": 2,
             "exit_rule": "sell on a close below its 13-day average (phase 2)"
           },
@@ -3045,11 +3032,11 @@
             "shares_in_half": 770.1504,
             "entry_date": "2026-11-03",
             "entry_price": 160.48,
-            "price_now": 175.87,
-            "pnl_inr": 11852.61,
-            "gain_pct": 9.59,
-            "value_inr": 135446.34,
-            "pct_of_mix": 9.91,
+            "price_now": 176.7,
+            "pnl_inr": 12491.84,
+            "gain_pct": 10.11,
+            "value_inr": 136085.57,
+            "pct_of_mix": 9.97,
             "phase": 2,
             "exit_rule": "sell on a close below its 13-day average (phase 2)"
           }
@@ -3058,440 +3045,34 @@
           {
             "symbol": "GILT5YBEES",
             "units_in_half": 84.0404,
-            "price": 66.15,
-            "value_inr": 5559.27,
-            "pnl_inr": 7.45,
+            "price": 66.23,
+            "value_inr": 5566.0,
+            "pnl_inr": 14.17,
             "pct_of_mix": 0.41
           }
         ],
-        "cash_inr": 16631.05,
-        "stocks_inr": 669812.36,
-        "sleeve_inr": 5559.27,
-        "rows_total_inr": 692002.68,
-        "gap_inr": 0.01,
+        "cash_inr": 16634.01,
+        "stocks_inr": 669584.52,
+        "sleeve_inr": 5566.0,
+        "rows_total_inr": 691784.53,
+        "gap_inr": 0.0,
         "note": "The paper mix holds Swing scaled to its half (fractional shares, as in the research engine). Stocks are at the 2:40 pm run's prices; the sleeve and cash are as that run leaves them, after its sleeve rebalance, so the rows can differ from the half's value by that rebalance's costs. Swing's results before 12 Nov are not part of this mix; it starts from Swing's value on 12 Nov."
       }
     }
   },
   "marks_basis": {
-    "decided_on": "2026-12-07",
+    "decided_on": "2026-12-08",
     "v3_scale": 0.5000000000000001,
-    "etf_half_actual": 707424.7070737091,
-    "etf_sim_value": 707204.4261088087,
+    "etf_half_actual": 713814.930254655,
+    "etf_sim_value": 713592.6594744227,
     "etf_sim_cash": 0.0,
     "etf_holdings_units": {
       "ETF": 2999.1705941849395
     },
     "book_c_v3_scale": 0.2999999999999999,
-    "book_c_etf_actual": 990394.5899031927,
-    "book_d_etf_actual": 1414849.4141474182,
+    "book_c_etf_actual": 999340.9023565168,
+    "book_d_etf_actual": 1427629.86050931,
     "buy_hold_base_price": 231.67,
-    "swing_cash": 34162.57
-  },
-  "morning": {
-    "marked_at_ist": "2026-12-08 10:41",
-    "decisions_from": "2026-12-07",
-    "swing": 1418404.31,
-    "swing_return_pct": 5.07,
-    "blend": 1422147.06,
-    "blend_return_pct": 5.34,
-    "book_c": 1423644.15,
-    "book_c_return_pct": 5.46,
-    "book_d": 1425889.8,
-    "book_d_return_pct": 5.62,
-    "buy_hold": 1384788.71,
-    "buy_hold_return_pct": 2.58,
-    "live_return_pct": -0.45,
-    "positions": [
-      {
-        "symbol": "GCSL",
-        "shares": 458,
-        "entry_price": 828.03,
-        "price_now": 880.2,
-        "price_is_today": true,
-        "unrealised_pct": 6.3
-      },
-      {
-        "symbol": "HINDOILEXP",
-        "shares": 559,
-        "entry_price": 218.8,
-        "price_now": 218.92,
-        "price_is_today": true,
-        "unrealised_pct": 0.05
-      },
-      {
-        "symbol": "ICIL",
-        "shares": 223,
-        "entry_price": 584.48,
-        "price_now": 674.5,
-        "price_is_today": true,
-        "unrealised_pct": 15.4
-      },
-      {
-        "symbol": "NEOGEN",
-        "shares": 30,
-        "entry_price": 2935.63,
-        "price_now": 2997.3,
-        "price_is_today": true,
-        "unrealised_pct": 2.1
-      },
-      {
-        "symbol": "SBC",
-        "shares": 4450,
-        "entry_price": 67.29,
-        "price_now": 73.73,
-        "price_is_today": true,
-        "unrealised_pct": 9.57
-      },
-      {
-        "symbol": "TFCILTD",
-        "shares": 1582,
-        "entry_price": 160.48,
-        "price_now": 176.27,
-        "price_is_today": true,
-        "unrealised_pct": 9.84
-      }
-    ],
-    "gate_confirmation": null,
-    "note": "Marked at the morning price; no decision is made at this run."
-  },
-  "signal_drift": {
-    "days": 35,
-    "first_day": "2026-10-15",
-    "last_day": "2026-12-07",
-    "decide_signals": 2377,
-    "kept": 2117,
-    "dropped_by_close": 260,
-    "added_by_close": 372,
-    "dropped_pct_of_decide": 10.9,
-    "added_pct_of_close": 14.9,
-    "bought": 9,
-    "bought_but_dropped_by_close": {
-      "buys": 0,
-      "completed_20d": 0,
-      "average_20d_return_pct": null,
-      "average_return_to_date_pct": null,
-      "symbols": []
-    },
-    "bought_and_kept": {
-      "buys": 9,
-      "completed_20d": 5,
-      "average_20d_return_pct": -0.35,
-      "average_return_to_date_pct": 2.89,
-      "symbols": [
-        "SBC (2026-11-03)",
-        "SMSPHARMA (2026-11-03)",
-        "SSWL (2026-11-03)",
-        "TFCILTD (2026-11-03)",
-        "WHEELS (2026-11-03)",
-        "GCSL (2026-11-17)",
-        "HINDOILEXP (2026-11-20)",
-        "ICIL (2026-11-20)",
-        "NEOGEN (2026-11-20)"
-      ]
-    },
-    "per_day": [
-      {
-        "date": "2026-10-23",
-        "decide": 7,
-        "close": 8,
-        "kept": 7,
-        "dropped": 0,
-        "added": 1,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-10-26",
-        "decide": 27,
-        "close": 29,
-        "kept": 23,
-        "dropped": 4,
-        "added": 6,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-10-27",
-        "decide": 54,
-        "close": 62,
-        "kept": 50,
-        "dropped": 4,
-        "added": 12,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-10-28",
-        "decide": 47,
-        "close": 51,
-        "kept": 41,
-        "dropped": 6,
-        "added": 10,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-10-29",
-        "decide": 50,
-        "close": 46,
-        "kept": 40,
-        "dropped": 10,
-        "added": 6,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-10-30",
-        "decide": 21,
-        "close": 26,
-        "kept": 18,
-        "dropped": 3,
-        "added": 8,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-02",
-        "decide": 59,
-        "close": 61,
-        "kept": 52,
-        "dropped": 7,
-        "added": 9,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-03",
-        "decide": 62,
-        "close": 67,
-        "kept": 56,
-        "dropped": 6,
-        "added": 11,
-        "bought": 5,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-04",
-        "decide": 101,
-        "close": 113,
-        "kept": 99,
-        "dropped": 2,
-        "added": 14,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-05",
-        "decide": 68,
-        "close": 68,
-        "kept": 56,
-        "dropped": 12,
-        "added": 12,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-06",
-        "decide": 50,
-        "close": 58,
-        "kept": 45,
-        "dropped": 5,
-        "added": 13,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-09",
-        "decide": 78,
-        "close": 82,
-        "kept": 68,
-        "dropped": 10,
-        "added": 14,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-11",
-        "decide": 115,
-        "close": 116,
-        "kept": 106,
-        "dropped": 9,
-        "added": 10,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-12",
-        "decide": 110,
-        "close": 120,
-        "kept": 104,
-        "dropped": 6,
-        "added": 16,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-13",
-        "decide": 81,
-        "close": 93,
-        "kept": 74,
-        "dropped": 7,
-        "added": 19,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-16",
-        "decide": 63,
-        "close": 72,
-        "kept": 54,
-        "dropped": 9,
-        "added": 18,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-17",
-        "decide": 104,
-        "close": 93,
-        "kept": 86,
-        "dropped": 18,
-        "added": 7,
-        "bought": 1,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-18",
-        "decide": 60,
-        "close": 60,
-        "kept": 52,
-        "dropped": 8,
-        "added": 8,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-19",
-        "decide": 114,
-        "close": 113,
-        "kept": 100,
-        "dropped": 14,
-        "added": 13,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-20",
-        "decide": 74,
-        "close": 75,
-        "kept": 65,
-        "dropped": 9,
-        "added": 10,
-        "bought": 3,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-23",
-        "decide": 66,
-        "close": 65,
-        "kept": 57,
-        "dropped": 9,
-        "added": 8,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-25",
-        "decide": 80,
-        "close": 85,
-        "kept": 72,
-        "dropped": 8,
-        "added": 13,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-26",
-        "decide": 74,
-        "close": 68,
-        "kept": 63,
-        "dropped": 11,
-        "added": 5,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-27",
-        "decide": 80,
-        "close": 87,
-        "kept": 73,
-        "dropped": 7,
-        "added": 14,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-11-30",
-        "decide": 134,
-        "close": 128,
-        "kept": 108,
-        "dropped": 26,
-        "added": 20,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-12-01",
-        "decide": 93,
-        "close": 93,
-        "kept": 87,
-        "dropped": 6,
-        "added": 6,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-12-02",
-        "decide": 72,
-        "close": 80,
-        "kept": 67,
-        "dropped": 5,
-        "added": 13,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-12-03",
-        "decide": 92,
-        "close": 102,
-        "kept": 87,
-        "dropped": 5,
-        "added": 15,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-12-04",
-        "decide": 78,
-        "close": 91,
-        "kept": 73,
-        "dropped": 5,
-        "added": 18,
-        "bought": 0,
-        "bought_dropped": 0
-      },
-      {
-        "date": "2026-12-07",
-        "decide": 103,
-        "close": 117,
-        "kept": 99,
-        "dropped": 4,
-        "added": 18,
-        "bought": 0,
-        "bought_dropped": 0
-      }
-    ],
-    "note": "Close list = the live VCP clause re-run at the next 10:40 update on the decide day's settled bars. Market cap and quarterly profit in the clause are read as of the re-run. Records only \u2014 the close list changes no decision."
+    "swing_cash": 34168.65
   }
 }
