@@ -8,7 +8,7 @@
       "entry_date": "2026-10-28",
       "stop_price": 317.73,
       "stop_unlocked": false,
-      "high_since_entry": 368.85,
+      "high_since_entry": 371.25,
       "conviction": "\ud83d\udcca STANDARD",
       "rs_tier": "LOW",
       "rs_composite": 8.05,
@@ -26,8 +26,8 @@
       "equity_curve_mult": 0.5,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 364.5,
-      "unrealised_pct": 6.69,
+      "current_price": 366.95,
+      "unrealised_pct": 7.41,
       "ca_through": "2026-12-08"
     },
     {
@@ -56,8 +56,8 @@
       "equity_curve_mult": 0.75,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 706.2,
-      "unrealised_pct": 2.05,
+      "current_price": 697.6,
+      "unrealised_pct": 0.81,
       "ca_through": "2026-12-08"
     },
     {
@@ -86,8 +86,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 173.09,
-      "unrealised_pct": 19.85,
+      "current_price": 167.73,
+      "unrealised_pct": 16.14,
       "ca_through": "2026-12-08"
     },
     {
@@ -116,8 +116,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 879.95,
-      "unrealised_pct": 4.1,
+      "current_price": 879.15,
+      "unrealised_pct": 4.0,
       "ca_through": "2026-12-08"
     },
     {
@@ -128,7 +128,7 @@
       "entry_date": "2026-11-20",
       "stop_price": 63.84,
       "stop_unlocked": false,
-      "high_since_entry": 74.69,
+      "high_since_entry": 74.78,
       "conviction": "\ud83d\udcca STANDARD",
       "rs_tier": "HIGH",
       "rs_composite": 38.66,
@@ -146,8 +146,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 74.6,
-      "unrealised_pct": 8.67,
+      "current_price": 73.68,
+      "unrealised_pct": 7.33,
       "ca_through": "2026-12-08"
     },
     {
@@ -158,7 +158,7 @@
       "entry_date": "2026-11-20",
       "stop_price": 1815.64,
       "stop_unlocked": false,
-      "high_since_entry": 1993.8,
+      "high_since_entry": 2040.0,
       "conviction": "\ud83d\udcca STANDARD",
       "rs_tier": "HIGH",
       "rs_composite": 26.18,
@@ -176,12 +176,12 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 1977.8,
-      "unrealised_pct": 1.31,
+      "current_price": 2024.0,
+      "unrealised_pct": 3.67,
       "ca_through": "2026-12-08"
     }
   ],
-  "last_updated": "2026-12-08 09:27 IST",
+  "last_updated": "2026-12-08 11:25 IST",
   "closed_today_map": {
     "2026-12-08": []
   }
