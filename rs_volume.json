@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T01:20:12.307277+05:30",
+  "generated_at": "2026-12-09T04:04:55.521192+05:30",
   "market_date": "2026-12-09",
-  "total_stocks": 86,
-  "failed": 1,
+  "total_stocks": 87,
+  "failed": 0,
   "stocks": [
     {
       "symbol": "HMAAGRO",
@@ -2355,6 +2355,34 @@
       "pullback_confirmed": false,
       "rs_tier": "HIGH",
       "rs_percentile": 87.2
+    },
+    {
+      "symbol": "AONESTEELS",
+      "sector": "Capital Goods",
+      "cap": "Small Cap",
+      "quality_tier": "SB",
+      "market_cap_cr": 4156.77,
+      "price": 542.35,
+      "chg_pct": 0.77,
+      "vol_yesterday": 1158567,
+      "vol_20d_avg": 2008320,
+      "vol_3m_avg": 1477493,
+      "vol_ratio_20d": 1.359,
+      "vol_ratio_1d": 0.784,
+      "vol_label": "ABOVE_AVG",
+      "rs_score_fresh": null,
+      "rs_confidence": "N/A",
+      "rs_benchmark_used": "SC250",
+      "rs_benchmark_fallback": false,
+      "rs_drift": null,
+      "rs_drift_flag": false,
+      "composite_score": 0.0,
+      "ema9": 504.76,
+      "ema21": 473.18,
+      "pullback_zone": false,
+      "pullback_confirmed": false,
+      "rs_tier": "HIGH",
+      "rs_percentile": 97.0
     },
     {
       "symbol": "STEAMHOUSE",
