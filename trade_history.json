@@ -1568,6 +1568,22 @@
       "capital_per_slot": 184200,
       "exit_reason": "SI Crossover \ud83d\udd35",
       "month": "2026-12"
+    },
+    {
+      "symbol": "NELCAST",
+      "scanner": "Mark Screener",
+      "conviction": "\ud83d\ude80 STRONG",
+      "rs_tier": "HIGH",
+      "entry_price": 144.42,
+      "exit_price": 190.6,
+      "entry_date": "2026-11-20",
+      "exit_date": "2026-12-10",
+      "hold_days": 20,
+      "pnl_pct": 31.98,
+      "pnl_inr": 58962,
+      "capital_per_slot": 184371,
+      "exit_reason": "SI Crossover \ud83d\udd35",
+      "month": "2026-12"
     }
   ]
 }
