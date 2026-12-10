@@ -8,7 +8,7 @@
       "entry_date": "2026-10-28",
       "stop_price": 317.73,
       "stop_unlocked": true,
-      "high_since_entry": 382.9,
+      "high_since_entry": 384.4,
       "conviction": "\ud83d\udcca STANDARD",
       "rs_tier": "LOW",
       "rs_composite": 8.05,
@@ -26,9 +26,9 @@
       "equity_curve_mult": 0.5,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 381.4,
-      "unrealised_pct": 11.63,
-      "ca_through": "2026-12-09"
+      "current_price": 381.8,
+      "unrealised_pct": 11.75,
+      "ca_through": "2026-12-10"
     },
     {
       "symbol": "THELEELA",
@@ -56,9 +56,9 @@
       "equity_curve_mult": 0.75,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 707.85,
-      "unrealised_pct": 2.29,
-      "ca_through": "2026-12-09"
+      "current_price": 719.5,
+      "unrealised_pct": 3.97,
+      "ca_through": "2026-12-10"
     },
     {
       "symbol": "NELCAST",
@@ -86,9 +86,9 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 195.77,
-      "unrealised_pct": 35.56,
-      "ca_through": "2026-12-09"
+      "current_price": 194.62,
+      "unrealised_pct": 34.76,
+      "ca_through": "2026-12-10"
     },
     {
       "symbol": "GCSL",
@@ -116,9 +116,9 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 885.45,
-      "unrealised_pct": 4.75,
-      "ca_through": "2026-12-09"
+      "current_price": 886.0,
+      "unrealised_pct": 4.81,
+      "ca_through": "2026-12-10"
     },
     {
       "symbol": "SBC",
@@ -146,9 +146,9 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 74.07,
-      "unrealised_pct": 7.9,
-      "ca_through": "2026-12-09"
+      "current_price": 74.15,
+      "unrealised_pct": 8.01,
+      "ca_through": "2026-12-10"
     },
     {
       "symbol": "ATHERENERG",
@@ -176,13 +176,13 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 2006.0,
-      "unrealised_pct": 2.75,
-      "ca_through": "2026-12-09"
+      "current_price": 2031.0,
+      "unrealised_pct": 4.03,
+      "ca_through": "2026-12-10"
     }
   ],
-  "last_updated": "2026-12-09 15:46 IST",
+  "last_updated": "2026-12-10 09:27 IST",
   "closed_today_map": {
-    "2026-12-09": []
+    "2026-12-10": []
   }
 }
