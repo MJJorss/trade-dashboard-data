@@ -2002,7 +2002,7 @@
   "trueup": {
     "latest": {
       "date": "2026-12-09",
-      "trued_up_at_ist": "2026-12-10 10:41",
+      "trued_up_at_ist": "2026-12-10 15:46",
       "decided_at_ist": "14:43",
       "rows": [],
       "average_gap_pct": null,
@@ -2989,5 +2989,403 @@
     "book_d_etf_actual": 1419049.56083912,
     "buy_hold_base_price": 231.67,
     "swing_cash": 238570.4
+  },
+  "morning": {
+    "marked_at_ist": "2026-12-10 15:46",
+    "decisions_from": "2026-12-10",
+    "swing": 1430431.41,
+    "swing_return_pct": 5.96,
+    "blend": 1424590.48,
+    "blend_return_pct": 5.53,
+    "book_c": 1422254.11,
+    "book_c_return_pct": 5.35,
+    "book_d": 1418749.55,
+    "book_d_return_pct": 5.09,
+    "buy_hold": 1377854.28,
+    "buy_hold_return_pct": 2.06,
+    "live_return_pct": 2.09,
+    "positions": [
+      {
+        "symbol": "GCSL",
+        "shares": 458,
+        "entry_price": 828.03,
+        "price_now": 882.3,
+        "price_is_today": true,
+        "unrealised_pct": 6.55
+      },
+      {
+        "symbol": "HINDOILEXP",
+        "shares": 559,
+        "entry_price": 218.8,
+        "price_now": 240.0,
+        "price_is_today": true,
+        "unrealised_pct": 9.69
+      },
+      {
+        "symbol": "ICIL",
+        "shares": 223,
+        "entry_price": 584.48,
+        "price_now": 677.0,
+        "price_is_today": true,
+        "unrealised_pct": 15.83
+      },
+      {
+        "symbol": "NEOGEN",
+        "shares": 30,
+        "entry_price": 2935.63,
+        "price_now": 3040.0,
+        "price_is_today": true,
+        "unrealised_pct": 3.56
+      },
+      {
+        "symbol": "SBC",
+        "shares": 4450,
+        "entry_price": 67.29,
+        "price_now": 74.58,
+        "price_is_today": true,
+        "unrealised_pct": 10.83
+      }
+    ],
+    "gate_confirmation": null,
+    "note": "Marked at the morning price; no decision is made at this run."
+  },
+  "signal_drift": {
+    "days": 37,
+    "first_day": "2026-10-15",
+    "last_day": "2026-12-09",
+    "decide_signals": 2571,
+    "kept": 2293,
+    "dropped_by_close": 278,
+    "added_by_close": 396,
+    "dropped_pct_of_decide": 10.8,
+    "added_pct_of_close": 14.7,
+    "bought": 9,
+    "bought_but_dropped_by_close": {
+      "buys": 0,
+      "completed_20d": 0,
+      "average_20d_return_pct": null,
+      "average_return_to_date_pct": null,
+      "symbols": []
+    },
+    "bought_and_kept": {
+      "buys": 9,
+      "completed_20d": 5,
+      "average_20d_return_pct": -0.35,
+      "average_return_to_date_pct": 3.38,
+      "symbols": [
+        "SBC (2026-11-03)",
+        "SMSPHARMA (2026-11-03)",
+        "SSWL (2026-11-03)",
+        "TFCILTD (2026-11-03)",
+        "WHEELS (2026-11-03)",
+        "GCSL (2026-11-17)",
+        "HINDOILEXP (2026-11-20)",
+        "ICIL (2026-11-20)",
+        "NEOGEN (2026-11-20)"
+      ]
+    },
+    "per_day": [
+      {
+        "date": "2026-10-27",
+        "decide": 54,
+        "close": 62,
+        "kept": 50,
+        "dropped": 4,
+        "added": 12,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-10-28",
+        "decide": 47,
+        "close": 51,
+        "kept": 41,
+        "dropped": 6,
+        "added": 10,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-10-29",
+        "decide": 50,
+        "close": 46,
+        "kept": 40,
+        "dropped": 10,
+        "added": 6,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-10-30",
+        "decide": 21,
+        "close": 26,
+        "kept": 18,
+        "dropped": 3,
+        "added": 8,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-02",
+        "decide": 59,
+        "close": 61,
+        "kept": 52,
+        "dropped": 7,
+        "added": 9,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-03",
+        "decide": 62,
+        "close": 67,
+        "kept": 56,
+        "dropped": 6,
+        "added": 11,
+        "bought": 5,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-04",
+        "decide": 101,
+        "close": 113,
+        "kept": 99,
+        "dropped": 2,
+        "added": 14,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-05",
+        "decide": 68,
+        "close": 68,
+        "kept": 56,
+        "dropped": 12,
+        "added": 12,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-06",
+        "decide": 50,
+        "close": 58,
+        "kept": 45,
+        "dropped": 5,
+        "added": 13,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-09",
+        "decide": 78,
+        "close": 82,
+        "kept": 68,
+        "dropped": 10,
+        "added": 14,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-11",
+        "decide": 115,
+        "close": 116,
+        "kept": 106,
+        "dropped": 9,
+        "added": 10,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-12",
+        "decide": 110,
+        "close": 120,
+        "kept": 104,
+        "dropped": 6,
+        "added": 16,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-13",
+        "decide": 81,
+        "close": 93,
+        "kept": 74,
+        "dropped": 7,
+        "added": 19,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-16",
+        "decide": 63,
+        "close": 72,
+        "kept": 54,
+        "dropped": 9,
+        "added": 18,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-17",
+        "decide": 104,
+        "close": 93,
+        "kept": 86,
+        "dropped": 18,
+        "added": 7,
+        "bought": 1,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-18",
+        "decide": 60,
+        "close": 60,
+        "kept": 52,
+        "dropped": 8,
+        "added": 8,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-19",
+        "decide": 114,
+        "close": 113,
+        "kept": 100,
+        "dropped": 14,
+        "added": 13,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-20",
+        "decide": 74,
+        "close": 75,
+        "kept": 65,
+        "dropped": 9,
+        "added": 10,
+        "bought": 3,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-23",
+        "decide": 66,
+        "close": 65,
+        "kept": 57,
+        "dropped": 9,
+        "added": 8,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-25",
+        "decide": 80,
+        "close": 85,
+        "kept": 72,
+        "dropped": 8,
+        "added": 13,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-26",
+        "decide": 74,
+        "close": 68,
+        "kept": 63,
+        "dropped": 11,
+        "added": 5,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-27",
+        "decide": 80,
+        "close": 87,
+        "kept": 73,
+        "dropped": 7,
+        "added": 14,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-11-30",
+        "decide": 134,
+        "close": 128,
+        "kept": 108,
+        "dropped": 26,
+        "added": 20,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-12-01",
+        "decide": 93,
+        "close": 93,
+        "kept": 87,
+        "dropped": 6,
+        "added": 6,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-12-02",
+        "decide": 72,
+        "close": 80,
+        "kept": 67,
+        "dropped": 5,
+        "added": 13,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-12-03",
+        "decide": 92,
+        "close": 102,
+        "kept": 87,
+        "dropped": 5,
+        "added": 15,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-12-04",
+        "decide": 78,
+        "close": 91,
+        "kept": 73,
+        "dropped": 5,
+        "added": 18,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-12-07",
+        "decide": 103,
+        "close": 117,
+        "kept": 99,
+        "dropped": 4,
+        "added": 18,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-12-08",
+        "decide": 94,
+        "close": 99,
+        "kept": 86,
+        "dropped": 8,
+        "added": 13,
+        "bought": 0,
+        "bought_dropped": 0
+      },
+      {
+        "date": "2026-12-09",
+        "decide": 100,
+        "close": 101,
+        "kept": 90,
+        "dropped": 10,
+        "added": 11,
+        "bought": 0,
+        "bought_dropped": 0
+      }
+    ],
+    "note": "Close list = the live VCP clause re-run at the next 10:40 update on the decide day's settled bars. Market cap and quarterly profit in the clause are read as of the re-run. Records only \u2014 the close list changes no decision."
   }
 }
