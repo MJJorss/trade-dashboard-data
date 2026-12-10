@@ -1584,6 +1584,22 @@
       "capital_per_slot": 184371,
       "exit_reason": "SI Crossover \ud83d\udd35",
       "month": "2026-12"
+    },
+    {
+      "symbol": "NYKAA",
+      "scanner": "VCP Breakout",
+      "conviction": "\ud83d\udcca STANDARD",
+      "rs_tier": "LOW",
+      "entry_price": 341.65,
+      "exit_price": 373.45,
+      "entry_date": "2026-10-28",
+      "exit_date": "2026-12-10",
+      "hold_days": 43,
+      "pnl_pct": 9.31,
+      "pnl_inr": 8398,
+      "capital_per_slot": 90200,
+      "exit_reason": "SI Crossover \ud83d\udd35",
+      "month": "2026-12"
     }
   ]
 }
