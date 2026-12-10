@@ -3,19 +3,19 @@
   "config_cell": "SLEEVED",
   "config_hash": "b5f18574be9045ab",
   "run_start_date": "2026-09-15",
-  "last_run_ist": "2026-12-09 14:41",
-  "as_of": "2026-12-09",
+  "last_run_ist": "2026-12-10 14:41",
+  "as_of": "2026-12-10",
   "test_run": false,
-  "frames_fetched": 417,
+  "frames_fetched": 418,
   "frames_failed": {},
-  "signals_unlabelled": 626,
+  "signals_unlabelled": 637,
   "decay": {
-    "n_closed": 3,
+    "n_closed": 4,
     "window": 60,
     "rolling_R": null,
-    "mean_R_all": -0.243,
+    "mean_R_all": 0.065,
     "state": "NORMAL",
-    "note": "3/60 closed trades \u2014 not enough yet"
+    "note": "4/60 closed trades \u2014 not enough yet"
   },
   "restated": [
     "Rule change from 2026-09-15: Every signal has a sector: a stock outside the universe list takes NSE's sector (sector_map), and one still unknown is capped as 'Unclassified' instead of never being capped (changed 22 Nov 2026, inbox 039)",
@@ -26,19 +26,19 @@
     "Rule change from 2026-09-15: Minimum position size: an entry is skipped when the 7% heat cap leaves less than half of its full 1.40% risk, instead of buying a 1-2 share position (changed 3 Nov 2026)"
   ],
   "equivalence": {
-    "shadow_si": "BULLISH",
+    "shadow_si": "BEARISH",
     "shadow_ma": "ABOVE",
     "live_si": "BEARISH",
     "live_ma": null,
-    "live_run_at": "2026-12-09T07:45:33Z",
+    "live_run_at": "2026-12-10T07:45:34Z",
     "error": null,
     "compared": "SI",
-    "match": false,
-    "date": "2026-12-09"
+    "match": true,
+    "date": "2026-12-10"
   },
-  "runtime_s": 186.2,
+  "runtime_s": 193.0,
   "research_config_hash": "5dd2cfcc8b0459b1",
-  "mode": "update",
+  "mode": "decide",
   "decided_at_ist": "14:43",
   "late_run": false,
   "config_changes": [

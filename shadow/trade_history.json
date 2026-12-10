@@ -59,6 +59,25 @@
       "book": "stock"
     },
     {
+      "symbol": "TFCILTD",
+      "scanner": "VCP Breakout",
+      "rs_tier": "HIGH",
+      "sector": "NBFC",
+      "entry_price": 160.48,
+      "exit_price": 172.63,
+      "entry_date": "2026-11-03",
+      "exit_date": "2026-12-10",
+      "hold_days": 37,
+      "shares": 1582,
+      "pnl_pct": 7.57,
+      "pnl_inr": 18614.11,
+      "costs_inr": 602.25,
+      "r_multiple": 0.99,
+      "exit_reason": "Close < EMA13",
+      "month": "2026-12",
+      "book": "stock"
+    },
+    {
       "symbol": "GOLDBEES",
       "scanner": "Defensive Sleeve",
       "book": "sleeve",
