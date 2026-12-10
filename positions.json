@@ -26,8 +26,8 @@
       "equity_curve_mult": 0.75,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 729.6,
-      "unrealised_pct": 5.43,
+      "current_price": 728.25,
+      "unrealised_pct": 5.24,
       "ca_through": "2026-12-10"
     },
     {
@@ -56,8 +56,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 878.45,
-      "unrealised_pct": 3.92,
+      "current_price": 885.75,
+      "unrealised_pct": 4.79,
       "ca_through": "2026-12-10"
     },
     {
@@ -86,8 +86,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 74.49,
-      "unrealised_pct": 8.51,
+      "current_price": 74.53,
+      "unrealised_pct": 8.57,
       "ca_through": "2026-12-10"
     },
     {
@@ -116,12 +116,12 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 2030.8,
-      "unrealised_pct": 4.02,
+      "current_price": 2034.6,
+      "unrealised_pct": 4.22,
       "ca_through": "2026-12-10"
     }
   ],
-  "last_updated": "2026-12-10 14:44 IST",
+  "last_updated": "2026-12-10 15:02 IST",
   "closed_today_map": {
     "2026-12-10": [
       "NELCAST",
