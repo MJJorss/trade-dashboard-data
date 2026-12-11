@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-11",
-  "last_updated": "2026-12-11 15:30 IST",
+  "last_updated": "2026-12-11 15:46 IST (morning mark \u2014 decisions from 2026-12-11)",
   "capital_base": 1337164.38,
   "total_equity": 1421882.34,
   "starting_capital": 1350000,
@@ -43,11 +43,11 @@
       "high_since_entry": 892.95,
       "risk_inr": 18961.82,
       "risk_pct_of_nav": 1.418,
-      "current_ltp": 884.85,
-      "unrealized_pnl": 26024.84,
-      "unrealized_pnl_pct": 6.86,
+      "current_ltp": 893.2,
+      "unrealized_pnl": 29847.86,
+      "unrealized_pnl_pct": 7.87,
       "days_held": 24,
-      "price_source": "kite",
+      "price_source": "kite (morning mark)",
       "status": "OPEN"
     },
     {
@@ -68,11 +68,11 @@
       "high_since_entry": 720.0,
       "risk_inr": 13986.52,
       "risk_pct_of_nav": 1.046,
-      "current_ltp": 687.55,
-      "unrealized_pnl": 22983.74,
-      "unrealized_pnl_pct": 17.63,
+      "current_ltp": 686.0,
+      "unrealized_pnl": 22638.96,
+      "unrealized_pnl_pct": 17.37,
       "days_held": 21,
-      "price_source": "kite",
+      "price_source": "kite (morning mark)",
       "status": "OPEN"
     },
     {
@@ -93,11 +93,11 @@
       "high_since_entry": 3100.0,
       "risk_inr": 8529.38,
       "risk_pct_of_nav": 0.638,
-      "current_ltp": 2910.0,
-      "unrealized_pnl": -768.98,
-      "unrealized_pnl_pct": -0.87,
+      "current_ltp": 2875.0,
+      "unrealized_pnl": -1818.9,
+      "unrealized_pnl_pct": -2.07,
       "days_held": 21,
-      "price_source": "kite",
+      "price_source": "kite (morning mark)",
       "status": "OPEN"
     },
     {
@@ -118,11 +118,11 @@
       "high_since_entry": 75.74,
       "risk_inr": 18899.59,
       "risk_pct_of_nav": 1.413,
-      "current_ltp": 75.46,
-      "unrealized_pnl": 36368.87,
-      "unrealized_pnl_pct": 12.15,
+      "current_ltp": 75.5,
+      "unrealized_pnl": 36534.5,
+      "unrealized_pnl_pct": 12.2,
       "days_held": 38,
-      "price_source": "kite",
+      "price_source": "kite (morning mark)",
       "status": "OPEN"
     }
   ]
