@@ -26,9 +26,9 @@
       "equity_curve_mult": 0.75,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 729.15,
-      "unrealised_pct": 5.37,
-      "ca_through": "2026-12-10"
+      "current_price": 741.75,
+      "unrealised_pct": 7.19,
+      "ca_through": "2026-12-11"
     },
     {
       "symbol": "GCSL",
@@ -56,9 +56,9 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 884.2,
-      "unrealised_pct": 4.6,
-      "ca_through": "2026-12-10"
+      "current_price": 886.05,
+      "unrealised_pct": 4.82,
+      "ca_through": "2026-12-11"
     },
     {
       "symbol": "SBC",
@@ -86,9 +86,9 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 74.56,
-      "unrealised_pct": 8.61,
-      "ca_through": "2026-12-10"
+      "current_price": 75.25,
+      "unrealised_pct": 9.61,
+      "ca_through": "2026-12-11"
     },
     {
       "symbol": "ATHERENERG",
@@ -116,16 +116,13 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 2035.0,
-      "unrealised_pct": 4.24,
-      "ca_through": "2026-12-10"
+      "current_price": 2023.2,
+      "unrealised_pct": 3.63,
+      "ca_through": "2026-12-11"
     }
   ],
-  "last_updated": "2026-12-10 15:47 IST",
+  "last_updated": "2026-12-11 09:27 IST",
   "closed_today_map": {
-    "2026-12-10": [
-      "NELCAST",
-      "NYKAA"
-    ]
+    "2026-12-11": []
   }
 }
