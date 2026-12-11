@@ -8,7 +8,7 @@
       "entry_date": "2026-11-06",
       "stop_price": 643.56,
       "stop_unlocked": false,
-      "high_since_entry": 749.0,
+      "high_since_entry": 753.15,
       "conviction": "\ud83d\udcca STANDARD",
       "rs_tier": "HIGH",
       "rs_composite": 23.2,
@@ -26,8 +26,8 @@
       "equity_curve_mult": 0.75,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 748.75,
-      "unrealised_pct": 8.2,
+      "current_price": 750.25,
+      "unrealised_pct": 8.42,
       "ca_through": "2026-12-11"
     },
     {
@@ -38,7 +38,7 @@
       "entry_date": "2026-11-20",
       "stop_price": 786.13,
       "stop_unlocked": false,
-      "high_since_entry": 892.95,
+      "high_since_entry": 893.2,
       "conviction": "\ud83d\udcca STANDARD",
       "rs_tier": "HIGH",
       "rs_composite": 42.08,
@@ -56,8 +56,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 886.75,
-      "unrealised_pct": 4.9,
+      "current_price": 883.75,
+      "unrealised_pct": 4.55,
       "ca_through": "2026-12-11"
     },
     {
@@ -86,8 +86,8 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 75.57,
-      "unrealised_pct": 10.08,
+      "current_price": 75.45,
+      "unrealised_pct": 9.91,
       "ca_through": "2026-12-11"
     },
     {
@@ -116,12 +116,12 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 2018.1,
-      "unrealised_pct": 3.37,
+      "current_price": 2022.0,
+      "unrealised_pct": 3.57,
       "ca_through": "2026-12-11"
     }
   ],
-  "last_updated": "2026-12-11 15:02 IST",
+  "last_updated": "2026-12-11 15:47 IST",
   "closed_today_map": {
     "2026-12-11": []
   }
