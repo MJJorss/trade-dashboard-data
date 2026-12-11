@@ -78,6 +78,25 @@
       "book": "stock"
     },
     {
+      "symbol": "HINDOILEXP",
+      "scanner": "VCP Breakout",
+      "rs_tier": "HIGH",
+      "sector": "Oil & Gas",
+      "entry_price": 218.8,
+      "exit_price": 218.78,
+      "entry_date": "2026-11-20",
+      "exit_date": "2026-12-11",
+      "hold_days": 21,
+      "shares": 559,
+      "pnl_pct": -0.01,
+      "pnl_inr": -299.74,
+      "costs_inr": 289.92,
+      "r_multiple": -0.02,
+      "exit_reason": "Close < EMA13",
+      "month": "2026-12",
+      "book": "stock"
+    },
+    {
       "symbol": "GOLDBEES",
       "scanner": "Defensive Sleeve",
       "book": "sleeve",
