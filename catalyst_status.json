@@ -1,13 +1,13 @@
 {
  "version": 1,
- "run_started_at": "2026-12-07T08:03:33",
- "updated_at": "2026-12-07T08:25:14",
- "mode": "manual",
- "stage": "done",
- "result": "published",
+ "run_started_at": "2026-12-12T21:00:04",
+ "updated_at": "2026-12-12T21:00:12",
+ "mode": "scheduled",
+ "stage": "screener pages",
+ "result": "running",
  "reason": null,
- "stopped_reading": "queue empty",
- "docs_read": 72,
+ "stopped_reading": null,
+ "docs_read": 0,
  "docs_waiting": 2,
  "companies_scored": 702,
  "status_counts": {
@@ -21,8 +21,9 @@
  "month": "2026-12",
  "reading_nights": [
   "2026-12-02",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "max_reading_nights": 4,
- "log": "run_20261207_0803.log"
+ "log": "run_20261212_2100.log"
 }
