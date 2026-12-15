@@ -26,9 +26,9 @@
       "equity_curve_mult": 0.75,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 750.45,
-      "unrealised_pct": 8.45,
-      "ca_through": "2026-12-14"
+      "current_price": 749.15,
+      "unrealised_pct": 8.26,
+      "ca_through": "2026-12-15"
     },
     {
       "symbol": "GCSL",
@@ -38,7 +38,7 @@
       "entry_date": "2026-11-20",
       "stop_price": 786.13,
       "stop_unlocked": false,
-      "high_since_entry": 905.7,
+      "high_since_entry": 910.0,
       "conviction": "\ud83d\udcca STANDARD",
       "rs_tier": "HIGH",
       "rs_composite": 42.08,
@@ -56,9 +56,9 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 901.35,
-      "unrealised_pct": 6.63,
-      "ca_through": "2026-12-14"
+      "current_price": 893.5,
+      "unrealised_pct": 5.7,
+      "ca_through": "2026-12-15"
     },
     {
       "symbol": "SBC",
@@ -68,7 +68,7 @@
       "entry_date": "2026-11-20",
       "stop_price": 63.84,
       "stop_unlocked": true,
-      "high_since_entry": 81.7,
+      "high_since_entry": 84.1,
       "conviction": "\ud83d\udcca STANDARD",
       "rs_tier": "HIGH",
       "rs_composite": 38.66,
@@ -86,9 +86,9 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 80.64,
-      "unrealised_pct": 17.47,
-      "ca_through": "2026-12-14"
+      "current_price": 81.3,
+      "unrealised_pct": 18.43,
+      "ca_through": "2026-12-15"
     },
     {
       "symbol": "ATHERENERG",
@@ -116,13 +116,13 @@
       "equity_curve_mult": 1.0,
       "drawdown_mult": 1.0,
       "price_source": "live",
-      "current_price": 2030.0,
-      "unrealised_pct": 3.98,
-      "ca_through": "2026-12-14"
+      "current_price": 2041.1,
+      "unrealised_pct": 4.55,
+      "ca_through": "2026-12-15"
     }
   ],
-  "last_updated": "2026-12-14 15:47 IST",
+  "last_updated": "2026-12-15 09:27 IST",
   "closed_today_map": {
-    "2026-12-14": []
+    "2026-12-15": []
   }
 }
