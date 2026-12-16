@@ -3,19 +3,19 @@
   "config_cell": "SLEEVED",
   "config_hash": "b5f18574be9045ab",
   "run_start_date": "2026-09-15",
-  "last_run_ist": "2026-12-15 14:41",
-  "as_of": "2026-12-15",
+  "last_run_ist": "2026-12-16 14:54",
+  "as_of": "2026-12-16",
   "test_run": false,
-  "frames_fetched": 431,
+  "frames_fetched": 434,
   "frames_failed": {},
-  "signals_unlabelled": 654,
+  "signals_unlabelled": 658,
   "decay": {
-    "n_closed": 5,
+    "n_closed": 9,
     "window": 60,
     "rolling_R": null,
-    "mean_R_all": 0.048,
+    "mean_R_all": 0.661,
     "state": "NORMAL",
-    "note": "5/60 closed trades \u2014 not enough yet"
+    "note": "9/60 closed trades \u2014 not enough yet"
   },
   "restated": [
     "Rule change from 2026-09-15: Every signal has a sector: a stock outside the universe list takes NSE's sector (sector_map), and one still unknown is capped as 'Unclassified' instead of never being capped (changed 22 Nov 2026, inbox 039)",
@@ -27,19 +27,19 @@
   ],
   "equivalence": {
     "shadow_si": "BEARISH",
-    "shadow_ma": "ABOVE",
+    "shadow_ma": "BELOW",
     "live_si": "BEARISH",
     "live_ma": null,
-    "live_run_at": "2026-12-15T07:45:36Z",
+    "live_run_at": "2026-12-16T07:45:33Z",
     "error": null,
     "compared": "SI",
     "match": true,
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   },
-  "runtime_s": 199.7,
+  "runtime_s": 208.9,
   "research_config_hash": "5dd2cfcc8b0459b1",
-  "mode": "update",
-  "decided_at_ist": "14:44",
+  "mode": "decide",
+  "decided_at_ist": "14:57",
   "late_run": false,
   "config_changes": [
     {
