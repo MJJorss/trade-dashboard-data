@@ -2153,15 +2153,15 @@
   },
   "trueup": {
     "latest": {
-      "date": "2026-12-14",
-      "trued_up_at_ist": "2026-12-15 15:46",
-      "decided_at_ist": "14:43",
+      "date": "2026-12-15",
+      "trued_up_at_ist": "2026-12-16 10:41",
+      "decided_at_ist": "14:44",
       "rows": [],
       "average_gap_pct": null,
       "average_absolute_gap_pct": null,
       "note": "Records only \u2014 the official close changes no decision."
     },
-    "days": 40,
+    "days": 41,
     "average_gap_pct_all": 0.095,
     "average_absolute_gap_pct_all": 0.564
   },
@@ -3118,51 +3118,51 @@
     "swing_cash": 360749.36
   },
   "morning": {
-    "marked_at_ist": "2026-12-15 15:46",
+    "marked_at_ist": "2026-12-16 10:41",
     "decisions_from": "2026-12-15",
-    "swing": 1448747.07,
-    "swing_return_pct": 7.31,
-    "blend": 1435038.36,
-    "blend_return_pct": 6.3,
-    "book_c": 1429554.87,
-    "book_c_return_pct": 5.89,
-    "book_d": 1421329.64,
-    "book_d_return_pct": 5.28,
-    "buy_hold": 1380359.99,
-    "buy_hold_return_pct": 2.25,
-    "live_return_pct": 4.15,
+    "swing": 1446709.71,
+    "swing_return_pct": 7.16,
+    "blend": 723354.85,
+    "blend_return_pct": -46.42,
+    "book_c": 434012.91,
+    "book_c_return_pct": -67.85,
+    "book_d": 0.0,
+    "book_d_return_pct": -100.0,
+    "buy_hold": null,
+    "buy_hold_return_pct": null,
+    "live_return_pct": 4.32,
     "positions": [
       {
         "symbol": "GCSL",
         "shares": 458,
         "entry_price": 828.03,
-        "price_now": 900.5,
-        "price_is_today": true,
-        "unrealised_pct": 8.75
+        "price_now": 894.6,
+        "price_is_today": false,
+        "unrealised_pct": 8.04
       },
       {
         "symbol": "ICIL",
         "shares": 223,
         "entry_price": 584.48,
-        "price_now": 679.05,
-        "price_is_today": true,
-        "unrealised_pct": 16.18
+        "price_now": 683.5,
+        "price_is_today": false,
+        "unrealised_pct": 16.94
       },
       {
         "symbol": "NEOGEN",
         "shares": 30,
         "entry_price": 2935.63,
-        "price_now": 2722.0,
-        "price_is_today": true,
-        "unrealised_pct": -7.28
+        "price_now": 2717.7,
+        "price_is_today": false,
+        "unrealised_pct": -7.42
       },
       {
         "symbol": "SBC",
         "shares": 4450,
         "entry_price": 67.29,
-        "price_now": 81.54,
-        "price_is_today": true,
-        "unrealised_pct": 21.18
+        "price_now": 81.49,
+        "price_is_today": false,
+        "unrealised_pct": 21.1
       }
     ],
     "gate_confirmation": null,
