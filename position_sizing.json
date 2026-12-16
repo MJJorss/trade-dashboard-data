@@ -5,8 +5,8 @@
   "equity_curve_tier": 0,
   "drawdown_multiplier": 1.0,
   "fast_trigger_breached": false,
-  "fast_trigger_5day_pct": 2.13,
-  "last_updated": "2026-12-16 11:25 IST",
+  "fast_trigger_5day_pct": 2.5,
+  "last_updated": "2026-12-16 13:16 IST",
   "positions": [
     {
       "symbol": "THELEELA",
@@ -21,9 +21,9 @@
       "recommended_qty": 286,
       "actual_capital_deployed": 135529,
       "actual_qty": 195,
-      "current_ltp": 764.45,
-      "unrealized_pnl": 14128,
-      "unrealized_pnl_pct": 10.47,
+      "current_ltp": 779.1,
+      "unrealized_pnl": 16985,
+      "unrealized_pnl_pct": 12.59,
       "price_source": "live",
       "status": "OPEN"
     },
@@ -40,9 +40,9 @@
       "recommended_qty": 234,
       "actual_capital_deployed": 184371,
       "actual_qty": 218,
-      "current_ltp": 907.0,
-      "unrealized_pnl": 13451,
-      "unrealized_pnl_pct": 7.3,
+      "current_ltp": 899.3,
+      "unrealized_pnl": 11772,
+      "unrealized_pnl_pct": 6.39,
       "price_source": "live",
       "status": "OPEN"
     },
@@ -59,9 +59,9 @@
       "recommended_qty": 2883,
       "actual_capital_deployed": 184108,
       "actual_qty": 2681,
-      "current_ltp": 82.75,
-      "unrealized_pnl": 37802,
-      "unrealized_pnl_pct": 20.54,
+      "current_ltp": 83.91,
+      "unrealized_pnl": 40912,
+      "unrealized_pnl_pct": 22.23,
       "price_source": "live",
       "status": "OPEN"
     },
@@ -78,9 +78,9 @@
       "recommended_qty": 101,
       "actual_capital_deployed": 184371,
       "actual_qty": 94,
-      "current_ltp": 2063.1,
-      "unrealized_pnl": 10415,
-      "unrealized_pnl_pct": 5.68,
+      "current_ltp": 2046.0,
+      "unrealized_pnl": 8808,
+      "unrealized_pnl_pct": 4.8,
       "price_source": "live",
       "status": "OPEN"
     }
