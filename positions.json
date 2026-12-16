@@ -16,7 +16,7 @@
       "rs_stale": false,
       "rs_stale_days": 0,
       "universe_rs_tier": "HIGH",
-      "status": "open",
+      "status": "closed",
       "capital_allocated": 135529,
       "qty": 195,
       "risk_inr": 9487,
@@ -28,7 +28,15 @@
       "price_source": "live",
       "current_price": 779.1,
       "unrealised_pct": 12.59,
-      "ca_through": "2026-12-16"
+      "ca_through": "2026-12-16",
+      "exit_price": 775.85,
+      "exit_reason": "Shadow rule: Midcap 150 fell below its 21-day average, so the whole book is sold",
+      "exit_time": "14:58",
+      "exit_date": "2026-12-16",
+      "pnl_pct": 12.12,
+      "pnl_inr": 16426,
+      "hold_days": 40,
+      "capital_per_slot": 135529
     },
     {
       "symbol": "GCSL",
@@ -46,7 +54,7 @@
       "rs_stale": false,
       "rs_stale_days": 0,
       "universe_rs_tier": "HIGH",
-      "status": "open",
+      "status": "closed",
       "capital_allocated": 184371,
       "qty": 218,
       "risk_inr": 12906,
@@ -58,7 +66,15 @@
       "price_source": "live",
       "current_price": 899.3,
       "unrealised_pct": 6.39,
-      "ca_through": "2026-12-16"
+      "ca_through": "2026-12-16",
+      "exit_price": 898.7,
+      "exit_reason": "Shadow rule: Midcap 150 fell below its 21-day average, so the whole book was sold",
+      "exit_time": "14:58",
+      "exit_date": "2026-12-16",
+      "pnl_pct": 6.32,
+      "pnl_inr": 11652,
+      "hold_days": 26,
+      "capital_per_slot": 184371
     },
     {
       "symbol": "SBC",
@@ -76,7 +92,7 @@
       "rs_stale": false,
       "rs_stale_days": 0,
       "universe_rs_tier": "HIGH",
-      "status": "open",
+      "status": "closed",
       "capital_allocated": 184108,
       "qty": 2681,
       "risk_inr": 12906,
@@ -88,7 +104,15 @@
       "price_source": "live",
       "current_price": 83.91,
       "unrealised_pct": 22.23,
-      "ca_through": "2026-12-16"
+      "ca_through": "2026-12-16",
+      "exit_price": 82.76,
+      "exit_reason": "Shadow rule: Midcap 150 fell below its 21-day average, so the whole book was sold",
+      "exit_time": "14:58",
+      "exit_date": "2026-12-16",
+      "pnl_pct": 20.55,
+      "pnl_inr": 37834,
+      "hold_days": 26,
+      "capital_per_slot": 184108
     },
     {
       "symbol": "ATHERENERG",
@@ -106,7 +130,7 @@
       "rs_stale": false,
       "rs_stale_days": 0,
       "universe_rs_tier": "HIGH",
-      "status": "open",
+      "status": "closed",
       "capital_allocated": 184371,
       "qty": 94,
       "risk_inr": 12906,
@@ -118,11 +142,24 @@
       "price_source": "live",
       "current_price": 2046.0,
       "unrealised_pct": 4.8,
-      "ca_through": "2026-12-16"
+      "ca_through": "2026-12-16",
+      "exit_price": 2043.5,
+      "exit_reason": "Shadow rule: Midcap 150 fell below its 21-day average, so the whole book is sold",
+      "exit_time": "14:58",
+      "exit_date": "2026-12-16",
+      "pnl_pct": 4.67,
+      "pnl_inr": 8610,
+      "hold_days": 26,
+      "capital_per_slot": 184371
     }
   ],
-  "last_updated": "2026-12-16 13:16 IST",
+  "last_updated": "2026-12-16 14:58 IST",
   "closed_today_map": {
-    "2026-12-16": []
+    "2026-12-16": [
+      "ATHERENERG",
+      "GCSL",
+      "SBC",
+      "THELEELA"
+    ]
   }
 }
