@@ -41,7 +41,7 @@
         "VCP"
       ],
       "price": 22950.0,
-      "chg_pct": 0.44,
+      "chg_pct": -1.46,
       "vol_today": 5584,
       "vol_avg_3m": 49687,
       "vol_ratio": 0.11,
@@ -65,7 +65,7 @@
         "VCP"
       ],
       "price": 18941.0,
-      "chg_pct": 1.37,
+      "chg_pct": -1.58,
       "vol_today": 591,
       "vol_avg_3m": 6009,
       "vol_ratio": 0.1,
@@ -89,7 +89,7 @@
         "VCP"
       ],
       "price": 14581.0,
-      "chg_pct": 0.12,
+      "chg_pct": -0.91,
       "vol_today": 747,
       "vol_avg_3m": 20378,
       "vol_ratio": 0.04,
@@ -113,7 +113,7 @@
         "VCP"
       ],
       "price": 13433.0,
-      "chg_pct": 1.03,
+      "chg_pct": 3.67,
       "vol_today": 6771,
       "vol_avg_3m": 52496,
       "vol_ratio": 0.13,
@@ -185,7 +185,7 @@
         "VCP"
       ],
       "price": 8356.0,
-      "chg_pct": -0.88,
+      "chg_pct": -1.23,
       "vol_today": 37230,
       "vol_avg_3m": 495302,
       "vol_ratio": 0.08,
@@ -209,7 +209,7 @@
         "VCP"
       ],
       "price": 7184.0,
-      "chg_pct": 0.74,
+      "chg_pct": -1.05,
       "vol_today": 804,
       "vol_avg_3m": 6552,
       "vol_ratio": 0.12,
@@ -281,7 +281,7 @@
         "VCP"
       ],
       "price": 4422.4,
-      "chg_pct": 0.62,
+      "chg_pct": 0.51,
       "vol_today": 11841,
       "vol_avg_3m": 387452,
       "vol_ratio": 0.03,
@@ -305,7 +305,7 @@
         "VCP"
       ],
       "price": 4298.3,
-      "chg_pct": -1.87,
+      "chg_pct": -2.24,
       "vol_today": 1525,
       "vol_avg_3m": 12181,
       "vol_ratio": 0.13,
@@ -329,7 +329,7 @@
         "VCP"
       ],
       "price": 4490.2,
-      "chg_pct": -2.95,
+      "chg_pct": -5.23,
       "vol_today": 6443,
       "vol_avg_3m": 69119,
       "vol_ratio": 0.09,
@@ -377,7 +377,7 @@
         "VCP"
       ],
       "price": 4414.7,
-      "chg_pct": 1.45,
+      "chg_pct": -0.3,
       "vol_today": 10441,
       "vol_avg_3m": 292591,
       "vol_ratio": 0.04,
@@ -401,7 +401,7 @@
         "VCP"
       ],
       "price": 4208.0,
-      "chg_pct": 0.07,
+      "chg_pct": 0.44,
       "vol_today": 36267,
       "vol_avg_3m": 566183,
       "vol_ratio": 0.06,
@@ -425,7 +425,7 @@
         "VCP"
       ],
       "price": 3908.2,
-      "chg_pct": -0.73,
+      "chg_pct": -1.23,
       "vol_today": 10758,
       "vol_avg_3m": 124573,
       "vol_ratio": 0.09,
@@ -449,7 +449,7 @@
         "VCP"
       ],
       "price": 3553.8,
-      "chg_pct": 2.83,
+      "chg_pct": 0.43,
       "vol_today": 6152,
       "vol_avg_3m": 163693,
       "vol_ratio": 0.04,
@@ -521,7 +521,7 @@
         "VCP"
       ],
       "price": 2810.7,
-      "chg_pct": 0.17,
+      "chg_pct": -0.4,
       "vol_today": 34983,
       "vol_avg_3m": 613259,
       "vol_ratio": 0.06,
@@ -593,7 +593,7 @@
         "VCP"
       ],
       "price": 2437.7,
-      "chg_pct": 0.58,
+      "chg_pct": -1.99,
       "vol_today": 17212,
       "vol_avg_3m": 176473,
       "vol_ratio": 0.1,
@@ -617,7 +617,7 @@
         "VCP"
       ],
       "price": 2306.0,
-      "chg_pct": 0.56,
+      "chg_pct": 0.05,
       "vol_today": 39345,
       "vol_avg_3m": 552164,
       "vol_ratio": 0.07,
@@ -641,7 +641,7 @@
         "VCP"
       ],
       "price": 2164.2,
-      "chg_pct": 2.44,
+      "chg_pct": -1.14,
       "vol_today": 1307,
       "vol_avg_3m": 46391,
       "vol_ratio": 0.03,
@@ -713,7 +713,7 @@
         "VCP"
       ],
       "price": 2013.9,
-      "chg_pct": -0.29,
+      "chg_pct": -1.4,
       "vol_today": 9014,
       "vol_avg_3m": 339585,
       "vol_ratio": 0.03,
@@ -809,7 +809,7 @@
         "VCP"
       ],
       "price": 1725.1,
-      "chg_pct": 1.43,
+      "chg_pct": -0.27,
       "vol_today": 17885,
       "vol_avg_3m": 206186,
       "vol_ratio": 0.09,
@@ -857,7 +857,7 @@
         "VCP"
       ],
       "price": 1698.9,
-      "chg_pct": -2.18,
+      "chg_pct": -2.33,
       "vol_today": 126011,
       "vol_avg_3m": 686869,
       "vol_ratio": 0.18,
@@ -881,7 +881,7 @@
         "VCP"
       ],
       "price": 1778.0,
-      "chg_pct": -0.59,
+      "chg_pct": 0.78,
       "vol_today": 13364,
       "vol_avg_3m": 912704,
       "vol_ratio": 0.01,
@@ -905,7 +905,7 @@
         "VCP"
       ],
       "price": 1740.1,
-      "chg_pct": 1.06,
+      "chg_pct": 4.02,
       "vol_today": 58016,
       "vol_avg_3m": 797641,
       "vol_ratio": 0.07,
@@ -977,7 +977,7 @@
         "VCP"
       ],
       "price": 1565.3,
-      "chg_pct": 0.3,
+      "chg_pct": -1.27,
       "vol_today": 18369,
       "vol_avg_3m": 170602,
       "vol_ratio": 0.11,
@@ -1001,7 +1001,7 @@
         "VCP"
       ],
       "price": 1643.8,
-      "chg_pct": 4.32,
+      "chg_pct": 6.39,
       "vol_today": 85012,
       "vol_avg_3m": 204289,
       "vol_ratio": 0.42,
@@ -1049,7 +1049,7 @@
         "VCP"
       ],
       "price": 1533.5,
-      "chg_pct": 1.89,
+      "chg_pct": 0.76,
       "vol_today": 12046,
       "vol_avg_3m": 275886,
       "vol_ratio": 0.04,
@@ -1121,7 +1121,7 @@
         "VCP"
       ],
       "price": 1398.7,
-      "chg_pct": -0.03,
+      "chg_pct": -0.09,
       "vol_today": 28902,
       "vol_avg_3m": 257504,
       "vol_ratio": 0.11,
@@ -1145,7 +1145,7 @@
         "VCP"
       ],
       "price": 1396.3,
-      "chg_pct": 3.44,
+      "chg_pct": 1.2,
       "vol_today": 121030,
       "vol_avg_3m": 1200936,
       "vol_ratio": 0.1,
@@ -1193,7 +1193,7 @@
         "VCP"
       ],
       "price": 1262.2,
-      "chg_pct": -0.06,
+      "chg_pct": -2.91,
       "vol_today": 29360,
       "vol_avg_3m": 1408385,
       "vol_ratio": 0.02,
@@ -1265,7 +1265,7 @@
         "VCP"
       ],
       "price": 1258.2,
-      "chg_pct": 1.32,
+      "chg_pct": 1.65,
       "vol_today": 103119,
       "vol_avg_3m": 322365,
       "vol_ratio": 0.32,
@@ -1289,7 +1289,7 @@
         "VCP"
       ],
       "price": 1235.0,
-      "chg_pct": -1.12,
+      "chg_pct": -1.04,
       "vol_today": 434304,
       "vol_avg_3m": 1655669,
       "vol_ratio": 0.26,
@@ -1313,7 +1313,7 @@
         "VCP"
       ],
       "price": 1192.6,
-      "chg_pct": 4.69,
+      "chg_pct": 0.53,
       "vol_today": 117403,
       "vol_avg_3m": 749906,
       "vol_ratio": 0.16,
@@ -1385,7 +1385,7 @@
         "VCP"
       ],
       "price": 1089.0,
-      "chg_pct": 0.33,
+      "chg_pct": 0.46,
       "vol_today": 24053,
       "vol_avg_3m": 489862,
       "vol_ratio": 0.05,
@@ -1577,7 +1577,7 @@
         "VCP"
       ],
       "price": 910.6,
-      "chg_pct": 3.37,
+      "chg_pct": 3.49,
       "vol_today": 7958,
       "vol_avg_3m": 154472,
       "vol_ratio": 0.05,
@@ -1601,7 +1601,7 @@
         "VCP"
       ],
       "price": 837.2,
-      "chg_pct": -0.23,
+      "chg_pct": -2.0,
       "vol_today": 16758,
       "vol_avg_3m": 506307,
       "vol_ratio": 0.03,
@@ -1674,7 +1674,7 @@
         "VCP"
       ],
       "price": 781.2,
-      "chg_pct": -0.83,
+      "chg_pct": -1.74,
       "vol_today": 21273,
       "vol_avg_3m": 226809,
       "vol_ratio": 0.09,
@@ -1698,7 +1698,7 @@
         "VCP"
       ],
       "price": 807.05,
-      "chg_pct": 1.26,
+      "chg_pct": -0.39,
       "vol_today": 286060,
       "vol_avg_3m": 3043709,
       "vol_ratio": 0.09,
@@ -1722,7 +1722,7 @@
         "VCP"
       ],
       "price": 768.95,
-      "chg_pct": -0.29,
+      "chg_pct": -2.98,
       "vol_today": 1485,
       "vol_avg_3m": 115496,
       "vol_ratio": 0.01,
@@ -1746,7 +1746,7 @@
         "VCP"
       ],
       "price": 748.3,
-      "chg_pct": 1.81,
+      "chg_pct": 0.46,
       "vol_today": 15475,
       "vol_avg_3m": 134658,
       "vol_ratio": 0.11,
@@ -1770,7 +1770,7 @@
         "VCP"
       ],
       "price": 801.3,
-      "chg_pct": -0.76,
+      "chg_pct": 0.47,
       "vol_today": 93498,
       "vol_avg_3m": 279604,
       "vol_ratio": 0.33,
@@ -1794,7 +1794,7 @@
         "VCP"
       ],
       "price": 723.2,
-      "chg_pct": -0.98,
+      "chg_pct": -0.51,
       "vol_today": 3613,
       "vol_avg_3m": 75179,
       "vol_ratio": 0.05,
@@ -1818,7 +1818,7 @@
         "VCP"
       ],
       "price": 725.7,
-      "chg_pct": 0.9,
+      "chg_pct": -1.75,
       "vol_today": 22975,
       "vol_avg_3m": 225706,
       "vol_ratio": 0.1,
@@ -1842,7 +1842,7 @@
         "VCP"
       ],
       "price": 690.75,
-      "chg_pct": -1.37,
+      "chg_pct": -1.99,
       "vol_today": 1635,
       "vol_avg_3m": 117308,
       "vol_ratio": 0.01,
@@ -1914,7 +1914,7 @@
         "VCP"
       ],
       "price": 761.2,
-      "chg_pct": 2.79,
+      "chg_pct": 9.83,
       "vol_today": 35792,
       "vol_avg_3m": 368746,
       "vol_ratio": 0.1,
@@ -1938,7 +1938,7 @@
         "VCP"
       ],
       "price": 621.0,
-      "chg_pct": -0.14,
+      "chg_pct": -2.45,
       "vol_today": 112182,
       "vol_avg_3m": 232707,
       "vol_ratio": 0.48,
@@ -1962,7 +1962,7 @@
         "VCP"
       ],
       "price": 614.9,
-      "chg_pct": -1.77,
+      "chg_pct": -0.69,
       "vol_today": 7212,
       "vol_avg_3m": 151736,
       "vol_ratio": 0.05,
@@ -1986,7 +1986,7 @@
         "VCP"
       ],
       "price": 622.1,
-      "chg_pct": -0.22,
+      "chg_pct": 0.03,
       "vol_today": 7725,
       "vol_avg_3m": 274059,
       "vol_ratio": 0.03,
@@ -2010,7 +2010,7 @@
         "VCP"
       ],
       "price": 600.75,
-      "chg_pct": 1.4,
+      "chg_pct": 0.45,
       "vol_today": 1246,
       "vol_avg_3m": 126132,
       "vol_ratio": 0.01,
@@ -2058,7 +2058,7 @@
         "VCP"
       ],
       "price": 534.95,
-      "chg_pct": 1.74,
+      "chg_pct": -0.38,
       "vol_today": 190251,
       "vol_avg_3m": 1030678,
       "vol_ratio": 0.18,
@@ -2082,7 +2082,7 @@
         "VCP"
       ],
       "price": 551.65,
-      "chg_pct": -1.02,
+      "chg_pct": -0.78,
       "vol_today": 50857,
       "vol_avg_3m": 805102,
       "vol_ratio": 0.06,
@@ -2106,7 +2106,7 @@
         "VCP"
       ],
       "price": 572.4,
-      "chg_pct": -1.68,
+      "chg_pct": -1.71,
       "vol_today": 16343,
       "vol_avg_3m": 324674,
       "vol_ratio": 0.05,
@@ -2130,7 +2130,7 @@
         "VCP"
       ],
       "price": 558.85,
-      "chg_pct": 5.87,
+      "chg_pct": 6.44,
       "vol_today": 83644,
       "vol_avg_3m": 1934012,
       "vol_ratio": 0.04,
@@ -2178,7 +2178,7 @@
         "VCP"
       ],
       "price": 529.55,
-      "chg_pct": -1.12,
+      "chg_pct": 0.61,
       "vol_today": 73960,
       "vol_avg_3m": 608206,
       "vol_ratio": 0.12,
@@ -2202,7 +2202,7 @@
         "VCP"
       ],
       "price": 469.8,
-      "chg_pct": -1.69,
+      "chg_pct": -2.87,
       "vol_today": 2910,
       "vol_avg_3m": 186472,
       "vol_ratio": 0.02,
@@ -2370,7 +2370,7 @@
         "VCP"
       ],
       "price": 433.7,
-      "chg_pct": 0.58,
+      "chg_pct": 0.5,
       "vol_today": 23106,
       "vol_avg_3m": 879753,
       "vol_ratio": 0.03,
@@ -2466,7 +2466,7 @@
         "VCP"
       ],
       "price": 328.0,
-      "chg_pct": 1.58,
+      "chg_pct": 2.55,
       "vol_today": 7113,
       "vol_avg_3m": 303873,
       "vol_ratio": 0.02,
@@ -2490,7 +2490,7 @@
         "VCP"
       ],
       "price": 316.85,
-      "chg_pct": -0.05,
+      "chg_pct": -0.47,
       "vol_today": 12101,
       "vol_avg_3m": 782013,
       "vol_ratio": 0.02,
@@ -2562,7 +2562,7 @@
         "VCP"
       ],
       "price": 266.0,
-      "chg_pct": -1.01,
+      "chg_pct": -2.48,
       "vol_today": 337446,
       "vol_avg_3m": 6830681,
       "vol_ratio": 0.05,
@@ -2586,7 +2586,7 @@
         "VCP"
       ],
       "price": 247.75,
-      "chg_pct": 4.38,
+      "chg_pct": 0.85,
       "vol_today": 63459,
       "vol_avg_3m": 698452,
       "vol_ratio": 0.09,
@@ -2682,7 +2682,7 @@
         "VCP"
       ],
       "price": 176.53,
-      "chg_pct": -2.14,
+      "chg_pct": -2.53,
       "vol_today": 33332,
       "vol_avg_3m": 703283,
       "vol_ratio": 0.05,
@@ -2706,7 +2706,7 @@
         "VCP"
       ],
       "price": 185.56,
-      "chg_pct": 1.79,
+      "chg_pct": 0.55,
       "vol_today": 105916,
       "vol_avg_3m": 4232261,
       "vol_ratio": 0.03,
@@ -2802,7 +2802,7 @@
         "VCP"
       ],
       "price": 110.83,
-      "chg_pct": 0.91,
+      "chg_pct": -1.69,
       "vol_today": 517606,
       "vol_avg_3m": 3669075,
       "vol_ratio": 0.14,
@@ -2826,7 +2826,7 @@
         "VCP"
       ],
       "price": 121.85,
-      "chg_pct": 1.2,
+      "chg_pct": -0.16,
       "vol_today": 45826,
       "vol_avg_3m": 2782905,
       "vol_ratio": 0.02,
@@ -2850,7 +2850,7 @@
         "VCP"
       ],
       "price": 109.19,
-      "chg_pct": 4.05,
+      "chg_pct": 2.19,
       "vol_today": 115744,
       "vol_avg_3m": 1329331,
       "vol_ratio": 0.09,
@@ -2922,7 +2922,7 @@
         "VCP"
       ],
       "price": 11676.0,
-      "chg_pct": -0.51,
+      "chg_pct": -2.47,
       "vol_today": 42756,
       "vol_avg_3m": 49985,
       "vol_ratio": 0.86,
@@ -2946,7 +2946,7 @@
         "VCP"
       ],
       "price": 6382.5,
-      "chg_pct": 1.59,
+      "chg_pct": -1.98,
       "vol_today": 5427,
       "vol_avg_3m": 26349,
       "vol_ratio": 0.21,
@@ -3066,7 +3066,7 @@
         "VCP"
       ],
       "price": 1445.2,
-      "chg_pct": -0.56,
+      "chg_pct": 2.47,
       "vol_today": 117631,
       "vol_avg_3m": 1063279,
       "vol_ratio": 0.11,
@@ -3114,7 +3114,7 @@
         "VCP"
       ],
       "price": 686.9,
-      "chg_pct": -2.55,
+      "chg_pct": -4.38,
       "vol_today": 26376,
       "vol_avg_3m": 592386,
       "vol_ratio": 0.04,
@@ -3162,7 +3162,7 @@
         "VCP"
       ],
       "price": 654.75,
-      "chg_pct": -3.09,
+      "chg_pct": -1.63,
       "vol_today": 367952,
       "vol_avg_3m": 93093,
       "vol_ratio": 3.95,
@@ -3234,7 +3234,7 @@
         "VCP"
       ],
       "price": 415.3,
-      "chg_pct": 2.42,
+      "chg_pct": -0.29,
       "vol_today": 2068744,
       "vol_avg_3m": 4724161,
       "vol_ratio": 0.44,
@@ -3258,7 +3258,7 @@
         "VCP"
       ],
       "price": 326.95,
-      "chg_pct": -2.42,
+      "chg_pct": -1.67,
       "vol_today": 78352,
       "vol_avg_3m": 424390,
       "vol_ratio": 0.18,
@@ -3282,7 +3282,7 @@
         "VCP"
       ],
       "price": 243.59,
-      "chg_pct": -2.27,
+      "chg_pct": -3.99,
       "vol_today": 154431,
       "vol_avg_3m": 535167,
       "vol_ratio": 0.29,
@@ -3306,7 +3306,7 @@
         "Mark"
       ],
       "price": 4345.0,
-      "chg_pct": 0.12,
+      "chg_pct": -2.91,
       "vol_today": 815520,
       "vol_avg_3m": 784831,
       "vol_ratio": 1.04,
@@ -3354,7 +3354,7 @@
         "Mark"
       ],
       "price": 1423.8,
-      "chg_pct": -0.11,
+      "chg_pct": -0.14,
       "vol_today": 510568,
       "vol_avg_3m": 545941,
       "vol_ratio": 0.94,
@@ -3378,7 +3378,7 @@
         "Mark"
       ],
       "price": 1136.7,
-      "chg_pct": -2.81,
+      "chg_pct": -3.71,
       "vol_today": 18860,
       "vol_avg_3m": 12919,
       "vol_ratio": 1.46,
@@ -3450,7 +3450,7 @@
         "Mark"
       ],
       "price": 669.1,
-      "chg_pct": 8.37,
+      "chg_pct": 4.79,
       "vol_today": 1109309,
       "vol_avg_3m": 295509,
       "vol_ratio": 3.75,
@@ -3474,7 +3474,7 @@
         "VCP"
       ],
       "price": 7361.0,
-      "chg_pct": 1.74,
+      "chg_pct": 0.29,
       "vol_today": 8292,
       "vol_avg_3m": 10836,
       "vol_ratio": 0.77,
@@ -3522,7 +3522,7 @@
         "VCP"
       ],
       "price": 2207.5,
-      "chg_pct": 1.35,
+      "chg_pct": -0.67,
       "vol_today": 197832,
       "vol_avg_3m": 369069,
       "vol_ratio": 0.54,
@@ -3619,7 +3619,7 @@
         "Mark"
       ],
       "price": 1286.7,
-      "chg_pct": 2.35,
+      "chg_pct": -1.39,
       "vol_today": 1646764,
       "vol_avg_3m": 1256716,
       "vol_ratio": 1.31,
@@ -3668,7 +3668,7 @@
         "Mark"
       ],
       "price": 1115.95,
-      "chg_pct": 5.75,
+      "chg_pct": -0.09,
       "vol_today": 167925,
       "vol_avg_3m": 123571,
       "vol_ratio": 1.36,
@@ -3693,7 +3693,7 @@
         "Mark"
       ],
       "price": 892.5,
-      "chg_pct": -0.3,
+      "chg_pct": -0.18,
       "vol_today": 433798,
       "vol_avg_3m": 413720,
       "vol_ratio": 1.05,
@@ -3741,7 +3741,7 @@
         "VCP"
       ],
       "price": 407.8,
-      "chg_pct": 0.62,
+      "chg_pct": 0.33,
       "vol_today": 758461,
       "vol_avg_3m": 1409940,
       "vol_ratio": 0.54,
@@ -3765,7 +3765,7 @@
         "VCP"
       ],
       "price": 414.3,
-      "chg_pct": 2.46,
+      "chg_pct": 5.01,
       "vol_today": 225369,
       "vol_avg_3m": 265220,
       "vol_ratio": 0.85,
@@ -3837,7 +3837,7 @@
         "Mark"
       ],
       "price": 2991.7,
-      "chg_pct": 1.5,
+      "chg_pct": -0.44,
       "vol_today": 10508,
       "vol_avg_3m": 8653,
       "vol_ratio": 1.21,
@@ -3861,7 +3861,7 @@
         "Mark"
       ],
       "price": 1970.4,
-      "chg_pct": 9.92,
+      "chg_pct": 7.53,
       "vol_today": 219790,
       "vol_avg_3m": 232881,
       "vol_ratio": 0.94,
@@ -3885,7 +3885,7 @@
         "Mark"
       ],
       "price": 1600.7,
-      "chg_pct": -1.68,
+      "chg_pct": -2.16,
       "vol_today": 1149451,
       "vol_avg_3m": 826523,
       "vol_ratio": 1.39,
@@ -3909,7 +3909,7 @@
         "Mark"
       ],
       "price": 951.8,
-      "chg_pct": -2.21,
+      "chg_pct": -5.68,
       "vol_today": 107963,
       "vol_avg_3m": 117022,
       "vol_ratio": 0.92,
@@ -3933,7 +3933,7 @@
         "Mark"
       ],
       "price": 910.95,
-      "chg_pct": -1.98,
+      "chg_pct": -3.87,
       "vol_today": 93601,
       "vol_avg_3m": 75329,
       "vol_ratio": 1.24,
@@ -3957,7 +3957,7 @@
         "Mark"
       ],
       "price": 860.4,
-      "chg_pct": -1.43,
+      "chg_pct": 0.5,
       "vol_today": 2145277,
       "vol_avg_3m": 1131372,
       "vol_ratio": 1.9,
@@ -3981,7 +3981,7 @@
         "Mark"
       ],
       "price": 771.25,
-      "chg_pct": -3.07,
+      "chg_pct": -4.75,
       "vol_today": 90133,
       "vol_avg_3m": 74585,
       "vol_ratio": 1.21,
@@ -4005,7 +4005,7 @@
         "Mark"
       ],
       "price": 574.65,
-      "chg_pct": -1.95,
+      "chg_pct": -4.03,
       "vol_today": 122519,
       "vol_avg_3m": 81056,
       "vol_ratio": 1.51,
@@ -4053,7 +4053,7 @@
         "Mark"
       ],
       "price": 477.85,
-      "chg_pct": -0.28,
+      "chg_pct": -3.95,
       "vol_today": 252352,
       "vol_avg_3m": 100236,
       "vol_ratio": 2.52,
@@ -4101,7 +4101,7 @@
         "Mark"
       ],
       "price": 339.4,
-      "chg_pct": -1.99,
+      "chg_pct": -3.95,
       "vol_today": 2569,
       "vol_avg_3m": 2348,
       "vol_ratio": 1.09,
@@ -4173,7 +4173,7 @@
         "Mark"
       ],
       "price": 245.09,
-      "chg_pct": -0.76,
+      "chg_pct": -2.68,
       "vol_today": 8598365,
       "vol_avg_3m": 5987125,
       "vol_ratio": 1.44,
@@ -4197,7 +4197,7 @@
         "Mark"
       ],
       "price": 241.43,
-      "chg_pct": 0.77,
+      "chg_pct": -1.51,
       "vol_today": 1238101,
       "vol_avg_3m": 515379,
       "vol_ratio": 2.4,
@@ -4221,7 +4221,7 @@
         "Mark"
       ],
       "price": 245.14,
-      "chg_pct": 0.27,
+      "chg_pct": 0.2,
       "vol_today": 2076987,
       "vol_avg_3m": 1003428,
       "vol_ratio": 2.07,
@@ -4293,7 +4293,7 @@
         "Mark"
       ],
       "price": 167.38,
-      "chg_pct": 0.24,
+      "chg_pct": -2.84,
       "vol_today": 19237322,
       "vol_avg_3m": 11643362,
       "vol_ratio": 1.65,
@@ -4365,7 +4365,7 @@
         "Mark"
       ],
       "price": 93.79,
-      "chg_pct": -0.13,
+      "chg_pct": -0.71,
       "vol_today": 5954966,
       "vol_avg_3m": 3675020,
       "vol_ratio": 1.62,
@@ -4389,7 +4389,7 @@
         "Mark"
       ],
       "price": 58.54,
-      "chg_pct": -0.05,
+      "chg_pct": 2.54,
       "vol_today": 232844,
       "vol_avg_3m": 417415,
       "vol_ratio": 0.56,
@@ -4461,7 +4461,7 @@
         "VCP"
       ],
       "price": 25475.0,
-      "chg_pct": 0.83,
+      "chg_pct": 2.41,
       "vol_today": 2238,
       "vol_avg_3m": 27481,
       "vol_ratio": 0.08,
@@ -4485,7 +4485,7 @@
         "VCP"
       ],
       "price": 18941.0,
-      "chg_pct": 1.37,
+      "chg_pct": -1.58,
       "vol_today": 382,
       "vol_avg_3m": 6072,
       "vol_ratio": 0.06,
@@ -4509,7 +4509,7 @@
         "VCP"
       ],
       "price": 14581.0,
-      "chg_pct": 0.12,
+      "chg_pct": -0.91,
       "vol_today": 1898,
       "vol_avg_3m": 20338,
       "vol_ratio": 0.09,
@@ -4533,7 +4533,7 @@
         "VCP"
       ],
       "price": 13433.0,
-      "chg_pct": 1.03,
+      "chg_pct": 3.67,
       "vol_today": 3624,
       "vol_avg_3m": 51939,
       "vol_ratio": 0.07,
@@ -4557,7 +4557,7 @@
         "VCP"
       ],
       "price": 11676.0,
-      "chg_pct": -0.51,
+      "chg_pct": -2.47,
       "vol_today": 2052,
       "vol_avg_3m": 50396,
       "vol_ratio": 0.04,
@@ -4581,7 +4581,7 @@
         "VCP"
       ],
       "price": 8356.0,
-      "chg_pct": -0.88,
+      "chg_pct": -1.23,
       "vol_today": 38547,
       "vol_avg_3m": 493263,
       "vol_ratio": 0.08,
@@ -4605,7 +4605,7 @@
         "VCP"
       ],
       "price": 7262.5,
-      "chg_pct": 1.5,
+      "chg_pct": 2.32,
       "vol_today": 35154,
       "vol_avg_3m": 63682,
       "vol_ratio": 0.55,
@@ -4629,7 +4629,7 @@
         "VCP"
       ],
       "price": 7361.0,
-      "chg_pct": 1.74,
+      "chg_pct": 0.29,
       "vol_today": 446,
       "vol_avg_3m": 10472,
       "vol_ratio": 0.04,
@@ -4653,7 +4653,7 @@
         "VCP"
       ],
       "price": 7184.0,
-      "chg_pct": 0.74,
+      "chg_pct": -1.05,
       "vol_today": 406,
       "vol_avg_3m": 6471,
       "vol_ratio": 0.06,
@@ -4677,7 +4677,7 @@
         "VCP"
       ],
       "price": 6382.5,
-      "chg_pct": 1.59,
+      "chg_pct": -1.98,
       "vol_today": 1886,
       "vol_avg_3m": 26491,
       "vol_ratio": 0.07,
@@ -4725,7 +4725,7 @@
         "VCP"
       ],
       "price": 5548.2,
-      "chg_pct": 0.52,
+      "chg_pct": -0.31,
       "vol_today": 4660,
       "vol_avg_3m": 127373,
       "vol_ratio": 0.04,
@@ -4773,7 +4773,7 @@
         "VCP"
       ],
       "price": 4298.3,
-      "chg_pct": -1.87,
+      "chg_pct": -2.24,
       "vol_today": 313,
       "vol_avg_3m": 12292,
       "vol_ratio": 0.03,
@@ -4821,7 +4821,7 @@
         "VCP"
       ],
       "price": 4490.2,
-      "chg_pct": -2.95,
+      "chg_pct": -5.23,
       "vol_today": 10518,
       "vol_avg_3m": 68991,
       "vol_ratio": 0.15,
@@ -4845,7 +4845,7 @@
         "VCP"
       ],
       "price": 4414.7,
-      "chg_pct": 1.45,
+      "chg_pct": -0.3,
       "vol_today": 14743,
       "vol_avg_3m": 292565,
       "vol_ratio": 0.05,
@@ -4869,7 +4869,7 @@
         "VCP"
       ],
       "price": 4345.0,
-      "chg_pct": 0.12,
+      "chg_pct": -2.91,
       "vol_today": 41772,
       "vol_avg_3m": 789725,
       "vol_ratio": 0.05,
@@ -4893,7 +4893,7 @@
         "VCP"
       ],
       "price": 4208.0,
-      "chg_pct": 0.07,
+      "chg_pct": 0.44,
       "vol_today": 22333,
       "vol_avg_3m": 566646,
       "vol_ratio": 0.04,
@@ -4917,7 +4917,7 @@
         "VCP"
       ],
       "price": 3908.2,
-      "chg_pct": -0.73,
+      "chg_pct": -1.23,
       "vol_today": 46265,
       "vol_avg_3m": 125022,
       "vol_ratio": 0.37,
@@ -4941,7 +4941,7 @@
         "VCP"
       ],
       "price": 3553.8,
-      "chg_pct": 2.83,
+      "chg_pct": 0.43,
       "vol_today": 2818,
       "vol_avg_3m": 164628,
       "vol_ratio": 0.02,
@@ -5037,7 +5037,7 @@
         "VCP"
       ],
       "price": 2525.1,
-      "chg_pct": -0.32,
+      "chg_pct": -2.22,
       "vol_today": 1655,
       "vol_avg_3m": 67274,
       "vol_ratio": 0.02,
@@ -5061,7 +5061,7 @@
         "VCP"
       ],
       "price": 2437.7,
-      "chg_pct": 0.58,
+      "chg_pct": -1.99,
       "vol_today": 21355,
       "vol_avg_3m": 175511,
       "vol_ratio": 0.12,
@@ -5181,7 +5181,7 @@
         "VCP"
       ],
       "price": 2013.9,
-      "chg_pct": -0.29,
+      "chg_pct": -1.4,
       "vol_today": 23010,
       "vol_avg_3m": 342439,
       "vol_ratio": 0.07,
@@ -5229,7 +5229,7 @@
         "VCP"
       ],
       "price": 1993.9,
-      "chg_pct": 3.73,
+      "chg_pct": 5.51,
       "vol_today": 9873,
       "vol_avg_3m": 380069,
       "vol_ratio": 0.03,
@@ -5277,7 +5277,7 @@
         "VCP"
       ],
       "price": 1778.0,
-      "chg_pct": -0.59,
+      "chg_pct": 0.78,
       "vol_today": 13037,
       "vol_avg_3m": 917714,
       "vol_ratio": 0.01,
@@ -5349,7 +5349,7 @@
         "VCP"
       ],
       "price": 1643.8,
-      "chg_pct": 4.32,
+      "chg_pct": 6.39,
       "vol_today": 114109,
       "vol_avg_3m": 206645,
       "vol_ratio": 0.55,
@@ -5445,7 +5445,7 @@
         "VCP"
       ],
       "price": 1286.7,
-      "chg_pct": 2.35,
+      "chg_pct": -1.39,
       "vol_today": 362246,
       "vol_avg_3m": 1268160,
       "vol_ratio": 0.29,
@@ -5493,7 +5493,7 @@
         "VCP"
       ],
       "price": 1258.2,
-      "chg_pct": 1.32,
+      "chg_pct": 1.65,
       "vol_today": 120327,
       "vol_avg_3m": 324365,
       "vol_ratio": 0.37,
@@ -5541,7 +5541,7 @@
         "VCP"
       ],
       "price": 1115.95,
-      "chg_pct": 5.75,
+      "chg_pct": -0.09,
       "vol_today": 15752,
       "vol_avg_3m": 123365,
       "vol_ratio": 0.13,
@@ -5613,7 +5613,7 @@
         "VCP"
       ],
       "price": 1089.0,
-      "chg_pct": 0.33,
+      "chg_pct": 0.46,
       "vol_today": 5343,
       "vol_avg_3m": 486406,
       "vol_ratio": 0.01,
@@ -5733,7 +5733,7 @@
         "VCP"
       ],
       "price": 892.5,
-      "chg_pct": -0.3,
+      "chg_pct": -0.18,
       "vol_today": 35663,
       "vol_avg_3m": 400715,
       "vol_ratio": 0.09,
@@ -5781,7 +5781,7 @@
         "VCP"
       ],
       "price": 781.2,
-      "chg_pct": -0.83,
+      "chg_pct": -1.74,
       "vol_today": 21813,
       "vol_avg_3m": 225934,
       "vol_ratio": 0.1,
@@ -5829,7 +5829,7 @@
         "VCP"
       ],
       "price": 748.3,
-      "chg_pct": 1.81,
+      "chg_pct": 0.46,
       "vol_today": 45269,
       "vol_avg_3m": 133844,
       "vol_ratio": 0.34,
@@ -5853,7 +5853,7 @@
         "VCP"
       ],
       "price": 723.2,
-      "chg_pct": -0.98,
+      "chg_pct": -0.51,
       "vol_today": 2587,
       "vol_avg_3m": 75864,
       "vol_ratio": 0.03,
@@ -5901,7 +5901,7 @@
         "VCP"
       ],
       "price": 725.7,
-      "chg_pct": 0.9,
+      "chg_pct": -1.75,
       "vol_today": 22791,
       "vol_avg_3m": 227829,
       "vol_ratio": 0.1,
@@ -6045,7 +6045,7 @@
         "VCP"
       ],
       "price": 621.0,
-      "chg_pct": -0.14,
+      "chg_pct": -2.45,
       "vol_today": 16609,
       "vol_avg_3m": 229930,
       "vol_ratio": 0.07,
@@ -6069,7 +6069,7 @@
         "VCP"
       ],
       "price": 622.1,
-      "chg_pct": -0.22,
+      "chg_pct": 0.03,
       "vol_today": 10055,
       "vol_avg_3m": 276702,
       "vol_ratio": 0.04,
@@ -6093,7 +6093,7 @@
         "VCP"
       ],
       "price": 614.9,
-      "chg_pct": -1.77,
+      "chg_pct": -0.69,
       "vol_today": 5815,
       "vol_avg_3m": 153319,
       "vol_ratio": 0.04,
@@ -6117,7 +6117,7 @@
         "VCP"
       ],
       "price": 600.75,
-      "chg_pct": 1.4,
+      "chg_pct": 0.45,
       "vol_today": 4571,
       "vol_avg_3m": 123908,
       "vol_ratio": 0.04,
@@ -6141,7 +6141,7 @@
         "VCP"
       ],
       "price": 551.65,
-      "chg_pct": -1.02,
+      "chg_pct": -0.78,
       "vol_today": 40557,
       "vol_avg_3m": 798670,
       "vol_ratio": 0.05,
@@ -6165,7 +6165,7 @@
         "VCP"
       ],
       "price": 572.4,
-      "chg_pct": -1.68,
+      "chg_pct": -1.71,
       "vol_today": 22068,
       "vol_avg_3m": 326859,
       "vol_ratio": 0.07,
@@ -6189,7 +6189,7 @@
         "VCP"
       ],
       "price": 536.85,
-      "chg_pct": -1.23,
+      "chg_pct": -3.14,
       "vol_today": 9988,
       "vol_avg_3m": 486343,
       "vol_ratio": 0.02,
@@ -6261,7 +6261,7 @@
         "VCP"
       ],
       "price": 529.55,
-      "chg_pct": -1.12,
+      "chg_pct": 0.61,
       "vol_today": 23204,
       "vol_avg_3m": 608934,
       "vol_ratio": 0.04,
@@ -6309,7 +6309,7 @@
         "VCP"
       ],
       "price": 456.85,
-      "chg_pct": -0.77,
+      "chg_pct": -0.09,
       "vol_today": 14078,
       "vol_avg_3m": 232996,
       "vol_ratio": 0.06,
@@ -6333,7 +6333,7 @@
         "VCP"
       ],
       "price": 433.7,
-      "chg_pct": 0.58,
+      "chg_pct": 0.5,
       "vol_today": 479253,
       "vol_avg_3m": 888280,
       "vol_ratio": 0.54,
@@ -6357,7 +6357,7 @@
         "VCP"
       ],
       "price": 415.3,
-      "chg_pct": 2.42,
+      "chg_pct": -0.29,
       "vol_today": 239021,
       "vol_avg_3m": 4783541,
       "vol_ratio": 0.05,
@@ -6477,7 +6477,7 @@
         "VCP"
       ],
       "price": 316.85,
-      "chg_pct": -0.05,
+      "chg_pct": -0.47,
       "vol_today": 11558,
       "vol_avg_3m": 792974,
       "vol_ratio": 0.01,
@@ -6525,7 +6525,7 @@
         "VCP"
       ],
       "price": 266.8,
-      "chg_pct": -1.93,
+      "chg_pct": -2.88,
       "vol_today": 166454,
       "vol_avg_3m": 2811154,
       "vol_ratio": 0.06,
@@ -6549,7 +6549,7 @@
         "VCP"
       ],
       "price": 266.0,
-      "chg_pct": -1.01,
+      "chg_pct": -2.48,
       "vol_today": 425635,
       "vol_avg_3m": 6845446,
       "vol_ratio": 0.06,
@@ -6573,7 +6573,7 @@
         "VCP"
       ],
       "price": 243.59,
-      "chg_pct": -2.27,
+      "chg_pct": -3.99,
       "vol_today": 25302,
       "vol_avg_3m": 541546,
       "vol_ratio": 0.05,
@@ -6597,7 +6597,7 @@
         "VCP"
       ],
       "price": 247.75,
-      "chg_pct": 4.38,
+      "chg_pct": 0.85,
       "vol_today": 140789,
       "vol_avg_3m": 809975,
       "vol_ratio": 0.17,
@@ -6789,7 +6789,7 @@
         "VCP"
       ],
       "price": 110.83,
-      "chg_pct": 0.91,
+      "chg_pct": -1.69,
       "vol_today": 236613,
       "vol_avg_3m": 3573797,
       "vol_ratio": 0.07,
@@ -6813,7 +6813,7 @@
         "VCP"
       ],
       "price": 109.19,
-      "chg_pct": 4.05,
+      "chg_pct": 2.19,
       "vol_today": 67807,
       "vol_avg_3m": 1337612,
       "vol_ratio": 0.05,
@@ -6885,7 +6885,7 @@
         "Mark"
       ],
       "price": 1136.7,
-      "chg_pct": -2.81,
+      "chg_pct": -3.71,
       "vol_today": 24344,
       "vol_avg_3m": 12933,
       "vol_ratio": 1.88,
@@ -6909,7 +6909,7 @@
         "Mark"
       ],
       "price": 171.29,
-      "chg_pct": 5.0,
+      "chg_pct": 3.74,
       "vol_today": 343590,
       "vol_avg_3m": 68324,
       "vol_ratio": 5.03,
@@ -6957,7 +6957,7 @@
         "VCP"
       ],
       "price": 3353.1,
-      "chg_pct": 0.75,
+      "chg_pct": -0.07,
       "vol_today": 77583,
       "vol_avg_3m": 381441,
       "vol_ratio": 0.2,
@@ -6981,7 +6981,7 @@
         "VCP"
       ],
       "price": 2810.7,
-      "chg_pct": 0.17,
+      "chg_pct": -0.4,
       "vol_today": 155274,
       "vol_avg_3m": 614471,
       "vol_ratio": 0.25,
@@ -7005,7 +7005,7 @@
         "VCP"
       ],
       "price": 1740.1,
-      "chg_pct": 1.06,
+      "chg_pct": 4.02,
       "vol_today": 83584,
       "vol_avg_3m": 801771,
       "vol_ratio": 0.1,
@@ -7029,7 +7029,7 @@
         "VCP"
       ],
       "price": 1533.5,
-      "chg_pct": 1.89,
+      "chg_pct": 0.76,
       "vol_today": 287580,
       "vol_avg_3m": 282154,
       "vol_ratio": 1.02,
@@ -7053,7 +7053,7 @@
         "VCP"
       ],
       "price": 1396.3,
-      "chg_pct": 3.44,
+      "chg_pct": 1.2,
       "vol_today": 131269,
       "vol_avg_3m": 1209402,
       "vol_ratio": 0.11,
@@ -7125,7 +7125,7 @@
         "VCP"
       ],
       "price": 1170.2,
-      "chg_pct": -3.7,
+      "chg_pct": -4.47,
       "vol_today": 40293,
       "vol_avg_3m": 158021,
       "vol_ratio": 0.25,
@@ -7174,7 +7174,7 @@
         "VCP"
       ],
       "price": 807.05,
-      "chg_pct": 1.26,
+      "chg_pct": -0.39,
       "vol_today": 529356,
       "vol_avg_3m": 3048133,
       "vol_ratio": 0.17,
@@ -7198,7 +7198,7 @@
         "VCP"
       ],
       "price": 782.75,
-      "chg_pct": 1.82,
+      "chg_pct": 3.42,
       "vol_today": 159107,
       "vol_avg_3m": 589474,
       "vol_ratio": 0.27,
@@ -7222,7 +7222,7 @@
         "VCP"
       ],
       "price": 761.2,
-      "chg_pct": 2.79,
+      "chg_pct": 9.83,
       "vol_today": 103747,
       "vol_avg_3m": 363186,
       "vol_ratio": 0.29,
@@ -7246,7 +7246,7 @@
         "VCP"
       ],
       "price": 617.2,
-      "chg_pct": 0.6,
+      "chg_pct": 0.46,
       "vol_today": 218351,
       "vol_avg_3m": 691175,
       "vol_ratio": 0.32,
@@ -7318,7 +7318,7 @@
         "VCP"
       ],
       "price": 407.8,
-      "chg_pct": 0.62,
+      "chg_pct": 0.33,
       "vol_today": 506175,
       "vol_avg_3m": 1335704,
       "vol_ratio": 0.38,
@@ -7342,7 +7342,7 @@
         "VCP"
       ],
       "price": 414.3,
-      "chg_pct": 2.46,
+      "chg_pct": 5.01,
       "vol_today": 18356,
       "vol_avg_3m": 266273,
       "vol_ratio": 0.07,
@@ -7366,7 +7366,7 @@
         "VCP"
       ],
       "price": 167.38,
-      "chg_pct": 0.24,
+      "chg_pct": -2.84,
       "vol_today": 5491534,
       "vol_avg_3m": 11805776,
       "vol_ratio": 0.47,
@@ -7390,7 +7390,7 @@
         "Mark"
       ],
       "price": 1381.6,
-      "chg_pct": -0.63,
+      "chg_pct": -0.59,
       "vol_today": 864512,
       "vol_avg_3m": 44905,
       "vol_ratio": 19.25,
@@ -7414,7 +7414,7 @@
         "Mark"
       ],
       "price": 801.3,
-      "chg_pct": -0.76,
+      "chg_pct": 0.47,
       "vol_today": 1291427,
       "vol_avg_3m": 389427,
       "vol_ratio": 3.32,
@@ -7438,7 +7438,7 @@
         "Mark"
       ],
       "price": 773.25,
-      "chg_pct": -2.1,
+      "chg_pct": 95.8,
       "vol_today": 1009383,
       "vol_avg_3m": 570478,
       "vol_ratio": 1.77,
@@ -7486,7 +7486,7 @@
         "Mark"
       ],
       "price": 477.85,
-      "chg_pct": -0.28,
+      "chg_pct": -3.95,
       "vol_today": 246629,
       "vol_avg_3m": 98012,
       "vol_ratio": 2.52,
@@ -7534,7 +7534,7 @@
         "Mark"
       ],
       "price": 395.7,
-      "chg_pct": 0.09,
+      "chg_pct": 1.96,
       "vol_today": 1522247,
       "vol_avg_3m": 1782469,
       "vol_ratio": 0.85,
@@ -7631,7 +7631,7 @@
         "Mark"
       ],
       "price": 22950.0,
-      "chg_pct": 0.44,
+      "chg_pct": -1.46,
       "vol_today": 68586,
       "vol_avg_3m": 50657,
       "vol_ratio": 1.35,
@@ -7655,7 +7655,7 @@
         "VCP"
       ],
       "price": 19900.0,
-      "chg_pct": -0.43,
+      "chg_pct": -1.0,
       "vol_today": 79846,
       "vol_avg_3m": 155563,
       "vol_ratio": 0.51,
@@ -7703,7 +7703,7 @@
         "VCP"
       ],
       "price": 5176.5,
-      "chg_pct": -0.15,
+      "chg_pct": 1.37,
       "vol_today": 342303,
       "vol_avg_3m": 374680,
       "vol_ratio": 0.91,
@@ -7799,7 +7799,7 @@
         "VCP"
       ],
       "price": 2312.7,
-      "chg_pct": -1.44,
+      "chg_pct": -2.45,
       "vol_today": 668939,
       "vol_avg_3m": 654503,
       "vol_ratio": 1.02,
@@ -7823,7 +7823,7 @@
         "VCP"
       ],
       "price": 1262.2,
-      "chg_pct": -0.06,
+      "chg_pct": -2.91,
       "vol_today": 1081989,
       "vol_avg_3m": 1384973,
       "vol_ratio": 0.78,
@@ -7847,7 +7847,7 @@
         "VCP"
       ],
       "price": 665.05,
-      "chg_pct": -1.2,
+      "chg_pct": -1.44,
       "vol_today": 73392,
       "vol_avg_3m": 221344,
       "vol_ratio": 0.33,
@@ -7968,7 +7968,7 @@
         "Mark"
       ],
       "price": 245.09,
-      "chg_pct": -0.76,
+      "chg_pct": -2.68,
       "vol_today": 7243694,
       "vol_avg_3m": 6088443,
       "vol_ratio": 1.19,
@@ -7993,7 +7993,7 @@
         "Mark"
       ],
       "price": 192.97,
-      "chg_pct": 0.57,
+      "chg_pct": -0.62,
       "vol_today": 972753,
       "vol_avg_3m": 929368,
       "vol_ratio": 1.05,
@@ -8017,7 +8017,7 @@
         "VCP"
       ],
       "price": 185.56,
-      "chg_pct": 1.79,
+      "chg_pct": 0.55,
       "vol_today": 1232490,
       "vol_avg_3m": 4218241,
       "vol_ratio": 0.29,
@@ -8065,7 +8065,7 @@
         "VCP"
       ],
       "price": 121.85,
-      "chg_pct": 1.2,
+      "chg_pct": -0.16,
       "vol_today": 2387768,
       "vol_avg_3m": 2813739,
       "vol_ratio": 0.85,
@@ -8089,7 +8089,7 @@
         "VCP"
       ],
       "price": 93.79,
-      "chg_pct": -0.13,
+      "chg_pct": -0.71,
       "vol_today": 2312621,
       "vol_avg_3m": 3688200,
       "vol_ratio": 0.63,
@@ -8138,7 +8138,7 @@
         "Mark"
       ],
       "price": 9575.5,
-      "chg_pct": 0.1,
+      "chg_pct": -0.01,
       "vol_today": 461910,
       "vol_avg_3m": 546890,
       "vol_ratio": 0.84,
@@ -8186,7 +8186,7 @@
         "Mark"
       ],
       "price": 2756.0,
-      "chg_pct": 0.51,
+      "chg_pct": 1.39,
       "vol_today": 66805,
       "vol_avg_3m": 56116,
       "vol_ratio": 1.19,
@@ -8258,7 +8258,7 @@
         "Mark"
       ],
       "price": 2162.8,
-      "chg_pct": -1.21,
+      "chg_pct": -2.12,
       "vol_today": 126920,
       "vol_avg_3m": 151835,
       "vol_ratio": 0.84,
@@ -8354,7 +8354,7 @@
         "Mark"
       ],
       "price": 1235.0,
-      "chg_pct": -1.12,
+      "chg_pct": -1.04,
       "vol_today": 2140976,
       "vol_avg_3m": 1680782,
       "vol_ratio": 1.27,
@@ -8402,7 +8402,7 @@
         "Mark"
       ],
       "price": 844.4,
-      "chg_pct": -0.41,
+      "chg_pct": -4.08,
       "vol_today": 114594,
       "vol_avg_3m": 136698,
       "vol_ratio": 0.84,
@@ -8426,7 +8426,7 @@
         "Mark"
       ],
       "price": 849.75,
-      "chg_pct": -0.52,
+      "chg_pct": -1.75,
       "vol_today": 2172285,
       "vol_avg_3m": 1182607,
       "vol_ratio": 1.84,
@@ -8450,7 +8450,7 @@
         "Mark"
       ],
       "price": 860.4,
-      "chg_pct": -1.43,
+      "chg_pct": 0.5,
       "vol_today": 2949215,
       "vol_avg_3m": 1151213,
       "vol_ratio": 2.56,
@@ -8474,7 +8474,7 @@
         "Mark"
       ],
       "price": 771.25,
-      "chg_pct": -3.07,
+      "chg_pct": -4.75,
       "vol_today": 96824,
       "vol_avg_3m": 74104,
       "vol_ratio": 1.31,
@@ -8522,7 +8522,7 @@
         "Mark"
       ],
       "price": 632.3,
-      "chg_pct": -3.44,
+      "chg_pct": -5.98,
       "vol_today": 24970,
       "vol_avg_3m": 6413,
       "vol_ratio": 3.89,
@@ -8546,7 +8546,7 @@
         "Mark"
       ],
       "price": 546.1,
-      "chg_pct": -2.21,
+      "chg_pct": -4.65,
       "vol_today": 320186,
       "vol_avg_3m": 59787,
       "vol_ratio": 5.36,
@@ -8642,7 +8642,7 @@
         "Mark"
       ],
       "price": 402.6,
-      "chg_pct": 0.59,
+      "chg_pct": 4.64,
       "vol_today": 585311,
       "vol_avg_3m": 348661,
       "vol_ratio": 1.68,
@@ -8738,7 +8738,7 @@
         "Mark"
       ],
       "price": 300.75,
-      "chg_pct": -3.16,
+      "chg_pct": -0.15,
       "vol_today": 76891,
       "vol_avg_3m": 70678,
       "vol_ratio": 1.09,
@@ -8786,7 +8786,7 @@
         "Mark"
       ],
       "price": 92.8,
-      "chg_pct": -1.57,
+      "chg_pct": -8.42,
       "vol_today": 1961950,
       "vol_avg_3m": 721817,
       "vol_ratio": 2.72,
@@ -8810,7 +8810,7 @@
         "Mark"
       ],
       "price": 58.6,
-      "chg_pct": 6.51,
+      "chg_pct": 0.21,
       "vol_today": 2444213,
       "vol_avg_3m": 622755,
       "vol_ratio": 3.92,
@@ -8858,7 +8858,7 @@
         "VCP"
       ],
       "price": 22950.0,
-      "chg_pct": 0.44,
+      "chg_pct": -1.46,
       "vol_today": 2920,
       "vol_avg_3m": 50655,
       "vol_ratio": 0.06,
@@ -8882,7 +8882,7 @@
         "VCP"
       ],
       "price": 19900.0,
-      "chg_pct": -0.43,
+      "chg_pct": -1.0,
       "vol_today": 13229,
       "vol_avg_3m": 149300,
       "vol_ratio": 0.09,
@@ -8906,7 +8906,7 @@
         "VCP"
       ],
       "price": 18941.0,
-      "chg_pct": 1.37,
+      "chg_pct": -1.58,
       "vol_today": 183,
       "vol_avg_3m": 6046,
       "vol_ratio": 0.03,
@@ -8930,7 +8930,7 @@
         "VCP"
       ],
       "price": 14581.0,
-      "chg_pct": 0.12,
+      "chg_pct": -0.91,
       "vol_today": 577,
       "vol_avg_3m": 20017,
       "vol_ratio": 0.03,
@@ -8954,7 +8954,7 @@
         "VCP"
       ],
       "price": 13433.0,
-      "chg_pct": 1.03,
+      "chg_pct": 3.67,
       "vol_today": 2424,
       "vol_avg_3m": 51855,
       "vol_ratio": 0.05,
@@ -9026,7 +9026,7 @@
         "VCP"
       ],
       "price": 8356.0,
-      "chg_pct": -0.88,
+      "chg_pct": -1.23,
       "vol_today": 38978,
       "vol_avg_3m": 496914,
       "vol_ratio": 0.08,
@@ -9050,7 +9050,7 @@
         "VCP"
       ],
       "price": 7184.0,
-      "chg_pct": 0.74,
+      "chg_pct": -1.05,
       "vol_today": 80,
       "vol_avg_3m": 6528,
       "vol_ratio": 0.01,
@@ -9074,7 +9074,7 @@
         "VCP"
       ],
       "price": 6382.5,
-      "chg_pct": 1.59,
+      "chg_pct": -1.98,
       "vol_today": 445,
       "vol_avg_3m": 26278,
       "vol_ratio": 0.02,
@@ -9122,7 +9122,7 @@
         "VCP"
       ],
       "price": 5176.5,
-      "chg_pct": -0.15,
+      "chg_pct": 1.37,
       "vol_today": 42017,
       "vol_avg_3m": 370050,
       "vol_ratio": 0.11,
@@ -9194,7 +9194,7 @@
         "VCP"
       ],
       "price": 3908.2,
-      "chg_pct": -0.73,
+      "chg_pct": -1.23,
       "vol_today": 6715,
       "vol_avg_3m": 126309,
       "vol_ratio": 0.05,
@@ -9218,7 +9218,7 @@
         "VCP"
       ],
       "price": 3553.8,
-      "chg_pct": 2.83,
+      "chg_pct": 0.43,
       "vol_today": 58269,
       "vol_avg_3m": 163338,
       "vol_ratio": 0.36,
@@ -9266,7 +9266,7 @@
         "VCP"
       ],
       "price": 2810.7,
-      "chg_pct": 0.17,
+      "chg_pct": -0.4,
       "vol_today": 32979,
       "vol_avg_3m": 610513,
       "vol_ratio": 0.05,
@@ -9290,7 +9290,7 @@
         "VCP"
       ],
       "price": 2525.1,
-      "chg_pct": -0.32,
+      "chg_pct": -2.22,
       "vol_today": 5394,
       "vol_avg_3m": 66782,
       "vol_ratio": 0.08,
@@ -9314,7 +9314,7 @@
         "VCP"
       ],
       "price": 2437.7,
-      "chg_pct": 0.58,
+      "chg_pct": -1.99,
       "vol_today": 9502,
       "vol_avg_3m": 175566,
       "vol_ratio": 0.05,
@@ -9338,7 +9338,7 @@
         "VCP"
       ],
       "price": 2312.7,
-      "chg_pct": -1.44,
+      "chg_pct": -2.45,
       "vol_today": 57428,
       "vol_avg_3m": 658902,
       "vol_ratio": 0.09,
@@ -9386,7 +9386,7 @@
         "VCP"
       ],
       "price": 2306.0,
-      "chg_pct": 0.56,
+      "chg_pct": 0.05,
       "vol_today": 20316,
       "vol_avg_3m": 553163,
       "vol_ratio": 0.04,
@@ -9506,7 +9506,7 @@
         "VCP"
       ],
       "price": 2013.9,
-      "chg_pct": -0.29,
+      "chg_pct": -1.4,
       "vol_today": 26736,
       "vol_avg_3m": 317294,
       "vol_ratio": 0.08,
@@ -9530,7 +9530,7 @@
         "VCP"
       ],
       "price": 1993.9,
-      "chg_pct": 3.73,
+      "chg_pct": 5.51,
       "vol_today": 18667,
       "vol_avg_3m": 379957,
       "vol_ratio": 0.05,
@@ -9578,7 +9578,7 @@
         "VCP"
       ],
       "price": 1778.0,
-      "chg_pct": -0.59,
+      "chg_pct": 0.78,
       "vol_today": 106632,
       "vol_avg_3m": 917564,
       "vol_ratio": 0.12,
@@ -9626,7 +9626,7 @@
         "VCP"
       ],
       "price": 1740.1,
-      "chg_pct": 1.06,
+      "chg_pct": 4.02,
       "vol_today": 41912,
       "vol_avg_3m": 807628,
       "vol_ratio": 0.05,
@@ -9674,7 +9674,7 @@
         "VCP"
       ],
       "price": 1732.1,
-      "chg_pct": 6.15,
+      "chg_pct": 5.68,
       "vol_today": 24895,
       "vol_avg_3m": 335749,
       "vol_ratio": 0.07,
@@ -9746,7 +9746,7 @@
         "VCP"
       ],
       "price": 1643.8,
-      "chg_pct": 4.32,
+      "chg_pct": 6.39,
       "vol_today": 25363,
       "vol_avg_3m": 202693,
       "vol_ratio": 0.13,
@@ -9770,7 +9770,7 @@
         "VCP"
       ],
       "price": 1589.2,
-      "chg_pct": 0.97,
+      "chg_pct": 7.61,
       "vol_today": 36733,
       "vol_avg_3m": 271738,
       "vol_ratio": 0.14,
@@ -9794,7 +9794,7 @@
         "VCP"
       ],
       "price": 1533.5,
-      "chg_pct": 1.89,
+      "chg_pct": 0.76,
       "vol_today": 33933,
       "vol_avg_3m": 283079,
       "vol_ratio": 0.12,
@@ -9866,7 +9866,7 @@
         "VCP"
       ],
       "price": 1445.2,
-      "chg_pct": -0.56,
+      "chg_pct": 2.47,
       "vol_today": 123554,
       "vol_avg_3m": 1059155,
       "vol_ratio": 0.12,
@@ -9914,7 +9914,7 @@
         "VCP"
       ],
       "price": 1396.3,
-      "chg_pct": 3.44,
+      "chg_pct": 1.2,
       "vol_today": 96014,
       "vol_avg_3m": 1189108,
       "vol_ratio": 0.08,
@@ -10010,7 +10010,7 @@
         "VCP"
       ],
       "price": 1235.0,
-      "chg_pct": -1.12,
+      "chg_pct": -1.04,
       "vol_today": 105740,
       "vol_avg_3m": 1698206,
       "vol_ratio": 0.06,
@@ -10034,7 +10034,7 @@
         "VCP"
       ],
       "price": 1188.3,
-      "chg_pct": 1.45,
+      "chg_pct": 1.51,
       "vol_today": 14902,
       "vol_avg_3m": 253157,
       "vol_ratio": 0.06,
@@ -10058,7 +10058,7 @@
         "VCP"
       ],
       "price": 1164.0,
-      "chg_pct": 2.8,
+      "chg_pct": 0.03,
       "vol_today": 27018,
       "vol_avg_3m": 883002,
       "vol_ratio": 0.03,
@@ -10082,7 +10082,7 @@
         "VCP"
       ],
       "price": 1097.6,
-      "chg_pct": -0.58,
+      "chg_pct": -1.57,
       "vol_today": 2762,
       "vol_avg_3m": 52793,
       "vol_ratio": 0.05,
@@ -10106,7 +10106,7 @@
         "VCP"
       ],
       "price": 1115.95,
-      "chg_pct": 5.75,
+      "chg_pct": -0.09,
       "vol_today": 8396,
       "vol_avg_3m": 125362,
       "vol_ratio": 0.07,
@@ -10154,7 +10154,7 @@
         "VCP"
       ],
       "price": 1089.0,
-      "chg_pct": 0.33,
+      "chg_pct": 0.46,
       "vol_today": 16459,
       "vol_avg_3m": 484043,
       "vol_ratio": 0.03,
@@ -10226,7 +10226,7 @@
         "VCP"
       ],
       "price": 892.5,
-      "chg_pct": -0.3,
+      "chg_pct": -0.18,
       "vol_today": 13887,
       "vol_avg_3m": 390443,
       "vol_ratio": 0.04,
@@ -10274,7 +10274,7 @@
         "VCP"
       ],
       "price": 910.6,
-      "chg_pct": 3.37,
+      "chg_pct": 3.49,
       "vol_today": 9555,
       "vol_avg_3m": 158812,
       "vol_ratio": 0.06,
@@ -10298,7 +10298,7 @@
         "VCP"
       ],
       "price": 837.2,
-      "chg_pct": -0.23,
+      "chg_pct": -2.0,
       "vol_today": 14643,
       "vol_avg_3m": 488017,
       "vol_ratio": 0.03,
@@ -10322,7 +10322,7 @@
         "VCP"
       ],
       "price": 768.95,
-      "chg_pct": -0.29,
+      "chg_pct": -2.98,
       "vol_today": 871,
       "vol_avg_3m": 101847,
       "vol_ratio": 0.01,
@@ -10346,7 +10346,7 @@
         "VCP"
       ],
       "price": 782.75,
-      "chg_pct": 1.82,
+      "chg_pct": 3.42,
       "vol_today": 48894,
       "vol_avg_3m": 590699,
       "vol_ratio": 0.08,
@@ -10370,7 +10370,7 @@
         "VCP"
       ],
       "price": 725.7,
-      "chg_pct": 0.9,
+      "chg_pct": -1.75,
       "vol_today": 18055,
       "vol_avg_3m": 230593,
       "vol_ratio": 0.08,
@@ -10418,7 +10418,7 @@
         "VCP"
       ],
       "price": 723.2,
-      "chg_pct": -0.98,
+      "chg_pct": -0.51,
       "vol_today": 5119,
       "vol_avg_3m": 76203,
       "vol_ratio": 0.07,
@@ -10442,7 +10442,7 @@
         "VCP"
       ],
       "price": 690.75,
-      "chg_pct": -1.37,
+      "chg_pct": -1.99,
       "vol_today": 2782,
       "vol_avg_3m": 113537,
       "vol_ratio": 0.02,
@@ -10490,7 +10490,7 @@
         "VCP"
       ],
       "price": 665.05,
-      "chg_pct": -1.2,
+      "chg_pct": -1.44,
       "vol_today": 4153,
       "vol_avg_3m": 223296,
       "vol_ratio": 0.02,
@@ -10514,7 +10514,7 @@
         "VCP"
       ],
       "price": 621.0,
-      "chg_pct": -0.14,
+      "chg_pct": -2.45,
       "vol_today": 14753,
       "vol_avg_3m": 230280,
       "vol_ratio": 0.06,
@@ -10538,7 +10538,7 @@
         "VCP"
       ],
       "price": 622.1,
-      "chg_pct": -0.22,
+      "chg_pct": 0.03,
       "vol_today": 6407,
       "vol_avg_3m": 271698,
       "vol_ratio": 0.02,
@@ -10562,7 +10562,7 @@
         "VCP"
       ],
       "price": 572.4,
-      "chg_pct": -1.68,
+      "chg_pct": -1.71,
       "vol_today": 19121,
       "vol_avg_3m": 328674,
       "vol_ratio": 0.06,
@@ -10586,7 +10586,7 @@
         "VCP"
       ],
       "price": 534.95,
-      "chg_pct": 1.74,
+      "chg_pct": -0.38,
       "vol_today": 23210,
       "vol_avg_3m": 1058689,
       "vol_ratio": 0.02,
@@ -10610,7 +10610,7 @@
         "VCP"
       ],
       "price": 558.85,
-      "chg_pct": 5.87,
+      "chg_pct": 6.44,
       "vol_today": 135104,
       "vol_avg_3m": 1953833,
       "vol_ratio": 0.07,
@@ -10634,7 +10634,7 @@
         "VCP"
       ],
       "price": 529.55,
-      "chg_pct": -1.12,
+      "chg_pct": 0.61,
       "vol_today": 81834,
       "vol_avg_3m": 604458,
       "vol_ratio": 0.14,
@@ -10706,7 +10706,7 @@
         "VCP"
       ],
       "price": 518.9,
-      "chg_pct": 0.37,
+      "chg_pct": 0.52,
       "vol_today": 811694,
       "vol_avg_3m": 20593231,
       "vol_ratio": 0.04,
@@ -10778,7 +10778,7 @@
         "VCP"
       ],
       "price": 456.85,
-      "chg_pct": -0.77,
+      "chg_pct": -0.09,
       "vol_today": 21375,
       "vol_avg_3m": 232967,
       "vol_ratio": 0.09,
@@ -10850,7 +10850,7 @@
         "VCP"
       ],
       "price": 433.7,
-      "chg_pct": 0.58,
+      "chg_pct": 0.5,
       "vol_today": 109775,
       "vol_avg_3m": 897689,
       "vol_ratio": 0.12,
@@ -10946,7 +10946,7 @@
         "VCP"
       ],
       "price": 414.3,
-      "chg_pct": 2.46,
+      "chg_pct": 5.01,
       "vol_today": 7423,
       "vol_avg_3m": 263859,
       "vol_ratio": 0.03,
@@ -10970,7 +10970,7 @@
         "VCP"
       ],
       "price": 384.5,
-      "chg_pct": 0.76,
+      "chg_pct": 0.27,
       "vol_today": 8741,
       "vol_avg_3m": 266305,
       "vol_ratio": 0.03,
@@ -11018,7 +11018,7 @@
         "VCP"
       ],
       "price": 316.85,
-      "chg_pct": -0.05,
+      "chg_pct": -0.47,
       "vol_today": 8944,
       "vol_avg_3m": 792508,
       "vol_ratio": 0.01,
@@ -11114,7 +11114,7 @@
         "VCP"
       ],
       "price": 266.8,
-      "chg_pct": -1.93,
+      "chg_pct": -2.88,
       "vol_today": 28044,
       "vol_avg_3m": 2823946,
       "vol_ratio": 0.01,
@@ -11138,7 +11138,7 @@
         "VCP"
       ],
       "price": 266.0,
-      "chg_pct": -1.01,
+      "chg_pct": -2.48,
       "vol_today": 772740,
       "vol_avg_3m": 6974112,
       "vol_ratio": 0.11,
@@ -11162,7 +11162,7 @@
         "VCP"
       ],
       "price": 243.59,
-      "chg_pct": -2.27,
+      "chg_pct": -3.99,
       "vol_today": 34964,
       "vol_avg_3m": 544324,
       "vol_ratio": 0.06,
@@ -11258,7 +11258,7 @@
         "VCP"
       ],
       "price": 185.56,
-      "chg_pct": 1.79,
+      "chg_pct": 0.55,
       "vol_today": 325908,
       "vol_avg_3m": 4252083,
       "vol_ratio": 0.08,
@@ -11354,7 +11354,7 @@
         "VCP"
       ],
       "price": 109.19,
-      "chg_pct": 4.05,
+      "chg_pct": 2.19,
       "vol_today": 48984,
       "vol_avg_3m": 1339707,
       "vol_ratio": 0.04,
@@ -11378,7 +11378,7 @@
         "VCP"
       ],
       "price": 93.79,
-      "chg_pct": -0.13,
+      "chg_pct": -0.71,
       "vol_today": 203123,
       "vol_avg_3m": 3697542,
       "vol_ratio": 0.05,
@@ -11426,7 +11426,7 @@
         "Mark"
       ],
       "price": 171.29,
-      "chg_pct": 5.0,
+      "chg_pct": 3.74,
       "vol_today": 461277,
       "vol_avg_3m": 74572,
       "vol_ratio": 6.19,
@@ -11450,7 +11450,7 @@
         "VCP"
       ],
       "price": 25475.0,
-      "chg_pct": 0.83,
+      "chg_pct": 2.41,
       "vol_today": 25262,
       "vol_avg_3m": 27639,
       "vol_ratio": 0.91,
@@ -11499,7 +11499,7 @@
         "VCP"
       ],
       "price": 4208.0,
-      "chg_pct": 0.07,
+      "chg_pct": 0.44,
       "vol_today": 75859,
       "vol_avg_3m": 567693,
       "vol_ratio": 0.13,
@@ -11571,7 +11571,7 @@
         "VCP"
       ],
       "price": 1962.8,
-      "chg_pct": -3.57,
+      "chg_pct": -4.31,
       "vol_today": 3506,
       "vol_avg_3m": 110654,
       "vol_ratio": 0.03,
@@ -11787,7 +11787,7 @@
         "Mark"
       ],
       "price": 1381.6,
-      "chg_pct": -0.63,
+      "chg_pct": -0.59,
       "vol_today": 548909,
       "vol_avg_3m": 131683,
       "vol_ratio": 4.17,
@@ -11811,7 +11811,7 @@
         "Mark"
       ],
       "price": 773.25,
-      "chg_pct": -2.1,
+      "chg_pct": 95.8,
       "vol_today": 1469323,
       "vol_avg_3m": 593498,
       "vol_ratio": 2.48,
@@ -11835,7 +11835,7 @@
         "Mark"
       ],
       "price": 761.2,
-      "chg_pct": 2.79,
+      "chg_pct": 9.83,
       "vol_today": 997497,
       "vol_avg_3m": 356890,
       "vol_ratio": 2.79,
@@ -11859,7 +11859,7 @@
         "Mark"
       ],
       "price": 395.7,
-      "chg_pct": 0.09,
+      "chg_pct": 1.96,
       "vol_today": 3128795,
       "vol_avg_3m": 1886736,
       "vol_ratio": 1.66,
@@ -11883,7 +11883,7 @@
         "Mark"
       ],
       "price": 402.6,
-      "chg_pct": 0.59,
+      "chg_pct": 4.64,
       "vol_today": 487028,
       "vol_avg_3m": 353669,
       "vol_ratio": 1.38,
@@ -11931,7 +11931,7 @@
         "Mark"
       ],
       "price": 192.97,
-      "chg_pct": 0.57,
+      "chg_pct": -0.62,
       "vol_today": 2361952,
       "vol_avg_3m": 918910,
       "vol_ratio": 2.57,
@@ -11955,7 +11955,7 @@
         "Mark"
       ],
       "price": 167.38,
-      "chg_pct": 0.24,
+      "chg_pct": -2.84,
       "vol_today": 12438255,
       "vol_avg_3m": 11750651,
       "vol_ratio": 1.06,
@@ -12051,7 +12051,7 @@
         "VCP"
       ],
       "price": 1258.2,
-      "chg_pct": 1.32,
+      "chg_pct": 1.65,
       "vol_today": 306398,
       "vol_avg_3m": 330565,
       "vol_ratio": 0.93,
@@ -12099,7 +12099,7 @@
         "VCP"
       ],
       "price": 614.9,
-      "chg_pct": -1.77,
+      "chg_pct": -0.69,
       "vol_today": 52908,
       "vol_avg_3m": 151568,
       "vol_ratio": 0.35,
@@ -12123,7 +12123,7 @@
         "VCP"
       ],
       "price": 493.4,
-      "chg_pct": 0.38,
+      "chg_pct": 1.3,
       "vol_today": 472695,
       "vol_avg_3m": 156664,
       "vol_ratio": 3.02,
@@ -12171,7 +12171,7 @@
         "Mark"
       ],
       "price": 4490.2,
-      "chg_pct": -2.95,
+      "chg_pct": -5.23,
       "vol_today": 202820,
       "vol_avg_3m": 80947,
       "vol_ratio": 2.51,
@@ -12243,7 +12243,7 @@
         "Mark"
       ],
       "price": 1033.8,
-      "chg_pct": 2.99,
+      "chg_pct": 0.93,
       "vol_today": 130328,
       "vol_avg_3m": 150189,
       "vol_ratio": 0.87,
@@ -12291,7 +12291,7 @@
         "Mark"
       ],
       "price": 860.4,
-      "chg_pct": -1.43,
+      "chg_pct": 0.5,
       "vol_today": 2046816,
       "vol_avg_3m": 1185568,
       "vol_ratio": 1.73,
@@ -12315,7 +12315,7 @@
         "Mark"
       ],
       "price": 801.3,
-      "chg_pct": -0.76,
+      "chg_pct": 0.47,
       "vol_today": 1679608,
       "vol_avg_3m": 429211,
       "vol_ratio": 3.91,
@@ -12387,7 +12387,7 @@
         "Mark"
       ],
       "price": 486.45,
-      "chg_pct": 3.46,
+      "chg_pct": 6.97,
       "vol_today": 1211783,
       "vol_avg_3m": 2007338,
       "vol_ratio": 0.6,
@@ -12507,7 +12507,7 @@
         "Mark"
       ],
       "price": 141.87,
-      "chg_pct": -3.64,
+      "chg_pct": -0.48,
       "vol_today": 4005005,
       "vol_avg_3m": 3420789,
       "vol_ratio": 1.17,
@@ -12531,7 +12531,7 @@
         "Mark"
       ],
       "price": 58.54,
-      "chg_pct": -0.05,
+      "chg_pct": 2.54,
       "vol_today": 301825,
       "vol_avg_3m": 412219,
       "vol_ratio": 0.73,
@@ -12555,7 +12555,7 @@
         "VCP"
       ],
       "price": 25475.0,
-      "chg_pct": 0.83,
+      "chg_pct": 2.41,
       "vol_today": 3624,
       "vol_avg_3m": 27848,
       "vol_ratio": 0.13,
@@ -12579,7 +12579,7 @@
         "VCP"
       ],
       "price": 19900.0,
-      "chg_pct": -0.43,
+      "chg_pct": -1.0,
       "vol_today": 10670,
       "vol_avg_3m": 147160,
       "vol_ratio": 0.07,
@@ -12603,7 +12603,7 @@
         "VCP"
       ],
       "price": 18941.0,
-      "chg_pct": 1.37,
+      "chg_pct": -1.58,
       "vol_today": 525,
       "vol_avg_3m": 6016,
       "vol_ratio": 0.09,
@@ -12627,7 +12627,7 @@
         "VCP"
       ],
       "price": 14581.0,
-      "chg_pct": 0.12,
+      "chg_pct": -0.91,
       "vol_today": 320,
       "vol_avg_3m": 19819,
       "vol_ratio": 0.02,
@@ -12675,7 +12675,7 @@
         "VCP"
       ],
       "price": 7184.0,
-      "chg_pct": 0.74,
+      "chg_pct": -1.05,
       "vol_today": 82,
       "vol_avg_3m": 6510,
       "vol_ratio": 0.01,
@@ -12699,7 +12699,7 @@
         "VCP"
       ],
       "price": 5548.2,
-      "chg_pct": 0.52,
+      "chg_pct": -0.31,
       "vol_today": 6454,
       "vol_avg_3m": 126527,
       "vol_ratio": 0.05,
@@ -12747,7 +12747,7 @@
         "VCP"
       ],
       "price": 4414.7,
-      "chg_pct": 1.45,
+      "chg_pct": -0.3,
       "vol_today": 8189,
       "vol_avg_3m": 283968,
       "vol_ratio": 0.03,
@@ -12771,7 +12771,7 @@
         "VCP"
       ],
       "price": 3553.8,
-      "chg_pct": 2.83,
+      "chg_pct": 0.43,
       "vol_today": 17512,
       "vol_avg_3m": 163006,
       "vol_ratio": 0.11,
@@ -12843,7 +12843,7 @@
         "VCP"
       ],
       "price": 2525.1,
-      "chg_pct": -0.32,
+      "chg_pct": -2.22,
       "vol_today": 1598,
       "vol_avg_3m": 65883,
       "vol_ratio": 0.02,
@@ -12891,7 +12891,7 @@
         "VCP"
       ],
       "price": 2437.7,
-      "chg_pct": 0.58,
+      "chg_pct": -1.99,
       "vol_today": 10343,
       "vol_avg_3m": 174965,
       "vol_ratio": 0.06,
@@ -13011,7 +13011,7 @@
         "VCP"
       ],
       "price": 2013.9,
-      "chg_pct": -0.29,
+      "chg_pct": -1.4,
       "vol_today": 9541,
       "vol_avg_3m": 321418,
       "vol_ratio": 0.03,
@@ -13035,7 +13035,7 @@
         "VCP"
       ],
       "price": 1993.9,
-      "chg_pct": 3.73,
+      "chg_pct": 5.51,
       "vol_today": 19759,
       "vol_avg_3m": 381180,
       "vol_ratio": 0.05,
@@ -13059,7 +13059,7 @@
         "VCP"
       ],
       "price": 1970.4,
-      "chg_pct": 9.92,
+      "chg_pct": 7.53,
       "vol_today": 97626,
       "vol_avg_3m": 225370,
       "vol_ratio": 0.43,
@@ -13107,7 +13107,7 @@
         "VCP"
       ],
       "price": 1589.2,
-      "chg_pct": 0.97,
+      "chg_pct": 7.61,
       "vol_today": 96830,
       "vol_avg_3m": 272077,
       "vol_ratio": 0.36,
@@ -13131,7 +13131,7 @@
         "VCP"
       ],
       "price": 1643.8,
-      "chg_pct": 4.32,
+      "chg_pct": 6.39,
       "vol_today": 14223,
       "vol_avg_3m": 203022,
       "vol_ratio": 0.07,
@@ -13179,7 +13179,7 @@
         "VCP"
       ],
       "price": 1533.5,
-      "chg_pct": 1.89,
+      "chg_pct": 0.76,
       "vol_today": 8788,
       "vol_avg_3m": 289157,
       "vol_ratio": 0.03,
@@ -13251,7 +13251,7 @@
         "VCP"
       ],
       "price": 1188.3,
-      "chg_pct": 1.45,
+      "chg_pct": 1.51,
       "vol_today": 24263,
       "vol_avg_3m": 252829,
       "vol_ratio": 0.1,
@@ -13275,7 +13275,7 @@
         "VCP"
       ],
       "price": 1192.6,
-      "chg_pct": 4.69,
+      "chg_pct": 0.53,
       "vol_today": 37073,
       "vol_avg_3m": 761848,
       "vol_ratio": 0.05,
@@ -13443,7 +13443,7 @@
         "VCP"
       ],
       "price": 910.6,
-      "chg_pct": 3.37,
+      "chg_pct": 3.49,
       "vol_today": 32991,
       "vol_avg_3m": 160002,
       "vol_ratio": 0.21,
@@ -13491,7 +13491,7 @@
         "VCP"
       ],
       "price": 782.75,
-      "chg_pct": 1.82,
+      "chg_pct": 3.42,
       "vol_today": 50726,
       "vol_avg_3m": 604433,
       "vol_ratio": 0.08,
@@ -13515,7 +13515,7 @@
         "VCP"
       ],
       "price": 723.2,
-      "chg_pct": -0.98,
+      "chg_pct": -0.51,
       "vol_today": 1407,
       "vol_avg_3m": 76668,
       "vol_ratio": 0.02,
@@ -13611,7 +13611,7 @@
         "VCP"
       ],
       "price": 614.9,
-      "chg_pct": -1.77,
+      "chg_pct": -0.69,
       "vol_today": 10205,
       "vol_avg_3m": 153407,
       "vol_ratio": 0.07,
@@ -13635,7 +13635,7 @@
         "VCP"
       ],
       "price": 572.4,
-      "chg_pct": -1.68,
+      "chg_pct": -1.71,
       "vol_today": 11367,
       "vol_avg_3m": 330410,
       "vol_ratio": 0.03,
@@ -13660,7 +13660,7 @@
         "Mark"
       ],
       "price": 558.85,
-      "chg_pct": 5.87,
+      "chg_pct": 6.44,
       "vol_today": 5174505,
       "vol_avg_3m": 1962806,
       "vol_ratio": 2.64,
@@ -13708,7 +13708,7 @@
         "VCP"
       ],
       "price": 529.55,
-      "chg_pct": -1.12,
+      "chg_pct": 0.61,
       "vol_today": 104893,
       "vol_avg_3m": 608909,
       "vol_ratio": 0.17,
@@ -13732,7 +13732,7 @@
         "VCP"
       ],
       "price": 518.9,
-      "chg_pct": 0.37,
+      "chg_pct": 0.52,
       "vol_today": 679209,
       "vol_avg_3m": 20647768,
       "vol_ratio": 0.03,
@@ -13780,7 +13780,7 @@
         "VCP"
       ],
       "price": 456.85,
-      "chg_pct": -0.77,
+      "chg_pct": -0.09,
       "vol_today": 2687,
       "vol_avg_3m": 234870,
       "vol_ratio": 0.01,
@@ -13828,7 +13828,7 @@
         "VCP"
       ],
       "price": 448.05,
-      "chg_pct": 2.27,
+      "chg_pct": 6.26,
       "vol_today": 5177,
       "vol_avg_3m": 105845,
       "vol_ratio": 0.05,
@@ -13948,7 +13948,7 @@
         "VCP"
       ],
       "price": 185.56,
-      "chg_pct": 1.79,
+      "chg_pct": 0.55,
       "vol_today": 825928,
       "vol_avg_3m": 4210407,
       "vol_ratio": 0.2,
@@ -14020,7 +14020,7 @@
         "Mark"
       ],
       "price": 558.15,
-      "chg_pct": 19.99,
+      "chg_pct": 18.2,
       "vol_today": 633055,
       "vol_avg_3m": 133072,
       "vol_ratio": 4.76,
@@ -14044,7 +14044,7 @@
         "VCP"
       ],
       "price": 13433.0,
-      "chg_pct": 1.03,
+      "chg_pct": 3.67,
       "vol_today": 8557,
       "vol_avg_3m": 52113,
       "vol_ratio": 0.16,
@@ -14092,7 +14092,7 @@
         "VCP"
       ],
       "price": 6382.5,
-      "chg_pct": 1.59,
+      "chg_pct": -1.98,
       "vol_today": 5510,
       "vol_avg_3m": 26542,
       "vol_ratio": 0.21,
@@ -14116,7 +14116,7 @@
         "VCP"
       ],
       "price": 4208.0,
-      "chg_pct": 0.07,
+      "chg_pct": 0.44,
       "vol_today": 72985,
       "vol_avg_3m": 574222,
       "vol_ratio": 0.13,
@@ -14140,7 +14140,7 @@
         "VCP"
       ],
       "price": 3353.1,
-      "chg_pct": 0.75,
+      "chg_pct": -0.07,
       "vol_today": 59369,
       "vol_avg_3m": 370532,
       "vol_ratio": 0.16,
@@ -14212,7 +14212,7 @@
         "VCP"
       ],
       "price": 2306.0,
-      "chg_pct": 0.56,
+      "chg_pct": 0.05,
       "vol_today": 124064,
       "vol_avg_3m": 559877,
       "vol_ratio": 0.22,
@@ -14284,7 +14284,7 @@
         "VCP"
       ],
       "price": 1732.1,
-      "chg_pct": 6.15,
+      "chg_pct": 5.68,
       "vol_today": 120641,
       "vol_avg_3m": 329090,
       "vol_ratio": 0.37,
@@ -14380,7 +14380,7 @@
         "VCP"
       ],
       "price": 1396.3,
-      "chg_pct": 3.44,
+      "chg_pct": 1.2,
       "vol_today": 211442,
       "vol_avg_3m": 1188168,
       "vol_ratio": 0.18,
@@ -14428,7 +14428,7 @@
         "VCP"
       ],
       "price": 1286.7,
-      "chg_pct": 2.35,
+      "chg_pct": -1.39,
       "vol_today": 615091,
       "vol_avg_3m": 1288869,
       "vol_ratio": 0.48,
@@ -14452,7 +14452,7 @@
         "VCP"
       ],
       "price": 1262.2,
-      "chg_pct": -0.06,
+      "chg_pct": -2.91,
       "vol_today": 83364,
       "vol_avg_3m": 1382703,
       "vol_ratio": 0.06,
@@ -14476,7 +14476,7 @@
         "VCP"
       ],
       "price": 1235.0,
-      "chg_pct": -1.12,
+      "chg_pct": -1.04,
       "vol_today": 567973,
       "vol_avg_3m": 1679379,
       "vol_ratio": 0.34,
@@ -14524,7 +14524,7 @@
         "VCP"
       ],
       "price": 1258.2,
-      "chg_pct": 1.32,
+      "chg_pct": 1.65,
       "vol_today": 109467,
       "vol_avg_3m": 332798,
       "vol_ratio": 0.33,
@@ -14596,7 +14596,7 @@
         "VCP"
       ],
       "price": 807.05,
-      "chg_pct": 1.26,
+      "chg_pct": -0.39,
       "vol_today": 353498,
       "vol_avg_3m": 3025062,
       "vol_ratio": 0.12,
@@ -14620,7 +14620,7 @@
         "VCP"
       ],
       "price": 748.3,
-      "chg_pct": 1.81,
+      "chg_pct": 0.46,
       "vol_today": 57061,
       "vol_avg_3m": 134936,
       "vol_ratio": 0.42,
@@ -14644,7 +14644,7 @@
         "VCP"
       ],
       "price": 725.7,
-      "chg_pct": 0.9,
+      "chg_pct": -1.75,
       "vol_today": 108485,
       "vol_avg_3m": 233300,
       "vol_ratio": 0.47,
@@ -14716,7 +14716,7 @@
         "VCP"
       ],
       "price": 622.1,
-      "chg_pct": -0.22,
+      "chg_pct": 0.03,
       "vol_today": 33472,
       "vol_avg_3m": 274103,
       "vol_ratio": 0.12,
@@ -14740,7 +14740,7 @@
         "VCP"
       ],
       "price": 617.2,
-      "chg_pct": 0.6,
+      "chg_pct": 0.46,
       "vol_today": 58276,
       "vol_avg_3m": 680205,
       "vol_ratio": 0.09,
@@ -14764,7 +14764,7 @@
         "VCP"
       ],
       "price": 534.95,
-      "chg_pct": 1.74,
+      "chg_pct": -0.38,
       "vol_today": 96936,
       "vol_avg_3m": 1061772,
       "vol_ratio": 0.09,
@@ -14788,7 +14788,7 @@
         "VCP"
       ],
       "price": 415.3,
-      "chg_pct": 2.42,
+      "chg_pct": -0.29,
       "vol_today": 1484373,
       "vol_avg_3m": 4833299,
       "vol_ratio": 0.31,
@@ -14812,7 +14812,7 @@
         "VCP"
       ],
       "price": 407.8,
-      "chg_pct": 0.62,
+      "chg_pct": 0.33,
       "vol_today": 204945,
       "vol_avg_3m": 1316368,
       "vol_ratio": 0.16,
@@ -14836,7 +14836,7 @@
         "VCP"
       ],
       "price": 414.3,
-      "chg_pct": 2.46,
+      "chg_pct": 5.01,
       "vol_today": 178150,
       "vol_avg_3m": 257739,
       "vol_ratio": 0.69,
@@ -14908,7 +14908,7 @@
         "VCP"
       ],
       "price": 121.85,
-      "chg_pct": 1.2,
+      "chg_pct": -0.16,
       "vol_today": 637707,
       "vol_avg_3m": 2873019,
       "vol_ratio": 0.22,
@@ -15076,7 +15076,7 @@
         "Mark"
       ],
       "price": 761.2,
-      "chg_pct": 2.79,
+      "chg_pct": 9.83,
       "vol_today": 421179,
       "vol_avg_3m": 378568,
       "vol_ratio": 1.11,
@@ -15148,7 +15148,7 @@
         "VCP"
       ],
       "price": 22950.0,
-      "chg_pct": 0.44,
+      "chg_pct": -1.46,
       "vol_today": 18937,
       "vol_avg_3m": 51328,
       "vol_ratio": 0.37,
@@ -15172,7 +15172,7 @@
         "VCP"
       ],
       "price": 7361.0,
-      "chg_pct": 1.74,
+      "chg_pct": 0.29,
       "vol_today": 7081,
       "vol_avg_3m": 10236,
       "vol_ratio": 0.69,
@@ -15196,7 +15196,7 @@
         "VCP"
       ],
       "price": 5176.5,
-      "chg_pct": -0.15,
+      "chg_pct": 1.37,
       "vol_today": 145006,
       "vol_avg_3m": 372426,
       "vol_ratio": 0.39,
@@ -15270,7 +15270,7 @@
         "Mark"
       ],
       "price": 2810.7,
-      "chg_pct": 0.17,
+      "chg_pct": -0.4,
       "vol_today": 596372,
       "vol_avg_3m": 609529,
       "vol_ratio": 0.98,
@@ -15320,7 +15320,7 @@
         "Mark"
       ],
       "price": 1740.1,
-      "chg_pct": 1.06,
+      "chg_pct": 4.02,
       "vol_today": 967668,
       "vol_avg_3m": 811033,
       "vol_ratio": 1.19,
@@ -15392,7 +15392,7 @@
         "VCP"
       ],
       "price": 1164.0,
-      "chg_pct": 2.8,
+      "chg_pct": 0.03,
       "vol_today": 281296,
       "vol_avg_3m": 884127,
       "vol_ratio": 0.32,
@@ -15417,7 +15417,7 @@
         "Mark"
       ],
       "price": 1115.95,
-      "chg_pct": 5.75,
+      "chg_pct": -0.09,
       "vol_today": 285515,
       "vol_avg_3m": 126787,
       "vol_ratio": 2.25,
@@ -15490,7 +15490,7 @@
         "VCP"
       ],
       "price": 892.5,
-      "chg_pct": -0.3,
+      "chg_pct": -0.18,
       "vol_today": 237507,
       "vol_avg_3m": 388264,
       "vol_ratio": 0.61,
@@ -15612,7 +15612,7 @@
         "VCP"
       ],
       "price": 433.7,
-      "chg_pct": 0.58,
+      "chg_pct": 0.5,
       "vol_today": 389780,
       "vol_avg_3m": 900262,
       "vol_ratio": 0.43,
@@ -15660,7 +15660,7 @@
         "VCP"
       ],
       "price": 384.5,
-      "chg_pct": 0.76,
+      "chg_pct": 0.27,
       "vol_today": 69304,
       "vol_avg_3m": 260021,
       "vol_ratio": 0.27,
@@ -15732,7 +15732,7 @@
         "VCP"
       ],
       "price": 247.75,
-      "chg_pct": 4.38,
+      "chg_pct": 0.85,
       "vol_today": 316128,
       "vol_avg_3m": 818391,
       "vol_ratio": 0.39,
@@ -15780,7 +15780,7 @@
         "VCP"
       ],
       "price": 219.65,
-      "chg_pct": 2.2,
+      "chg_pct": 2.22,
       "vol_today": 108216,
       "vol_avg_3m": 389719,
       "vol_ratio": 0.28,
@@ -15804,7 +15804,7 @@
         "VCP"
       ],
       "price": 109.19,
-      "chg_pct": 4.05,
+      "chg_pct": 2.19,
       "vol_today": 706643,
       "vol_avg_3m": 1328975,
       "vol_ratio": 0.53,
@@ -15828,7 +15828,7 @@
         "VCP"
       ],
       "price": 93.79,
-      "chg_pct": -0.13,
+      "chg_pct": -0.71,
       "vol_today": 3030409,
       "vol_avg_3m": 3676155,
       "vol_ratio": 0.82,
@@ -16068,7 +16068,7 @@
         "Mark"
       ],
       "price": 1698.9,
-      "chg_pct": -2.18,
+      "chg_pct": -2.33,
       "vol_today": 1285618,
       "vol_avg_3m": 692121,
       "vol_ratio": 1.86,
@@ -16116,7 +16116,7 @@
         "Mark"
       ],
       "price": 773.25,
-      "chg_pct": -2.1,
+      "chg_pct": 95.8,
       "vol_today": 1113874,
       "vol_avg_3m": 620660,
       "vol_ratio": 1.79,
@@ -16164,7 +16164,7 @@
         "Mark"
       ],
       "price": 690.75,
-      "chg_pct": -1.37,
+      "chg_pct": -1.99,
       "vol_today": 168613,
       "vol_avg_3m": 111448,
       "vol_ratio": 1.51,
@@ -16188,7 +16188,7 @@
         "Mark"
       ],
       "price": 669.1,
-      "chg_pct": 8.37,
+      "chg_pct": 4.79,
       "vol_today": 2509946,
       "vol_avg_3m": 326863,
       "vol_ratio": 7.68,
@@ -16212,7 +16212,7 @@
         "Mark"
       ],
       "price": 621.0,
-      "chg_pct": -0.14,
+      "chg_pct": -2.45,
       "vol_today": 235408,
       "vol_avg_3m": 229458,
       "vol_ratio": 1.03,
@@ -16260,7 +16260,7 @@
         "Mark"
       ],
       "price": 486.45,
-      "chg_pct": 3.46,
+      "chg_pct": 6.97,
       "vol_today": 970496,
       "vol_avg_3m": 2021389,
       "vol_ratio": 0.48,
@@ -16284,7 +16284,7 @@
         "Mark"
       ],
       "price": 395.7,
-      "chg_pct": 0.09,
+      "chg_pct": 1.96,
       "vol_today": 3546095,
       "vol_avg_3m": 1968581,
       "vol_ratio": 1.8,
@@ -16308,7 +16308,7 @@
         "Mark"
       ],
       "price": 176.53,
-      "chg_pct": -2.14,
+      "chg_pct": -2.53,
       "vol_today": 310507,
       "vol_avg_3m": 664234,
       "vol_ratio": 0.47,
@@ -16356,7 +16356,7 @@
         "Mark"
       ],
       "price": 92.8,
-      "chg_pct": -1.57,
+      "chg_pct": -8.42,
       "vol_today": 1000502,
       "vol_avg_3m": 754770,
       "vol_ratio": 1.33,
@@ -16380,7 +16380,7 @@
         "Mark"
       ],
       "price": 58.6,
-      "chg_pct": 6.51,
+      "chg_pct": 0.21,
       "vol_today": 1010088,
       "vol_avg_3m": 659593,
       "vol_ratio": 1.53,
@@ -16397,5 +16397,5 @@
     "signal_emoji": "🔴",
     "updated": "2026-12-17 15:20"
   },
-  "price_updated_at": "2026-12-17 15:47 IST"
+  "price_updated_at": "2026-12-18 08:54 IST"
 }
