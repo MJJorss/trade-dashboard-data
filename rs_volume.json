@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T19:58:11.191405+05:30",
+  "generated_at": "2026-12-18T22:23:16.986346+05:30",
   "market_date": "2026-12-18",
-  "total_stocks": 88,
-  "failed": 0,
+  "total_stocks": 87,
+  "failed": 1,
   "stocks": [
     {
       "symbol": "SHALPAINTS",
@@ -2439,34 +2439,6 @@
       "pullback_confirmed": false,
       "rs_tier": "HIGH",
       "rs_percentile": 93.3
-    },
-    {
-      "symbol": "AONESTEELS",
-      "sector": "Capital Goods",
-      "cap": "Small Cap",
-      "quality_tier": "SB",
-      "market_cap_cr": 4249.45,
-      "price": 570.9,
-      "chg_pct": 1.58,
-      "vol_yesterday": 568154,
-      "vol_20d_avg": 1439662,
-      "vol_3m_avg": 1367615,
-      "vol_ratio_20d": 1.053,
-      "vol_ratio_1d": 0.415,
-      "vol_label": "AVERAGE",
-      "rs_score_fresh": null,
-      "rs_confidence": "N/A",
-      "rs_benchmark_used": "SC250",
-      "rs_benchmark_fallback": false,
-      "rs_drift": null,
-      "rs_drift_flag": false,
-      "composite_score": 0.0,
-      "ema9": 554.69,
-      "ema21": 523.73,
-      "pullback_zone": false,
-      "pullback_confirmed": false,
-      "rs_tier": "HIGH",
-      "rs_percentile": 88.9
     }
   ]
 }
