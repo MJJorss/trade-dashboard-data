@@ -1,0 +1,18 @@
+{
+  "swing": {
+    "amount": 1500000,
+    "free_cash_entered": 1500000,
+    "open_cost_at_save": 0,
+    "set_at_ist": "2026-12-19 15:07",
+    "set_by": "website"
+  },
+  "history": [
+    {
+      "which": "swing",
+      "old": null,
+      "new": 1500000,
+      "at_ist": "2026-12-19 15:07"
+    }
+  ],
+  "selftest": "Written by the website's self-test and deleted at once. The bot never reads this file."
+}
