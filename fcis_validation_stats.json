@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19T17:24:55.367186+05:30",
-  "sample_size": 3018,
+  "updated": "2026-12-19T17:37:22.668844+05:30",
+  "sample_size": 3028,
   "slices": {
     "h5": {
       "overall": {
-        "n": 1366,
-        "win_rate_pct": 43.4,
-        "mean_excess_return_pct": -0.35,
+        "n": 1376,
+        "win_rate_pct": 43.5,
+        "mean_excess_return_pct": -0.32,
         "median_excess_return_pct": -0.8
       },
       "by_score_band": {
@@ -17,24 +17,24 @@
           "median_excess_return_pct": -0.64
         },
         "65-79": {
-          "n": 238,
-          "win_rate_pct": 41.6,
-          "mean_excess_return_pct": -0.26,
-          "median_excess_return_pct": -1.1
+          "n": 239,
+          "win_rate_pct": 41.8,
+          "mean_excess_return_pct": -0.16,
+          "median_excess_return_pct": -1.06
         },
         "40-64": {
-          "n": 1074,
+          "n": 1083,
           "win_rate_pct": 43.6,
-          "mean_excess_return_pct": -0.33,
-          "median_excess_return_pct": -0.76
+          "mean_excess_return_pct": -0.3,
+          "median_excess_return_pct": -0.78
         }
       },
       "by_materiality_source": {
         "PDF": {
-          "n": 474,
-          "win_rate_pct": 39.0,
-          "mean_excess_return_pct": -0.98,
-          "median_excess_return_pct": -1.4
+          "n": 475,
+          "win_rate_pct": 39.2,
+          "mean_excess_return_pct": -0.93,
+          "median_excess_return_pct": -1.39
         },
         "HEADLINE-ONLY": {
           "n": 24,
@@ -51,17 +51,17 @@
           "median_excess_return_pct": -2.32
         },
         "not_super_signal": {
-          "n": 1312,
-          "win_rate_pct": 43.8,
-          "mean_excess_return_pct": -0.27,
+          "n": 1322,
+          "win_rate_pct": 43.9,
+          "mean_excess_return_pct": -0.23,
           "median_excess_return_pct": -0.74
         }
       },
       "by_materiality_label": {
         "UNKNOWN": {
-          "n": 839,
+          "n": 847,
           "win_rate_pct": 46.5,
-          "mean_excess_return_pct": 0.06,
+          "mean_excess_return_pct": 0.08,
           "median_excess_return_pct": -0.44
         },
         "SIGNIFICANT": {
@@ -89,9 +89,9 @@
           "median_excess_return_pct": -0.56
         },
         "MAJOR": {
-          "n": 102,
-          "win_rate_pct": 38.2,
-          "mean_excess_return_pct": -1.31,
+          "n": 103,
+          "win_rate_pct": 38.8,
+          "mean_excess_return_pct": -1.08,
           "median_excess_return_pct": -1.17
         },
         "UNVERIFIED": {
