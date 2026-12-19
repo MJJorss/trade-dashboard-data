@@ -1,7 +1,7 @@
 {
   "swing": {
-    "amount": 1500000,
-    "free_cash_entered": 1500000,
+    "amount": 1600000,
+    "free_cash_entered": 1600000,
     "open_cost_at_save": 0,
     "set_at_ist": "2026-12-19 15:07",
     "set_by": "website"
@@ -11,6 +11,12 @@
       "which": "swing",
       "old": null,
       "new": 1500000,
+      "at_ist": "2026-12-19 15:07"
+    },
+    {
+      "which": "swing",
+      "old": 1500000,
+      "new": 1600000,
       "at_ist": "2026-12-19 15:07"
     }
   ],
