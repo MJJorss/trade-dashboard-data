@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T17:40:34.811511+05:30",
-  "sample_size": 3038,
+  "updated": "2026-12-19T17:43:10.621899+05:30",
+  "sample_size": 3040,
   "slices": {
     "h5": {
       "overall": {
-        "n": 1386,
+        "n": 1388,
         "win_rate_pct": 43.6,
         "mean_excess_return_pct": -0.3,
         "median_excess_return_pct": -0.79
@@ -23,7 +23,7 @@
           "median_excess_return_pct": -1.06
         },
         "40-64": {
-          "n": 1091,
+          "n": 1093,
           "win_rate_pct": 43.6,
           "mean_excess_return_pct": -0.3,
           "median_excess_return_pct": -0.75
@@ -51,7 +51,7 @@
           "median_excess_return_pct": -2.32
         },
         "not_super_signal": {
-          "n": 1332,
+          "n": 1334,
           "win_rate_pct": 44.0,
           "mean_excess_return_pct": -0.22,
           "median_excess_return_pct": -0.73
@@ -59,7 +59,7 @@
       },
       "by_materiality_label": {
         "UNKNOWN": {
-          "n": 853,
+          "n": 855,
           "win_rate_pct": 46.7,
           "mean_excess_return_pct": 0.09,
           "median_excess_return_pct": -0.43
